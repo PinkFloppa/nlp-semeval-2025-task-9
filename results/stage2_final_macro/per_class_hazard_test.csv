@@ -1,0 +1,111 @@
+class,support,f1_bert,f1_llm,diff
+other not classified biological hazards,3,0.5,0.0,-0.5
+incorrect labeling,8,0.4,0.0,-0.4
+bulging packaging,4,0.6,0.25,-0.35
+molluscs and products thereof,1,1.0,0.667,-0.333
+misbranding,3,0.5,0.182,-0.318
+packaging defect,4,0.5,0.222,-0.278
+microbiological contamination,3,0.857,0.6,-0.257
+other not classified chemical hazards,4,0.889,0.8,-0.089
+spoilage,6,0.909,0.833,-0.076
+other not classified,7,0.667,0.625,-0.042
+processing,8,0.706,0.667,-0.039
+insects,4,1.0,1.0,0.0
+yeasts,1,1.0,1.0,0.0
+chemical,1,0.0,0.0,0.0
+polycyclic aromatic hydrocarbons,1,1.0,1.0,0.0
+escherichia coli,47,0.969,0.969,0.0
+walnut,6,0.769,0.769,0.0
+bacillus spp.,3,1.0,1.0,0.0
+undeclared additive,3,0.75,0.75,0.0
+sesame seeds and products thereof,8,0.941,0.941,0.0
+staphylococcus,2,1.0,1.0,0.0
+inspection issues,20,0.833,0.833,0.0
+cereals,1,0.0,0.0,0.0
+almond,13,0.87,0.87,0.0
+e 425 - konjac unauthorised,2,1.0,1.0,0.0
+pieces of wood,1,1.0,1.0,0.0
+rubber fragments,6,0.909,0.909,0.0
+toxin,4,0.857,0.857,0.0
+other not classified hazards for foreign bodies,2,0.0,0.0,0.0
+milk and products thereof,115,0.944,0.944,0.0
+enteroviruses,2,1.0,1.0,0.0
+listeria spp,1,0.0,0.0,0.0
+chemical compound (unauthorised),2,0.5,0.5,0.0
+unauthorised import,1,0.0,0.0,0.0
+fish and products thereof,8,0.941,0.941,0.0
+improper conditions,3,0.333,0.333,0.0
+unauthorised colour sudan 4,1,1.0,1.0,0.0
+clostridium botulinum,8,0.933,0.933,0.0
+coliforms,1,1.0,1.0,0.0
+moulds,5,1.0,1.0,0.0
+improper packaging,1,0.0,0.0,0.0
+mustard and products thereof,10,0.842,0.842,0.0
+misdescription,5,0.0,0.0,0.0
+salmonella,122,0.983,0.983,0.0
+sulphates/sulphites,2,0.0,0.0,0.0
+cronobacter spp,1,1.0,1.0,0.0
+hazelnut,3,1.0,1.0,0.0
+too high content of tetrahydrocannabinol (THC),1,1.0,1.0,0.0
+undeclared constituent,2,0.0,0.0,0.0
+celery and products thereof,1,0.0,0.0,0.0
+insufficient labelling/documentation,4,0.0,0.0,0.0
+brazil nut,1,1.0,1.0,0.0
+mislabelled,1,0.0,0.0,0.0
+bone fragment,2,1.0,1.0,0.0
+pseudomonas spp.,1,1.0,1.0,0.0
+pathogenic bacteria,1,0.0,0.0,0.0
+abnormal smell,1,0.0,0.0,0.0
+pistachio nut,2,1.0,1.0,0.0
+crustaceans and products thereof,3,0.8,0.8,0.0
+taste disturbance,1,0.0,0.0,0.0
+norovirus,4,1.0,1.0,0.0
+heavy metals,6,0.909,0.909,0.0
+Aflatoxin,2,1.0,1.0,0.0
+pecan nut,3,0.571,0.571,0.0
+novel food,1,0.0,0.0,0.0
+high content of vitamins,1,0.0,0.0,0.0
+non compliance with HACCP,1,0.0,0.0,0.0
+alcohol content,1,0.0,0.0,0.0
+product category/characteristics,1,0.0,0.0,0.0
+compositional deviation,1,0.0,0.0,0.0
+other misbranding issues,1,0.0,0.0,0.0
+false marketing claims,1,0.0,0.0,0.0
+alkaloids,1,1.0,1.0,0.0
+"antibiotics, vet drugs",1,0.0,0.0,0.0
+high content of copper,1,1.0,1.0,0.0
+unauthorised substance sildenafil,1,1.0,1.0,0.0
+virus,1,1.0,1.0,0.0
+paralytic shellfish poisoning (psp) toxins,1,1.0,1.0,0.0
+vibrio spp,1,1.0,1.0,0.0
+pahs,1,1.0,1.0,0.0
+damaged packaging,1,0.0,0.0,0.0
+cyclospora,2,1.0,1.0,0.0
+sulphur dioxide,3,0.857,0.857,0.0
+patulin,2,1.0,1.0,0.0
+listeria monocytogenes,131,0.977,0.981,0.004
+eggs and products thereof,41,0.878,0.889,0.011
+plastic fragment,40,0.927,0.94,0.013
+metal fragment,31,0.938,0.952,0.015
+cereals containing gluten and products thereof,41,0.851,0.878,0.027
+peanuts and products thereof,42,0.892,0.929,0.037
+unauthorised substance ethylene oxide,10,0.952,1.0,0.048
+other,19,0.429,0.486,0.058
+sulphur dioxide and sulphites,18,0.791,0.85,0.059
+soybeans and products thereof,34,0.844,0.903,0.059
+nuts,6,0.2,0.286,0.086
+glass fragment,17,0.865,0.97,0.105
+incorrect use by dates,5,0.727,0.833,0.106
+labelling/misdescription,7,0.556,0.667,0.111
+allergens,3,0.0,0.125,0.125
+cashew,6,0.615,0.769,0.154
+stones,2,0.8,1.0,0.2
+high content of cyanide,2,0.8,1.0,0.2
+foreign bodies,5,0.286,0.545,0.26
+chemical compound (high content),2,0.5,0.8,0.3
+bad smell / off odor,1,0.667,1.0,0.333
+poor or insufficient controls,2,0.333,0.8,0.467
+specified risk material (srm),2,0.0,0.667,0.667
+unauthorised placing on the market,1,0.0,0.667,0.667
+poor hygienic state,1,0.0,1.0,1.0
+amygdalin,1,0.0,1.0,1.0

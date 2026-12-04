@@ -1,0 +1,86 @@
+{
+  "best_epoch": 10,
+  "model": "roberta-base",
+  "epochs": [
+    {
+      "macro_f1_top1": 0.02760449855559242,
+      "candidate_recall": 0.2884955752212389,
+      "avg_candidates": 4.865486725663716,
+      "epoch": 1,
+      "train_loss": 0.9458031436602274,
+      "minutes": 3.110134649276733
+    },
+    {
+      "macro_f1_top1": 0.1839897858066411,
+      "candidate_recall": 0.6353982300884956,
+      "avg_candidates": 4.59646017699115,
+      "epoch": 2,
+      "train_loss": 0.5081223650376002,
+      "minutes": 3.1087059577306113
+    },
+    {
+      "macro_f1_top1": 0.25914994719448703,
+      "candidate_recall": 0.6849557522123894,
+      "avg_candidates": 4.093805309734513,
+      "epoch": 3,
+      "train_loss": 0.24496714927752813,
+      "minutes": 3.1103151122728985
+    },
+    {
+      "macro_f1_top1": 0.29907876267166883,
+      "candidate_recall": 0.6831858407079646,
+      "avg_candidates": 3.5486725663716814,
+      "epoch": 4,
+      "train_loss": 0.14655673895279567,
+      "minutes": 3.2791539311408995
+    },
+    {
+      "macro_f1_top1": 0.30053401575655814,
+      "candidate_recall": 0.679646017699115,
+      "avg_candidates": 3.3150442477876108,
+      "epoch": 5,
+      "train_loss": 0.1018642299125592,
+      "minutes": 3.114531433582306
+    },
+    {
+      "macro_f1_top1": 0.306279829365545,
+      "candidate_recall": 0.6566371681415929,
+      "avg_candidates": 2.870796460176991,
+      "epoch": 6,
+      "train_loss": 0.07537038433055084,
+      "minutes": 3.113731630643209
+    },
+    {
+      "macro_f1_top1": 0.29914622733353585,
+      "candidate_recall": 0.6460176991150443,
+      "avg_candidates": 2.7327433628318585,
+      "epoch": 7,
+      "train_loss": 0.058496454201638695,
+      "minutes": 3.446346100171407
+    },
+    {
+      "macro_f1_top1": 0.3072179024059986,
+      "candidate_recall": 0.6530973451327433,
+      "avg_candidates": 2.71858407079646,
+      "epoch": 8,
+      "train_loss": 0.04773282556484143,
+      "minutes": 3.1140844941139223
+    },
+    {
+      "macro_f1_top1": 0.3111022394705896,
+      "candidate_recall": 0.6371681415929203,
+      "avg_candidates": 2.64070796460177,
+      "epoch": 9,
+      "train_loss": 0.04042759219929576,
+      "minutes": 3.1153765082359315
+    },
+    {
+      "macro_f1_top1": 0.31116735952314784,
+      "candidate_recall": 0.6371681415929203,
+      "avg_candidates": 2.647787610619469,
+      "epoch": 10,
+      "train_loss": 0.036131336450576784,
+      "minutes": 3.4472910245259603
+    }
+  ]
+}

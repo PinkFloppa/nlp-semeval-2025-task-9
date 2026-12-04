@@ -1,0 +1,39 @@
+### hazard-category
+Category guide (these are the conventions of the human annotators of this dataset):
+Choose the cause of the recall, not the type of product.
+- allergens: Undeclared or wrongly labelled allergens or allergen-containing ingredients (milk, egg, nuts, gluten, soy, sulphites/sulphur dioxide).
+- biological: Microbiological contamination by bacteria, viruses or mould (Listeria, Salmonella, E. coli, norovirus).
+- chemical: Chemical contamination: pesticide residues (e.g. ethylene oxide), heavy metals, toxins, veterinary-drug residues, unauthorised pharmaceutical substances.
+- food additives and flavourings: Additive problems, e.g. unauthorised or excessive additives, and mini jelly cups / konjac jelly products.
+- foreign bodies: Physical contamination by glass, metal, plastic, bone or other foreign matter (e.g. 'possible foreign matter contamination').
+- fraud: Illegal or misleading marketing: products made without required inspection or in unapproved establishments, misbranding, adulteration (e.g. horse meat), incorrect dates or storage information.
+- migration: Chemical migration from food-contact materials (plastic or nylon utensils, mugs) into food.
+- organoleptic aspects: Defects in taste, smell or texture: spoilage, rancidity, off-taste, off-odour.
+- other hazard: Hazards that fit no other category: undercooked products, specified risk or prohibited materials, HACCP or process failures, unauthorised novel foods (e.g. CBD).
+- packaging defect: Defective packaging or containers: bottles that shatter or explode, cans that may burst, container defects.
+
+### product-category
+Category guide (these are the conventions of the human annotators of this dataset):
+Choose by the main product itself, not by the ingredient that caused the allergen warning (chocolate cookies are bakery, nut ice cream is ice cream).
+- alcoholic beverages: Beer, wine, spirits (gin, rum, vodka) and other alcoholic drinks.
+- cereals and bakery products: Bread, buns, biscuits, cookies, cakes, pastries, breakfast cereals and flour products, including chocolate biscuits and cakes.
+- cocoa and cocoa preparations, coffee and tea: Chocolate and cocoa products (bars, truffles), coffee and tea.
+- confectionery: Sweets and candy: gummies, jelly sweets, toffee, sprinkles, candied or chocolate-covered nuts.
+- dietetic foods, food supplements, fortified foods: Food supplements, protein products, energy bars, vitamins, slimming or enhancement supplements, baby cereals.
+- fats and oils: Cooking oils and fats (olive, palm, coconut, sunflower, sesame oil).
+- feed materials: Livestock feed and feed ingredients (cattle, sheep, goat, poultry feed, feed blocks).
+- food additives and flavourings: Additives and ingredients: sweeteners, stabilisers, lecithin, flavourings, cake-decoration colours.
+- food contact materials: Items that touch food: plastic bottles, mugs, nylon utensils, kitchenware.
+- fruits and vegetables: Fresh, frozen, dried or pickled fruit and vegetables (spinach, sprouts, corn, dried apricots, dates, figs, pickles).
+- herbs and spices: Spices, seasonings and seasoning mixes (pepper, taco seasoning, curry powder, chilli).
+- honey and royal jelly: Honey and honey products themselves, not honey-flavoured foods.
+- ices and desserts: Ice cream, gelato, sorbet and frozen desserts, including nut or chocolate ice cream.
+- meat, egg and dairy products: Meat and poultry (beef, pork, chicken, sausages, ham, deli meat), eggs, milk, cheese and other dairy products.
+- non-alcoholic beverages: Soft drinks, juices, bottled or spring water, plant-based drinks, sports and energy drinks.
+- nuts, nut products and seeds: Nuts, nut butters and seeds themselves (peanuts, almonds, cashews, sunflower and chia seeds), not products that merely contain nuts.
+- other food product / mixed: Products that fit no other category or mixed recalls (e.g. tofu, pancakes, pasta dishes, CBD products, mixed meat and poultry recalls).
+- pet feed: Food and treats for dogs, cats and other pets.
+- prepared dishes and snacks: Ready meals and snacks: instant noodles, spring rolls, savoury rolls, trail mix, pork crackling, ready-to-eat salads, soup mixes.
+- seafood: Fish and shellfish (salmon, mackerel, tuna, oysters, clams, prawns), fresh, smoked, frozen or pickled.
+- soups, broths, sauces and condiments: Soups, sauces, dressings, dips, salsas, glazes, pastes and condiments.
+- sugars and syrups: Sugar and syrups (white or golden sugar, corn syrup, coconut sugar).

@@ -1,0 +1,448 @@
+class,support,f1_bert,f1_llm,diff
+tilapia,1,1.0,0.0,-1.0
+poultry,1,1.0,0.0,-1.0
+courgettes,1,1.0,0.0,-1.0
+multi vitamin food supplement,1,1.0,0.0,-1.0
+grissini breadsticks,1,1.0,0.0,-1.0
+veal meat and offals,1,1.0,0.0,-1.0
+frozen sausage rolls,1,1.0,0.0,-1.0
+mineral water,1,1.0,0.0,-1.0
+black pepper,1,1.0,0.0,-1.0
+sliced ham,2,0.667,0.0,-0.667
+Not classified pork meat,3,0.571,0.0,-0.571
+butter,2,0.5,0.0,-0.5
+pork preparation,8,0.667,0.308,-0.359
+milk products,1,1.0,0.667,-0.333
+various bakery products,1,1.0,0.667,-0.333
+protein balls,1,1.0,0.667,-0.333
+almond kernels,1,1.0,0.667,-0.333
+coffee beans,2,1.0,0.667,-0.333
+ham slices,1,1.0,0.667,-0.333
+chocolate,3,0.333,0.0,-0.333
+seasoning,1,0.333,0.0,-0.333
+beef,5,0.333,0.0,-0.333
+onions,2,0.8,0.5,-0.3
+cashew,3,0.8,0.5,-0.3
+other dairy products,2,0.667,0.4,-0.267
+dressing,1,0.25,0.0,-0.25
+baby food,2,0.8,0.571,-0.229
+milk,5,1.0,0.8,-0.2
+breakfast cereals,4,0.6,0.4,-0.2
+broccoli,4,0.857,0.667,-0.19
+wraps,4,0.857,0.667,-0.19
+tea,2,0.667,0.5,-0.167
+Veggie Burger,1,0.667,0.5,-0.167
+potatoes,1,0.667,0.5,-0.167
+burrito (ready to eat),1,0.667,0.5,-0.167
+chilli sauce,1,0.667,0.5,-0.167
+protein bar,4,0.889,0.727,-0.162
+eggs,8,0.941,0.8,-0.141
+salads,9,0.593,0.476,-0.116
+beer,4,1.0,0.889,-0.111
+pork sausage,6,0.625,0.526,-0.099
+noodles,4,0.667,0.571,-0.095
+bread,8,0.762,0.667,-0.095
+bars,4,0.667,0.571,-0.095
+flour,3,0.667,0.571,-0.095
+other not classified meat products,14,0.581,0.5,-0.081
+ready to eat - cook meals,19,0.324,0.258,-0.066
+basil pesto sauce,3,0.857,0.8,-0.057
+ham,5,0.714,0.667,-0.048
+dietary supplement,4,0.333,0.286,-0.048
+soup,12,0.923,0.88,-0.043
+cakes,14,0.733,0.714,-0.019
+Fishes not identified,8,0.6,0.588,-0.012
+salmon,11,0.909,0.9,-0.009
+pretzel stick,1,0.667,0.667,0.0
+amaranth,2,0.667,0.667,0.0
+chocolate and strawberry flavoured cyclone milk,1,1.0,1.0,0.0
+melon seeds,1,1.0,1.0,0.0
+chickpeas,1,1.0,1.0,0.0
+poultry meat and poultry meat products,1,0.0,0.0,0.0
+cod,2,0.0,0.0,0.0
+croissants,2,1.0,1.0,0.0
+maize,2,0.667,0.667,0.0
+horseradish in jars,1,1.0,1.0,0.0
+camembert,2,0.667,0.667,0.0
+various chilled or frozen pork products,1,0.0,0.0,0.0
+dry ham,1,0.0,0.0,0.0
+wafers,1,0.667,0.667,0.0
+instant coffee,1,1.0,1.0,0.0
+hot dog sausages,1,0.667,0.667,0.0
+concentrated apples,1,1.0,1.0,0.0
+boneless beef,2,0.667,0.667,0.0
+blue cheese,1,1.0,1.0,0.0
+meatloaf,1,1.0,1.0,0.0
+frozen broccoli,1,0.667,0.667,0.0
+chilli paste,1,1.0,1.0,0.0
+pea shoots,1,1.0,1.0,0.0
+coconut oil,1,1.0,1.0,0.0
+brewer's yeast,1,0.667,0.667,0.0
+kale,1,1.0,1.0,0.0
+dried cranberries,1,1.0,1.0,0.0
+canned corn,1,0.0,0.0,0.0
+sardines,1,1.0,1.0,0.0
+lentils,1,1.0,1.0,0.0
+sweeteners,1,1.0,1.0,0.0
+potato croquettes,1,1.0,1.0,0.0
+noodle,3,0.0,0.0,0.0
+cbd products,1,1.0,1.0,0.0
+rice cereal for children,1,1.0,1.0,0.0
+dried shitake mushrooms (lentinula edodes),1,1.0,1.0,0.0
+trouts,1,1.0,1.0,0.0
+turbot flatfish (psetta maxima),1,1.0,1.0,0.0
+blueberries,1,1.0,1.0,0.0
+meat preparations,1,0.0,0.0,0.0
+raw pork meat and raw pork meat preparations,1,0.0,0.0,0.0
+granola,1,1.0,1.0,0.0
+raw milk,1,1.0,1.0,0.0
+prawns,3,1.0,1.0,0.0
+buns,2,0.8,0.8,0.0
+plum bread &amp; butter pudding,1,1.0,1.0,0.0
+chicken pie,1,0.0,0.0,0.0
+gorgonzola cheese,1,1.0,1.0,0.0
+vodka,1,1.0,1.0,0.0
+nuts,2,0.0,0.0,0.0
+bean sprouts,2,1.0,1.0,0.0
+chia seeds,2,1.0,1.0,0.0
+bitter apricot kernels,1,1.0,1.0,0.0
+rice,1,0.0,0.0,0.0
+mitragyna speciosa (kratom),3,1.0,1.0,0.0
+algae,1,1.0,1.0,0.0
+spices,1,0.0,0.0,0.0
+chocolate truffles,2,0.0,0.0,0.0
+blue poppy seeds,1,0.0,0.0,0.0
+royal jelly,1,0.0,0.0,0.0
+cabbage,1,0.0,0.0,0.0
+dates,3,1.0,1.0,0.0
+seasoning mix,1,0.0,0.0,0.0
+dried herb powder ashwagandha (withania somnifera),1,1.0,1.0,0.0
+soft ripened cheese,1,1.0,1.0,0.0
+yogurt raisins,2,1.0,1.0,0.0
+green pesto,3,0.8,0.8,0.0
+pasta salad,1,1.0,1.0,0.0
+frozen dumplings with pork,1,0.0,0.0,0.0
+walnuts,1,1.0,1.0,0.0
+fruit pies,1,0.0,0.0,0.0
+"nuts, nut products and seeds",1,0.0,0.0,0.0
+chocolate and chocolate products,1,0.0,0.0,0.0
+chicken noodle soup,2,1.0,1.0,0.0
+crabs,1,1.0,1.0,0.0
+muffins,3,0.857,0.857,0.0
+dipping sauce,1,1.0,1.0,0.0
+honey,1,0.0,0.0,0.0
+rice crackers,1,1.0,1.0,0.0
+spinach,2,1.0,1.0,0.0
+seafood,2,0.0,0.0,0.0
+spring water,1,0.667,0.667,0.0
+sprinkles,1,0.0,0.0,0.0
+confectionery products,1,0.0,0.0,0.0
+Precooked cooked pork meat products,1,0.0,0.0,0.0
+margarine,2,0.667,0.667,0.0
+ice cream,41,0.988,0.988,0.0
+carbonated/sparkling water,1,0.0,0.0,0.0
+soy sauce,1,1.0,1.0,0.0
+tuna,3,1.0,1.0,0.0
+snacks (various),5,0.0,0.0,0.0
+pasta sauce,3,1.0,1.0,0.0
+pork shoulder,1,0.0,0.0,0.0
+milk proteins,2,0.0,0.0,0.0
+free range eggs,1,0.0,0.0,0.0
+rye bread,1,0.0,0.0,0.0
+baby food - canned,1,0.0,0.0,0.0
+testosterone booster,1,0.0,0.0,0.0
+venison salami,1,0.0,0.0,0.0
+assorted baklava,1,0.0,0.0,0.0
+non diary cream,1,0.0,0.0,0.0
+soybean,2,0.0,0.0,0.0
+fresh strawberries,1,0.0,0.0,0.0
+nut snack (chanachur),1,0.0,0.0,0.0
+yoghurt-like soya-based products containing bacteria cultures,1,0.0,0.0,0.0
+duck,1,0.0,0.0,0.0
+milk powder,1,1.0,1.0,0.0
+mixed salad,2,0.0,0.0,0.0
+mango,2,1.0,1.0,0.0
+waffles,1,0.0,0.0,0.0
+limes,1,0.0,0.0,0.0
+cheese (taleggio capriolo),1,0.0,0.0,0.0
+sprouts,1,0.0,0.0,0.0
+dressing sauces,1,0.0,0.0,0.0
+marshmalows,1,1.0,1.0,0.0
+fresh processed beef meat products,1,1.0,1.0,0.0
+sweets,2,0.0,0.0,0.0
+milk chocolate covered raisins,2,0.0,0.0,0.0
+infant food,1,0.0,0.0,0.0
+hot sauce,1,0.0,0.0,0.0
+frozen dumplings with beef,1,0.0,0.0,0.0
+herbs and spices,1,0.0,0.0,0.0
+carbonated beverage,2,0.0,0.0,0.0
+beef tongue,2,0.0,0.0,0.0
+rice sticks,1,0.0,0.0,0.0
+beef meat,1,0.0,0.0,0.0
+bottled flavoured water,1,0.0,0.0,0.0
+drinking chocolate powder,1,0.0,0.0,0.0
+sorbets,1,0.0,0.0,0.0
+flavours,1,0.0,0.0,0.0
+cottage pie,1,0.0,0.0,0.0
+dried and candied fruit mix,1,0.0,0.0,0.0
+herbal supplement,1,0.0,0.0,0.0
+frozen spring rolls with vegetables,1,0.0,0.0,0.0
+jerky products,1,0.0,0.0,0.0
+frozen chicken leg,1,0.0,0.0,0.0
+orange juice,1,0.0,0.0,0.0
+chilled beef steaks,1,0.0,0.0,0.0
+cheese sausages,1,0.0,0.0,0.0
+horses,1,1.0,1.0,0.0
+clams,1,1.0,1.0,0.0
+sultanas,1,0.667,0.667,0.0
+fennel seeds,1,1.0,1.0,0.0
+houmous,1,0.0,0.0,0.0
+mouth freshener,1,0.0,0.0,0.0
+mint sauce,1,0.0,0.0,0.0
+natural seed mix,1,0.0,0.0,0.0
+egg protein,1,0.0,0.0,0.0
+seafood products,1,0.0,0.0,0.0
+extra hot chilli peppers,1,0.0,0.0,0.0
+rosemary,1,0.0,0.0,0.0
+raw sausage,1,0.0,0.0,0.0
+bottled natural mineral water,1,0.0,0.0,0.0
+tofu,3,0.0,0.0,0.0
+sliced mushrooms,1,0.0,0.0,0.0
+pickles (vegetables and fruits),1,0.0,0.0,0.0
+organic porridge flakes,1,0.0,0.0,0.0
+vegetable ready to eat meals,1,0.0,0.0,0.0
+vitamins,1,0.0,0.0,0.0
+frozen fish products,1,0.0,0.0,0.0
+tomato sauce,1,0.0,0.0,0.0
+frozen chicken,1,0.0,0.0,0.0
+cereals,1,0.0,0.0,0.0
+satay sauce,1,0.0,0.0,0.0
+porridge,1,0.0,0.0,0.0
+sun dried apricots,1,0.0,0.0,0.0
+probiotics for babies and children,1,0.0,0.0,0.0
+pickles,1,0.0,0.0,0.0
+carbonated apple juice,2,0.0,0.0,0.0
+chicken slices,1,0.0,0.0,0.0
+pasta,1,0.0,0.0,0.0
+chilled smoked sausages,1,0.0,0.0,0.0
+pecan nuts,1,0.0,0.0,0.0
+dried apricot kernels,1,0.0,0.0,0.0
+ready to eat meat product,1,0.0,0.0,0.0
+smoothie,1,0.0,0.0,0.0
+apples,1,0.0,0.0,0.0
+nutrition shake,1,0.0,0.0,0.0
+fresh cantaloupe,1,0.0,0.0,0.0
+frozen gluten and wheat free chicken goujons,1,0.0,0.0,0.0
+barley,1,0.0,0.0,0.0
+frozen precooked mussels,1,0.0,0.0,0.0
+sausage (mettwurst in german),1,0.0,0.0,0.0
+energy drink,2,0.0,0.0,0.0
+Dried pork meat,1,0.0,0.0,0.0
+frozen burgers,1,0.0,0.0,0.0
+chicken preparations,4,0.0,0.0,0.0
+mashed chickpeas (hummus),4,0.889,0.889,0.0
+fruit juice,1,0.667,0.667,0.0
+dried plums,1,0.0,0.0,0.0
+ground almonds,2,0.667,0.667,0.0
+coconut milk,1,1.0,1.0,0.0
+cereal bars,2,0.0,0.0,0.0
+spreads,1,0.0,0.0,0.0
+frozen ready to cook chicken,1,0.0,0.0,0.0
+potato salad,2,1.0,1.0,0.0
+nut and fruit mixture,1,0.0,0.0,0.0
+chicken,1,0.0,0.0,0.0
+various beef products,1,0.0,0.0,0.0
+hot dogs,2,0.5,0.5,0.0
+chicken products - frozen,1,0.0,0.0,0.0
+macadamia nuts,2,1.0,1.0,0.0
+chocolate bars,7,0.8,0.8,0.0
+various meat products,1,0.0,0.0,0.0
+chilled salads,1,0.0,0.0,0.0
+cider,2,1.0,1.0,0.0
+seasoning blends,1,0.0,0.0,0.0
+frozen pork preparations,1,0.0,0.0,0.0
+chicken and chicken preparations,1,0.0,0.0,0.0
+fruits and vegetables,1,0.0,0.0,0.0
+natural breakfast bar,1,0.0,0.0,0.0
+cucumbers,1,0.0,0.0,0.0
+chicken spices,1,0.0,0.0,0.0
+chorizo,1,1.0,1.0,0.0
+sugar snap peas,1,0.0,0.0,0.0
+other food additives and flavourings,1,0.0,0.0,0.0
+natural mineral water,1,0.0,0.0,0.0
+frozen apple pie,1,0.0,0.0,0.0
+frozen vegetarian cutlet,1,0.0,0.0,0.0
+pigeon,1,0.0,0.0,0.0
+Catfishes (freshwater),3,0.571,0.571,0.0
+ricotta cheese,1,1.0,1.0,0.0
+halva,1,1.0,1.0,0.0
+turkey,1,1.0,1.0,0.0
+ravioli,4,1.0,1.0,0.0
+potato chips,8,0.588,0.588,0.0
+sausage,4,0.0,0.0,0.0
+white chocolate,1,0.0,0.0,0.0
+beef cuts,1,0.0,0.0,0.0
+frozen mixed berries,1,0.0,0.0,0.0
+vegetables,1,0.0,0.0,0.0
+essences and extracts,1,0.0,0.0,0.0
+salami,1,1.0,1.0,0.0
+palm oil,2,1.0,1.0,0.0
+quorn preparation,1,0.0,0.0,0.0
+peanuts,8,0.762,0.762,0.0
+sesame,1,1.0,1.0,0.0
+spice mix,1,0.0,0.0,0.0
+biscuits,8,0.5,0.5,0.0
+yeast powder,1,0.0,0.0,0.0
+frozen beef patties,2,0.5,0.5,0.0
+melons,1,0.0,0.0,0.0
+prepared dishes,1,0.0,0.0,0.0
+potato snack,2,0.0,0.0,0.0
+dried pork sausages,1,0.0,0.0,0.0
+frozen apple crumbs,1,0.0,0.0,0.0
+sweet potato snack,1,0.0,0.0,0.0
+custard cream powder,1,0.0,0.0,0.0
+marinated chicken meat,1,0.0,0.0,0.0
+frozen seafood,1,0.0,0.0,0.0
+frozen vegetables mix,2,0.0,0.0,0.0
+cake decoration,1,0.0,0.0,0.0
+saury,1,0.0,0.0,0.0
+custard,3,1.0,1.0,0.0
+dried shrimp noodles,1,1.0,1.0,0.0
+cream cheese,1,0.0,0.0,0.0
+prepared dish,2,0.0,0.0,0.0
+cauliflower,1,0.0,0.0,0.0
+bulgur,1,0.0,0.0,0.0
+poppy,1,0.667,0.667,0.0
+meat and meat products (other than poultry),1,0.0,0.0,0.0
+tomatoes,1,0.0,0.0,0.0
+minced pork meat,1,0.0,0.0,0.0
+fruit snacks,1,0.0,0.0,0.0
+prepared dishes and snacks,1,0.0,0.0,0.0
+chilled pork meat and pork products,1,0.0,0.0,0.0
+cheese &amp; onion flavoured potato crisps,1,0.0,0.0,0.0
+salt &amp; vinegar protein puffs,1,0.0,0.0,0.0
+frozen breaded cod,1,0.0,0.0,0.0
+pork tenderloins,1,0.0,0.0,0.0
+frozen poultry products,1,0.0,0.0,0.0
+sandwich filling,1,0.0,0.0,0.0
+cookies,14,0.839,0.839,0.0
+Saurida (generic),1,0.0,0.0,0.0
+rice preparation,1,0.0,0.0,0.0
+pretzels,1,0.0,0.0,0.0
+chicken meat,1,0.0,0.0,0.0
+iced fruit tea,1,0.0,0.0,0.0
+tofu basilico,1,0.0,0.0,0.0
+wasabi peas,1,0.0,0.0,0.0
+fresh spinach,1,0.0,0.0,0.0
+cereal-based baby food,1,0.0,0.0,0.0
+pineapples,1,0.0,0.0,0.0
+pet feed,2,1.0,1.0,0.0
+tahini,2,0.667,0.667,0.0
+infant formula,3,1.0,1.0,0.0
+chocolate chips,2,0.8,0.8,0.0
+bean curd,1,0.0,0.0,0.0
+pancakes,1,1.0,1.0,0.0
+mixed nuts,1,0.0,0.0,0.0
+lamb,2,0.8,0.8,0.0
+oysters,4,1.0,1.0,0.0
+nut mix,1,0.0,0.0,0.0
+sesame seeds,2,1.0,1.0,0.0
+pepperoni,1,1.0,1.0,0.0
+prepared salads,2,0.0,0.0,0.0
+dumplings,2,0.667,0.667,0.0
+fish products,2,0.0,0.0,0.0
+fresh mushrooms,2,0.8,0.8,0.0
+pâté,1,1.0,1.0,0.0
+candies,8,0.545,0.545,0.0
+coconut juice,1,0.0,0.0,0.0
+sauces,3,0.0,0.0,0.0
+vegetable based products,2,0.0,0.0,0.0
+milk chocolates,4,0.25,0.25,0.0
+confectionery,1,0.0,0.0,0.0
+cereal drink,1,1.0,1.0,0.0
+coriander,2,0.5,0.5,0.0
+pastry,1,1.0,1.0,0.0
+minced beef,1,1.0,1.0,0.0
+cooked chicken,1,0.0,0.0,0.0
+almond products,1,1.0,1.0,0.0
+vegetable burger,1,0.0,0.0,0.0
+gravy mix,1,1.0,1.0,0.0
+chorizo sausage,1,0.667,0.667,0.0
+herring,1,0.667,0.667,0.0
+hazelnuts,4,1.0,1.0,0.0
+chicken based products,31,0.615,0.618,0.002
+turkey and turkey preparations,7,0.714,0.727,0.013
+thermal processed pork meat,11,0.476,0.5,0.024
+corn,6,0.8,0.833,0.033
+chicken breast,6,0.5,0.545,0.045
+sunflower seed,4,0.545,0.6,0.055
+jellies,6,0.8,0.857,0.057
+thermal processed beef meat,4,0.8,0.857,0.057
+wine,9,0.941,1.0,0.059
+sandwiches,8,0.941,1.0,0.059
+raw beef meat,6,0.857,0.923,0.066
+yoghurt,7,0.933,1.0,0.067
+pistachio nuts,7,0.933,1.0,0.067
+turkey based products,4,0.4,0.5,0.1
+bottled water,1,0.4,0.5,0.1
+olives,3,0.75,0.857,0.107
+coconuts,4,0.75,0.857,0.107
+curry,3,0.75,0.857,0.107
+ground beef,9,0.824,0.947,0.124
+tortilla chips,2,0.667,0.8,0.133
+dark chocolates,7,0.667,0.8,0.133
+desserts,3,0.667,0.8,0.133
+frozen pizza,3,0.667,0.8,0.133
+snack mix,4,0.6,0.75,0.15
+shrimps,5,0.727,0.889,0.162
+dip-sauce,5,0.5,0.667,0.167
+crackers,1,0.5,0.667,0.167
+pig meat - pork,3,0.0,0.182,0.182
+feta cheese,7,0.727,0.923,0.196
+chocolates,3,0.4,0.6,0.2
+brownies,3,0.8,1.0,0.2
+cheddar cheese,2,0.8,1.0,0.2
+golden raisins/sultanas,6,0.286,0.5,0.214
+beef products,5,0.154,0.381,0.227
+bakery products,4,0.0,0.25,0.25
+smoked sausage,3,0.286,0.571,0.286
+fish and fish products,2,0.0,0.333,0.333
+food supplement,3,0.0,0.333,0.333
+bread and products therefor,2,0.0,0.333,0.333
+other types of meat,4,0.333,0.667,0.333
+frozen beef products,1,0.667,1.0,0.333
+oats,1,0.667,1.0,0.333
+salt,1,0.667,1.0,0.333
+olive oil,1,0.667,1.0,0.333
+sugar,1,0.667,1.0,0.333
+rice cakes,1,0.667,1.0,0.333
+garlic powder,2,0.667,1.0,0.333
+cheese,9,0.4,0.75,0.35
+dried beef meat,3,0.444,0.8,0.356
+sauce,3,0.5,0.857,0.357
+cereal,1,0.0,0.4,0.4
+mixed vegetables,1,0.0,0.4,0.4
+baking mix,3,0.4,0.8,0.4
+flavoured potato chips,3,0.0,0.5,0.5
+salad dressing,4,0.0,0.5,0.5
+frozen peas,1,0.5,1.0,0.5
+mushrooms,2,0.0,0.5,0.5
+frozen vegetables,2,0.0,0.667,0.667
+spread,1,0.0,0.667,0.667
+chocolate eggs,2,0.0,0.667,0.667
+herbal tea,1,0.0,0.667,0.667
+sausage products,4,0.0,0.667,0.667
+cooking sauce,1,0.0,0.667,0.667
+frozen pie,2,0.0,0.667,0.667
+fruit bars,2,0.0,0.667,0.667
+goat cheese,5,0.0,0.889,0.889
+cherries,1,0.0,1.0,1.0
+starch,1,0.0,1.0,1.0
+chicken meat products,1,0.0,1.0,1.0
+protein powder,1,0.0,1.0,1.0
+frozen spring rolls,1,0.0,1.0,1.0
+rice meal,1,0.0,1.0,1.0
+batter mix,1,0.0,1.0,1.0
+raw milk cheese reblochon,1,0.0,1.0,1.0
+squid,1,0.0,1.0,1.0
+mechanically separated chicken meat,1,0.0,1.0,1.0

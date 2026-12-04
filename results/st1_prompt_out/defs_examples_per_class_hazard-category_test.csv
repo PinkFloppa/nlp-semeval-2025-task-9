@@ -1,0 +1,11 @@
+,support,BERT top-1,LLM old prompt,LLM defs_examples
+allergens,365,0.971,0.964,0.958
+biological,343,0.985,0.967,0.981
+chemical,52,0.951,0.933,0.941
+food additives and flavourings,4,0.5,0.182,0.545
+foreign bodies,111,0.987,0.974,0.978
+fraud,75,0.805,0.125,0.729
+migration,1,0.0,0.0,0.0
+organoleptic aspects,10,0.909,0.632,0.8
+other hazard,26,0.764,0.206,0.591
+packaging defect,10,0.9,0.533,0.75

@@ -1,0 +1,34 @@
+{
+ "taus": {
+  "hazard-category": 0.5000000000000001,
+  "product-category": 0.30000000000000004,
+  "hazard": 0.45000000000000007,
+  "product": 0.6000000000000002
+ },
+ "val_curves": {
+  "hazard-category": [
+   [
+    "best official validation score",
+    0.834
+   ]
+  ],
+  "product-category": [
+   [
+    "best official validation score",
+    0.834
+   ]
+  ],
+  "hazard": [
+   [
+    "best official validation score",
+    0.4925
+   ]
+  ],
+  "product": [
+   [
+    "best official validation score",
+    0.4925
+   ]
+  ]
+ }
+}

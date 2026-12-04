@@ -1,0 +1,94 @@
+class,support,f1_bert,f1_llm,diff
+chemical,1,1.0,0.0,-1.0
+high content of cyanide,1,1.0,0.0,-1.0
+stones,1,1.0,0.0,-1.0
+other not classified biological hazards,1,0.667,0.0,-0.667
+chemical compound (high content),1,1.0,0.667,-0.333
+other not classified chemical hazards,3,0.857,0.571,-0.286
+misbranding,2,0.667,0.4,-0.267
+microbiological contamination,2,0.8,0.571,-0.229
+toxin,2,0.667,0.5,-0.167
+insects,2,0.8,0.667,-0.133
+foreign bodies,3,0.571,0.444,-0.127
+spoilage,4,1.0,0.889,-0.111
+labelling/misdescription,4,0.857,0.75,-0.107
+sulphur dioxide and sulphites,11,0.917,0.87,-0.047
+peanuts and products thereof,24,0.894,0.875,-0.019
+other,11,0.364,0.353,-0.011
+milk and products thereof,65,0.955,0.947,-0.007
+pecan nut,2,1.0,1.0,0.0
+walnut,4,1.0,1.0,0.0
+other not classified hazards for foreign bodies,1,0.0,0.0,0.0
+packaging defect,3,0.333,0.333,0.0
+eggs and products thereof,23,0.844,0.844,0.0
+incorrect use by dates,3,0.571,0.571,0.0
+soybeans and products thereof,19,0.81,0.81,0.0
+rubber fragments,3,1.0,1.0,0.0
+other not classified,4,0.0,0.0,0.0
+e 425 - konjac unauthorised,1,1.0,1.0,0.0
+escherichia coli,27,0.982,0.982,0.0
+listeria monocytogenes,74,0.986,0.986,0.0
+Aflatoxin,1,1.0,1.0,0.0
+enteroviruses,1,1.0,1.0,0.0
+polycyclic aromatic hydrocarbons,1,1.0,1.0,0.0
+chemical compound (unauthorised),1,0.0,0.0,0.0
+cashew,3,1.0,1.0,0.0
+misdescription,3,0.0,0.0,0.0
+unauthorised import,1,1.0,1.0,0.0
+unauthorised colour sudan 4,1,1.0,1.0,0.0
+incorrect labeling,4,0.0,0.0,0.0
+pieces of wood,1,0.0,0.0,0.0
+salmonella,69,0.993,0.993,0.0
+sesame seeds and products thereof,5,0.909,0.909,0.0
+processing,4,0.857,0.857,0.0
+inspection issues,11,0.909,0.909,0.0
+cereals,1,0.0,0.0,0.0
+improper conditions,2,0.5,0.5,0.0
+clostridium botulinum,4,0.889,0.889,0.0
+staphylococcus,1,1.0,1.0,0.0
+bacillus spp.,2,1.0,1.0,0.0
+improper packaging,1,0.0,0.0,0.0
+mustard and products thereof,5,0.889,0.889,0.0
+coliforms,1,1.0,1.0,0.0
+moulds,3,0.857,0.857,0.0
+pseudomonas spp.,1,1.0,1.0,0.0
+unauthorised substance ethylene oxide,6,0.909,0.909,0.0
+bone fragment,1,1.0,1.0,0.0
+mislabelled,1,0.0,0.0,0.0
+crustaceans and products thereof,2,0.0,0.0,0.0
+undeclared constituent,1,0.0,0.0,0.0
+poor or insufficient controls,1,0.0,0.0,0.0
+pistachio nut,1,0.667,0.667,0.0
+abnormal smell,1,0.0,0.0,0.0
+taste disturbance,1,0.0,0.0,0.0
+norovirus,2,1.0,1.0,0.0
+listeria spp,1,0.0,0.0,0.0
+hazelnut,2,0.667,0.667,0.0
+sulphates/sulphites,1,0.0,0.0,0.0
+cronobacter spp,1,0.0,0.0,0.0
+patulin,1,1.0,1.0,0.0
+damaged packaging,1,0.0,0.0,0.0
+cyclospora,1,1.0,1.0,0.0
+allergens,1,0.0,0.0,0.0
+sulphur dioxide,2,1.0,1.0,0.0
+"antibiotics, vet drugs",1,0.0,0.0,0.0
+too high content of tetrahydrocannabinol (THC),1,1.0,1.0,0.0
+brazil nut,1,1.0,1.0,0.0
+celery and products thereof,1,1.0,1.0,0.0
+pathogenic bacteria,1,0.0,0.0,0.0
+insufficient labelling/documentation,2,0.0,0.0,0.0
+cereals containing gluten and products thereof,23,0.894,0.913,0.019
+plastic fragment,23,0.957,0.978,0.021
+glass fragment,10,0.909,0.952,0.043
+metal fragment,17,0.941,1.0,0.059
+fish and products thereof,5,0.8,0.889,0.089
+almond,7,0.833,0.923,0.09
+heavy metals,3,0.857,1.0,0.143
+bad smell / off odor,1,0.5,0.667,0.167
+bulging packaging,3,0.5,0.667,0.167
+nuts,3,0.333,0.5,0.167
+undeclared additive,2,0.333,0.667,0.333
+poor hygienic state,1,0.667,1.0,0.333
+unauthorised placing on the market,1,0.0,0.667,0.667
+yeasts,1,0.0,1.0,1.0
+specified risk material (srm),1,0.0,1.0,1.0

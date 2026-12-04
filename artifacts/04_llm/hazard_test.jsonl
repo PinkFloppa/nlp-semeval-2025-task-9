@@ -1,0 +1,997 @@
+{"sample_id": 2, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 18, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 20, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 43, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 57, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 60, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 66, "options": ["glass fragment"], "response": null, "prediction": "glass fragment", "method": "single_candidate"}
+{"sample_id": 73, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 86, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 105, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 113, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 114, "options": ["polycyclic aromatic hydrocarbons"], "response": null, "prediction": "polycyclic aromatic hydrocarbons", "method": "single_candidate"}
+{"sample_id": 122, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 142, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 163, "options": ["microbiological contamination"], "response": null, "prediction": "microbiological contamination", "method": "single_candidate"}
+{"sample_id": 167, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 171, "options": ["other not classified chemical hazards"], "response": null, "prediction": "other not classified chemical hazards", "method": "single_candidate"}
+{"sample_id": 189, "options": ["glass fragment"], "response": null, "prediction": "glass fragment", "method": "single_candidate"}
+{"sample_id": 212, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 216, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 221, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 243, "options": ["labelling/misdescription"], "response": null, "prediction": "labelling/misdescription", "method": "single_candidate"}
+{"sample_id": 245, "options": ["spoilage"], "response": null, "prediction": "spoilage", "method": "single_candidate"}
+{"sample_id": 246, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 255, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 267, "options": ["other"], "response": null, "prediction": "other", "method": "single_candidate"}
+{"sample_id": 268, "options": ["labelling/misdescription"], "response": null, "prediction": "labelling/misdescription", "method": "single_candidate"}
+{"sample_id": 279, "options": ["glass fragment"], "response": null, "prediction": "glass fragment", "method": "single_candidate"}
+{"sample_id": 287, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 300, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 308, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 311, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 319, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 327, "options": ["sulphur dioxide"], "response": null, "prediction": "sulphur dioxide", "method": "single_candidate"}
+{"sample_id": 335, "options": ["sesame seeds and products thereof"], "response": null, "prediction": "sesame seeds and products thereof", "method": "single_candidate"}
+{"sample_id": 341, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 379, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 380, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 386, "options": ["other"], "response": null, "prediction": "other", "method": "single_candidate"}
+{"sample_id": 390, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 398, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 402, "options": ["bacillus spp."], "response": null, "prediction": "bacillus spp.", "method": "single_candidate"}
+{"sample_id": 409, "options": ["incorrect labeling"], "response": null, "prediction": "incorrect labeling", "method": "single_candidate"}
+{"sample_id": 412, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 428, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 449, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 468, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 469, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 472, "options": ["other"], "response": null, "prediction": "other", "method": "single_candidate"}
+{"sample_id": 473, "options": ["other not classified"], "response": null, "prediction": "other not classified", "method": "single_candidate"}
+{"sample_id": 476, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 478, "options": ["labelling/misdescription"], "response": null, "prediction": "labelling/misdescription", "method": "single_candidate"}
+{"sample_id": 480, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 484, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 492, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 501, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 509, "options": ["labelling/misdescription"], "response": null, "prediction": "labelling/misdescription", "method": "single_candidate"}
+{"sample_id": 516, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 526, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 530, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 531, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 537, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 541, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 557, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 560, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 565, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 567, "options": ["labelling/misdescription"], "response": null, "prediction": "labelling/misdescription", "method": "single_candidate"}
+{"sample_id": 579, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 581, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 585, "options": ["almond"], "response": null, "prediction": "almond", "method": "single_candidate"}
+{"sample_id": 588, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 593, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 606, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 616, "options": ["labelling/misdescription"], "response": null, "prediction": "labelling/misdescription", "method": "single_candidate"}
+{"sample_id": 621, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 628, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 652, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 659, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 663, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 674, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 694, "options": ["other"], "response": null, "prediction": "other", "method": "single_candidate"}
+{"sample_id": 697, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 703, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 716, "options": ["bacillus spp."], "response": null, "prediction": "bacillus spp.", "method": "single_candidate"}
+{"sample_id": 720, "options": ["high content of cyanide"], "response": null, "prediction": "high content of cyanide", "method": "single_candidate"}
+{"sample_id": 722, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 723, "options": ["chemical compound (high content)"], "response": null, "prediction": "chemical compound (high content)", "method": "single_candidate"}
+{"sample_id": 724, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 737, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 740, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 741, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 745, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 748, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 761, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 768, "options": ["microbiological contamination"], "response": null, "prediction": "microbiological contamination", "method": "single_candidate"}
+{"sample_id": 773, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 783, "options": ["glass fragment"], "response": null, "prediction": "glass fragment", "method": "single_candidate"}
+{"sample_id": 800, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 813, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 814, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 825, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 828, "options": ["pecan nut"], "response": null, "prediction": "pecan nut", "method": "single_candidate"}
+{"sample_id": 831, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 833, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 845, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 855, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 871, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 880, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 883, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 891, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 906, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 922, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 929, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 932, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 935, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 952, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 957, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 958, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 961, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 973, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 983, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 986, "options": ["bacillus spp."], "response": null, "prediction": "bacillus spp.", "method": "single_candidate"}
+{"sample_id": 1002, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1017, "options": ["undeclared additive"], "response": null, "prediction": "undeclared additive", "method": "single_candidate"}
+{"sample_id": 1046, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1066, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 1101, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 1112, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 1116, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 1120, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 1125, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 1131, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 1134, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 1135, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 1148, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1150, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1162, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1168, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 1169, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1180, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1181, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1183, "options": ["clostridium botulinum"], "response": null, "prediction": "clostridium botulinum", "method": "single_candidate"}
+{"sample_id": 1184, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1187, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1205, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1212, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 1222, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 1223, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1224, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1225, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1228, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1230, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 1242, "options": ["glass fragment"], "response": null, "prediction": "glass fragment", "method": "single_candidate"}
+{"sample_id": 1252, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 1269, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 1274, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 1291, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 1296, "options": ["walnut"], "response": null, "prediction": "walnut", "method": "single_candidate"}
+{"sample_id": 1298, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 1303, "options": ["spoilage"], "response": null, "prediction": "spoilage", "method": "single_candidate"}
+{"sample_id": 1314, "options": ["spoilage"], "response": null, "prediction": "spoilage", "method": "single_candidate"}
+{"sample_id": 1317, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 1328, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 1331, "options": ["fish and products thereof"], "response": null, "prediction": "fish and products thereof", "method": "single_candidate"}
+{"sample_id": 1332, "options": ["damaged packaging"], "response": null, "prediction": "damaged packaging", "method": "single_candidate"}
+{"sample_id": 1337, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 1355, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 1357, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 1385, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 1391, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 1395, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1406, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 1411, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 1413, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 1427, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 1443, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1445, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 1449, "options": ["processing"], "response": null, "prediction": "processing", "method": "single_candidate"}
+{"sample_id": 1455, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 1460, "options": ["fish and products thereof"], "response": null, "prediction": "fish and products thereof", "method": "single_candidate"}
+{"sample_id": 1461, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 1463, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 1472, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1477, "options": ["sesame seeds and products thereof"], "response": null, "prediction": "sesame seeds and products thereof", "method": "single_candidate"}
+{"sample_id": 1483, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 1491, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 1498, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 1500, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 1501, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 1503, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 1523, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 1526, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 1527, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 1542, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 1555, "options": ["glass fragment"], "response": null, "prediction": "glass fragment", "method": "single_candidate"}
+{"sample_id": 1558, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 1561, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 1563, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 1567, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 1574, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1578, "options": ["cyclospora"], "response": null, "prediction": "cyclospora", "method": "single_candidate"}
+{"sample_id": 1579, "options": ["other"], "response": null, "prediction": "other", "method": "single_candidate"}
+{"sample_id": 1593, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 1600, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 1610, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 1645, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 1652, "options": ["bulging packaging"], "response": null, "prediction": "bulging packaging", "method": "single_candidate"}
+{"sample_id": 1655, "options": ["mustard and products thereof"], "response": null, "prediction": "mustard and products thereof", "method": "single_candidate"}
+{"sample_id": 1662, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 1664, "options": ["insects"], "response": null, "prediction": "insects", "method": "single_candidate"}
+{"sample_id": 1670, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1673, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 1674, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 1675, "options": ["insects"], "response": null, "prediction": "insects", "method": "single_candidate"}
+{"sample_id": 1686, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 1688, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 1704, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 1721, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 1726, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 1727, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 1728, "options": ["poor or insufficient controls"], "response": null, "prediction": "poor or insufficient controls", "method": "single_candidate"}
+{"sample_id": 1729, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 1734, "options": ["other not classified"], "response": null, "prediction": "other not classified", "method": "single_candidate"}
+{"sample_id": 1745, "options": ["mustard and products thereof"], "response": null, "prediction": "mustard and products thereof", "method": "single_candidate"}
+{"sample_id": 1746, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 1758, "options": ["glass fragment"], "response": null, "prediction": "glass fragment", "method": "single_candidate"}
+{"sample_id": 1765, "options": ["poor or insufficient controls"], "response": null, "prediction": "poor or insufficient controls", "method": "single_candidate"}
+{"sample_id": 1768, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 1787, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 1791, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 1795, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 1801, "options": ["almond"], "response": null, "prediction": "almond", "method": "single_candidate"}
+{"sample_id": 1807, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 1812, "options": ["bulging packaging"], "response": null, "prediction": "bulging packaging", "method": "single_candidate"}
+{"sample_id": 1822, "options": ["staphylococcus"], "response": null, "prediction": "staphylococcus", "method": "single_candidate"}
+{"sample_id": 1823, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 1828, "options": ["other"], "response": null, "prediction": "other", "method": "single_candidate"}
+{"sample_id": 1831, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 1832, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 1837, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 1845, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 1846, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 1854, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 1855, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 1861, "options": ["insufficient labelling/documentation"], "response": null, "prediction": "insufficient labelling/documentation", "method": "single_candidate"}
+{"sample_id": 1862, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 1863, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 1873, "options": ["unauthorised colour sudan 4"], "response": null, "prediction": "unauthorised colour sudan 4", "method": "single_candidate"}
+{"sample_id": 1880, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 1884, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 1885, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 1886, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 1889, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 1898, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 1909, "options": ["mustard and products thereof"], "response": null, "prediction": "mustard and products thereof", "method": "single_candidate"}
+{"sample_id": 1910, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 1915, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 1926, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 1941, "options": ["bone fragment"], "response": null, "prediction": "bone fragment", "method": "single_candidate"}
+{"sample_id": 1956, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 1970, "options": ["coliforms"], "response": null, "prediction": "coliforms", "method": "single_candidate"}
+{"sample_id": 1989, "options": ["walnut"], "response": null, "prediction": "walnut", "method": "single_candidate"}
+{"sample_id": 1994, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 2003, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2011, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 2014, "options": ["bulging packaging"], "response": null, "prediction": "bulging packaging", "method": "single_candidate"}
+{"sample_id": 2015, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 2019, "options": ["walnut"], "response": null, "prediction": "walnut", "method": "single_candidate"}
+{"sample_id": 2032, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 2043, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 2052, "options": ["fish and products thereof"], "response": null, "prediction": "fish and products thereof", "method": "single_candidate"}
+{"sample_id": 2067, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2069, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2073, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 2081, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 2087, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2092, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 2097, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 2099, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 2107, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 2113, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 2114, "options": ["clostridium botulinum"], "response": null, "prediction": "clostridium botulinum", "method": "single_candidate"}
+{"sample_id": 2121, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 2126, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 2129, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2137, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 2142, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 2148, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 2154, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2155, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2159, "options": ["incorrect use by dates"], "response": null, "prediction": "incorrect use by dates", "method": "single_candidate"}
+{"sample_id": 2160, "options": ["processing"], "response": null, "prediction": "processing", "method": "single_candidate"}
+{"sample_id": 2161, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 2178, "options": ["sesame seeds and products thereof"], "response": null, "prediction": "sesame seeds and products thereof", "method": "single_candidate"}
+{"sample_id": 2180, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 2209, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2212, "options": ["rubber fragments"], "response": null, "prediction": "rubber fragments", "method": "single_candidate"}
+{"sample_id": 2223, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 2227, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 2229, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2245, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 2246, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 2250, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 2252, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 2253, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 2264, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 2265, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 2269, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 2293, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 2303, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 2311, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 2313, "options": ["clostridium botulinum"], "response": null, "prediction": "clostridium botulinum", "method": "single_candidate"}
+{"sample_id": 2328, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 2344, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2347, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2351, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2353, "options": ["almond"], "response": null, "prediction": "almond", "method": "single_candidate"}
+{"sample_id": 2357, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2358, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2361, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 2364, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2378, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2380, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2383, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 2392, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 2396, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 2412, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2420, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2427, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 2428, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2431, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2438, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2442, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2445, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 2450, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 2456, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2460, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2475, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2482, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2493, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 2495, "options": ["incorrect use by dates"], "response": null, "prediction": "incorrect use by dates", "method": "single_candidate"}
+{"sample_id": 2517, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 2526, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2529, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2535, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2542, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 2544, "options": ["other"], "response": null, "prediction": "other", "method": "single_candidate"}
+{"sample_id": 2590, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 2595, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 2597, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2600, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 2604, "options": ["heavy metals"], "response": null, "prediction": "heavy metals", "method": "single_candidate"}
+{"sample_id": 2607, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 2612, "options": ["rubber fragments"], "response": null, "prediction": "rubber fragments", "method": "single_candidate"}
+{"sample_id": 2620, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 2621, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 2624, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 2632, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 2639, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 2655, "options": ["pieces of wood"], "response": null, "prediction": "pieces of wood", "method": "single_candidate"}
+{"sample_id": 2659, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 2694, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 2701, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 2707, "options": ["improper conditions"], "response": null, "prediction": "improper conditions", "method": "single_candidate"}
+{"sample_id": 2714, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 2720, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 2730, "options": ["e 425 - konjac unauthorised"], "response": null, "prediction": "e 425 - konjac unauthorised", "method": "single_candidate"}
+{"sample_id": 2733, "options": ["mustard and products thereof"], "response": null, "prediction": "mustard and products thereof", "method": "single_candidate"}
+{"sample_id": 2743, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 2749, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 2757, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 2759, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 2767, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 2774, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 2784, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 2792, "options": ["clostridium botulinum"], "response": null, "prediction": "clostridium botulinum", "method": "single_candidate"}
+{"sample_id": 2793, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 2807, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 2834, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 2840, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 2850, "options": ["other"], "response": null, "prediction": "other", "method": "single_candidate"}
+{"sample_id": 2877, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 2882, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2901, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 2908, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 2916, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 2918, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 2923, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2925, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2931, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2939, "options": ["glass fragment"], "response": null, "prediction": "glass fragment", "method": "single_candidate"}
+{"sample_id": 2945, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 2952, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 2953, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 2999, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 3009, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 3015, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 3018, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3020, "options": ["incorrect use by dates"], "response": null, "prediction": "incorrect use by dates", "method": "single_candidate"}
+{"sample_id": 3023, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 3027, "options": ["walnut"], "response": null, "prediction": "walnut", "method": "single_candidate"}
+{"sample_id": 3028, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 3036, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3037, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 3055, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 3067, "options": ["incorrect use by dates"], "response": null, "prediction": "incorrect use by dates", "method": "single_candidate"}
+{"sample_id": 3082, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 3091, "options": ["moulds"], "response": null, "prediction": "moulds", "method": "single_candidate"}
+{"sample_id": 3099, "options": ["almond"], "response": null, "prediction": "almond", "method": "single_candidate"}
+{"sample_id": 3116, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 3124, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 3128, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 3129, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3144, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3151, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3161, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3164, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3168, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 3170, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 3188, "options": ["enteroviruses"], "response": null, "prediction": "enteroviruses", "method": "single_candidate"}
+{"sample_id": 3190, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 3195, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3203, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3207, "options": ["spoilage"], "response": null, "prediction": "spoilage", "method": "single_candidate"}
+{"sample_id": 3218, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 3224, "options": ["glass fragment"], "response": null, "prediction": "glass fragment", "method": "single_candidate"}
+{"sample_id": 3245, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 3247, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 3260, "options": ["Aflatoxin"], "response": null, "prediction": "Aflatoxin", "method": "single_candidate"}
+{"sample_id": 3261, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 3262, "options": ["other"], "response": null, "prediction": "other", "method": "single_candidate"}
+{"sample_id": 3263, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 3273, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 3279, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 3280, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3287, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3289, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3295, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3315, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3357, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 3363, "options": ["other not classified chemical hazards"], "response": null, "prediction": "other not classified chemical hazards", "method": "single_candidate"}
+{"sample_id": 3365, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 3369, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 3377, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3394, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3413, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 3427, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 3435, "options": ["heavy metals"], "response": null, "prediction": "heavy metals", "method": "single_candidate"}
+{"sample_id": 3469, "options": ["mustard and products thereof"], "response": null, "prediction": "mustard and products thereof", "method": "single_candidate"}
+{"sample_id": 3470, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 3471, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 3479, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 3489, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3492, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 3497, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3498, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 3527, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 3535, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 3545, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3565, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 3566, "options": ["e 425 - konjac unauthorised"], "response": null, "prediction": "e 425 - konjac unauthorised", "method": "single_candidate"}
+{"sample_id": 3579, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 3580, "options": ["yeasts"], "response": null, "prediction": "yeasts", "method": "single_candidate"}
+{"sample_id": 3622, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 3632, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 3633, "options": ["pecan nut"], "response": null, "prediction": "pecan nut", "method": "single_candidate"}
+{"sample_id": 3636, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 3639, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 3646, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3655, "options": ["cashew"], "response": null, "prediction": "cashew", "method": "single_candidate"}
+{"sample_id": 3672, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 3704, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 3726, "options": ["other"], "response": null, "prediction": "other", "method": "single_candidate"}
+{"sample_id": 3739, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 3752, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 3753, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 3755, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 3797, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 3802, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 3805, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 3810, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 3811, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 3816, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 3837, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 3859, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 3861, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 3864, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3865, "options": ["other"], "response": null, "prediction": "other", "method": "single_candidate"}
+{"sample_id": 3871, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3874, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 3879, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3885, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 3888, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 3890, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 3898, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 3907, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 3917, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 3918, "options": ["rubber fragments"], "response": null, "prediction": "rubber fragments", "method": "single_candidate"}
+{"sample_id": 3935, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 3936, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 3937, "options": ["pistachio nut"], "response": null, "prediction": "pistachio nut", "method": "single_candidate"}
+{"sample_id": 3944, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 3950, "options": ["cyclospora"], "response": null, "prediction": "cyclospora", "method": "single_candidate"}
+{"sample_id": 3975, "options": ["glass fragment"], "response": null, "prediction": "glass fragment", "method": "single_candidate"}
+{"sample_id": 3981, "options": ["insects"], "response": null, "prediction": "insects", "method": "single_candidate"}
+{"sample_id": 3994, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 4005, "options": ["high content of copper"], "response": null, "prediction": "high content of copper", "method": "single_candidate"}
+{"sample_id": 4015, "options": ["mustard and products thereof"], "response": null, "prediction": "mustard and products thereof", "method": "single_candidate"}
+{"sample_id": 4017, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 4025, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4034, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4035, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4044, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 4045, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4060, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 4062, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4087, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 4089, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4099, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 4104, "options": ["fish and products thereof"], "response": null, "prediction": "fish and products thereof", "method": "single_candidate"}
+{"sample_id": 4128, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 4130, "options": ["glass fragment"], "response": null, "prediction": "glass fragment", "method": "single_candidate"}
+{"sample_id": 4146, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4153, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 4158, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 4162, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4173, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 4176, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 4182, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4186, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4191, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 4195, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 4202, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 4208, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 4226, "options": ["packaging defect"], "response": null, "prediction": "packaging defect", "method": "single_candidate"}
+{"sample_id": 4241, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 4250, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4252, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4262, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 4275, "options": ["glass fragment"], "response": null, "prediction": "glass fragment", "method": "single_candidate"}
+{"sample_id": 4288, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 4296, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 4304, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 4309, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 4319, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4345, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 4350, "options": ["cronobacter spp"], "response": null, "prediction": "cronobacter spp", "method": "single_candidate"}
+{"sample_id": 4355, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 4356, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 4392, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 4395, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 4398, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 4408, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 4411, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 4417, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 4418, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4461, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 4472, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4474, "options": ["altered organoleptic characteristics"], "response": null, "prediction": "altered organoleptic characteristics", "method": "single_candidate"}
+{"sample_id": 4481, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 4485, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 4486, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 4487, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 4496, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 4497, "options": ["pecan nut"], "response": null, "prediction": "pecan nut", "method": "single_candidate"}
+{"sample_id": 4517, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 4520, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4530, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 4532, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 4533, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 4535, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 4543, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 4561, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 4567, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 4569, "options": ["processing"], "response": null, "prediction": "processing", "method": "single_candidate"}
+{"sample_id": 4574, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 4575, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4586, "options": ["glass fragment"], "response": null, "prediction": "glass fragment", "method": "single_candidate"}
+{"sample_id": 4592, "options": ["cashew"], "response": null, "prediction": "cashew", "method": "single_candidate"}
+{"sample_id": 4598, "options": ["pahs"], "response": null, "prediction": "pahs", "method": "single_candidate"}
+{"sample_id": 4607, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 4610, "options": ["chemical compound (high content)"], "response": null, "prediction": "chemical compound (high content)", "method": "single_candidate"}
+{"sample_id": 4614, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 4621, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4622, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 4625, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 4626, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4628, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 4630, "options": ["walnut"], "response": null, "prediction": "walnut", "method": "single_candidate"}
+{"sample_id": 4632, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 4633, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 4638, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4644, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4651, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 4660, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4663, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4665, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4666, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4681, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4682, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 4683, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4684, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 4685, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4686, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 4707, "options": ["bone fragment"], "response": null, "prediction": "bone fragment", "method": "single_candidate"}
+{"sample_id": 4729, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 4739, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 4752, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4755, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 4766, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 4779, "options": ["rubber fragments"], "response": null, "prediction": "rubber fragments", "method": "single_candidate"}
+{"sample_id": 4780, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 4789, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 4794, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4796, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 4812, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4821, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4850, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4852, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4857, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4862, "options": ["other not classified chemical hazards"], "response": null, "prediction": "other not classified chemical hazards", "method": "single_candidate"}
+{"sample_id": 4866, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4887, "options": ["incorrect use by dates"], "response": null, "prediction": "incorrect use by dates", "method": "single_candidate"}
+{"sample_id": 4889, "options": ["cashew"], "response": null, "prediction": "cashew", "method": "single_candidate"}
+{"sample_id": 4894, "options": ["sesame seeds and products thereof"], "response": null, "prediction": "sesame seeds and products thereof", "method": "single_candidate"}
+{"sample_id": 4925, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 4927, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 4928, "options": ["almond"], "response": null, "prediction": "almond", "method": "single_candidate"}
+{"sample_id": 4932, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 4937, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4938, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 4941, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 4957, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4967, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 4971, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 4979, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4986, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4988, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 4991, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 5011, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 5015, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 5016, "options": ["processing"], "response": null, "prediction": "processing", "method": "single_candidate"}
+{"sample_id": 5017, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 5018, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 5048, "options": ["moulds"], "response": null, "prediction": "moulds", "method": "single_candidate"}
+{"sample_id": 5051, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 5057, "options": ["heavy metals"], "response": null, "prediction": "heavy metals", "method": "single_candidate"}
+{"sample_id": 5058, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 5061, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 5098, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 5109, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 5113, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 5142, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 5143, "options": ["chemical compound (unauthorised)"], "response": null, "prediction": "chemical compound (unauthorised)", "method": "single_candidate"}
+{"sample_id": 5158, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 5172, "options": ["microbiological contamination"], "response": null, "prediction": "microbiological contamination", "method": "single_candidate"}
+{"sample_id": 5180, "options": ["other not classified chemical hazards"], "response": null, "prediction": "other not classified chemical hazards", "method": "single_candidate"}
+{"sample_id": 5187, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 5205, "options": ["almond"], "response": null, "prediction": "almond", "method": "single_candidate"}
+{"sample_id": 5214, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 5235, "options": ["other not classified"], "response": null, "prediction": "other not classified", "method": "single_candidate"}
+{"sample_id": 5242, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 5245, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 5248, "options": ["moulds"], "response": null, "prediction": "moulds", "method": "single_candidate"}
+{"sample_id": 5263, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 5275, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 5277, "options": ["fish and products thereof"], "response": null, "prediction": "fish and products thereof", "method": "single_candidate"}
+{"sample_id": 5288, "options": ["undeclared additive"], "response": null, "prediction": "undeclared additive", "method": "single_candidate"}
+{"sample_id": 5289, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 5347, "options": ["moulds"], "response": null, "prediction": "moulds", "method": "single_candidate"}
+{"sample_id": 5375, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 5378, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 5403, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 5405, "options": ["other not classified"], "response": null, "prediction": "other not classified", "method": "single_candidate"}
+{"sample_id": 5418, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 5420, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 5437, "options": ["sulphur dioxide"], "response": null, "prediction": "sulphur dioxide", "method": "single_candidate"}
+{"sample_id": 5471, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 5475, "options": ["heavy metals"], "response": null, "prediction": "heavy metals", "method": "single_candidate"}
+{"sample_id": 5484, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 5496, "options": ["almond"], "response": null, "prediction": "almond", "method": "single_candidate"}
+{"sample_id": 5500, "options": ["unauthorised substance ethylene oxide"], "response": null, "prediction": "unauthorised substance ethylene oxide", "method": "single_candidate"}
+{"sample_id": 5503, "options": ["unauthorised substance ethylene oxide"], "response": null, "prediction": "unauthorised substance ethylene oxide", "method": "single_candidate"}
+{"sample_id": 5504, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 5520, "options": ["stones"], "response": null, "prediction": "stones", "method": "single_candidate"}
+{"sample_id": 5526, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 5546, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 5548, "options": ["hazelnut"], "response": null, "prediction": "hazelnut", "method": "single_candidate"}
+{"sample_id": 5554, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 5567, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 5580, "options": ["toxin"], "response": null, "prediction": "toxin", "method": "single_candidate"}
+{"sample_id": 5601, "options": ["mustard and products thereof"], "response": null, "prediction": "mustard and products thereof", "method": "single_candidate"}
+{"sample_id": 5604, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 5606, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 5626, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 5628, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 5634, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 5652, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 5671, "options": ["stones"], "response": null, "prediction": "stones", "method": "single_candidate"}
+{"sample_id": 5673, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 5674, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 5678, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 5684, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 5699, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 5703, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 5715, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 5730, "options": ["sesame seeds and products thereof"], "response": null, "prediction": "sesame seeds and products thereof", "method": "single_candidate"}
+{"sample_id": 5746, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 5760, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 5771, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 5777, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 5785, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 5796, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 5803, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 5805, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 5812, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 5813, "options": ["walnut"], "response": null, "prediction": "walnut", "method": "single_candidate"}
+{"sample_id": 5830, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 5837, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 5852, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 5883, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 5888, "options": ["other not classified"], "response": null, "prediction": "other not classified", "method": "single_candidate"}
+{"sample_id": 5897, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 5903, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 5915, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 5921, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 5930, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 5965, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 5971, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 5973, "options": ["glass fragment"], "response": null, "prediction": "glass fragment", "method": "single_candidate"}
+{"sample_id": 5974, "options": ["glass fragment"], "response": null, "prediction": "glass fragment", "method": "single_candidate"}
+{"sample_id": 5998, "options": ["molluscs and products thereof"], "response": null, "prediction": "molluscs and products thereof", "method": "single_candidate"}
+{"sample_id": 5999, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 6006, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 6011, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 6013, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 6014, "options": ["spoilage"], "response": null, "prediction": "spoilage", "method": "single_candidate"}
+{"sample_id": 6016, "options": ["mustard and products thereof"], "response": null, "prediction": "mustard and products thereof", "method": "single_candidate"}
+{"sample_id": 6025, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 6048, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 6051, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 6061, "options": ["rubber fragments"], "response": null, "prediction": "rubber fragments", "method": "single_candidate"}
+{"sample_id": 6062, "options": ["unauthorised substance ethylene oxide"], "response": null, "prediction": "unauthorised substance ethylene oxide", "method": "single_candidate"}
+{"sample_id": 6071, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 6076, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 6077, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 6079, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 6086, "options": ["glass fragment"], "response": null, "prediction": "glass fragment", "method": "single_candidate"}
+{"sample_id": 6089, "options": ["fish and products thereof"], "response": null, "prediction": "fish and products thereof", "method": "single_candidate"}
+{"sample_id": 6093, "options": ["unauthorised substance ethylene oxide"], "response": null, "prediction": "unauthorised substance ethylene oxide", "method": "single_candidate"}
+{"sample_id": 6140, "options": ["unauthorised substance ethylene oxide"], "response": null, "prediction": "unauthorised substance ethylene oxide", "method": "single_candidate"}
+{"sample_id": 6144, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 6163, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 6172, "options": ["pseudomonas spp."], "response": null, "prediction": "pseudomonas spp.", "method": "single_candidate"}
+{"sample_id": 6182, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 6186, "options": ["unauthorised substance ethylene oxide"], "response": null, "prediction": "unauthorised substance ethylene oxide", "method": "single_candidate"}
+{"sample_id": 6188, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 6194, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 6198, "options": ["sesame seeds and products thereof"], "response": null, "prediction": "sesame seeds and products thereof", "method": "single_candidate"}
+{"sample_id": 6206, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 6239, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 6240, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 6241, "options": ["unauthorised substance ethylene oxide"], "response": null, "prediction": "unauthorised substance ethylene oxide", "method": "single_candidate"}
+{"sample_id": 6273, "options": ["sulphur dioxide"], "response": null, "prediction": "sulphur dioxide", "method": "single_candidate"}
+{"sample_id": 6289, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 6294, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 6310, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 6314, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 6316, "options": ["toxin"], "response": null, "prediction": "toxin", "method": "single_candidate"}
+{"sample_id": 6323, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 6352, "options": ["fish and products thereof"], "response": null, "prediction": "fish and products thereof", "method": "single_candidate"}
+{"sample_id": 6368, "options": ["almond"], "response": null, "prediction": "almond", "method": "single_candidate"}
+{"sample_id": 6383, "options": ["unauthorised substance ethylene oxide"], "response": null, "prediction": "unauthorised substance ethylene oxide", "method": "single_candidate"}
+{"sample_id": 6387, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 6393, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 6403, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 6405, "options": ["pistachio nut"], "response": null, "prediction": "pistachio nut", "method": "single_candidate"}
+{"sample_id": 6439, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 6441, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 6443, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 6459, "options": ["high content of cyanide"], "response": null, "prediction": "high content of cyanide", "method": "single_candidate"}
+{"sample_id": 6467, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 6471, "options": ["hazelnut"], "response": null, "prediction": "hazelnut", "method": "single_candidate"}
+{"sample_id": 6473, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 6476, "options": ["clostridium botulinum"], "response": null, "prediction": "clostridium botulinum", "method": "single_candidate"}
+{"sample_id": 6490, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 6503, "options": ["chemical compound (unauthorised)"], "response": null, "prediction": "chemical compound (unauthorised)", "method": "single_candidate"}
+{"sample_id": 6506, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 6513, "options": ["enteroviruses"], "response": null, "prediction": "enteroviruses", "method": "single_candidate"}
+{"sample_id": 6520, "options": ["fish and products thereof"], "response": null, "prediction": "fish and products thereof", "method": "single_candidate"}
+{"sample_id": 6531, "options": ["cashew"], "response": null, "prediction": "cashew", "method": "single_candidate"}
+{"sample_id": 6547, "options": ["moulds"], "response": null, "prediction": "moulds", "method": "single_candidate"}
+{"sample_id": 6558, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 6566, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 6590, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 6613, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 6623, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 6624, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 6636, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 6641, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 6647, "options": ["incorrect use by dates"], "response": null, "prediction": "incorrect use by dates", "method": "single_candidate"}
+{"sample_id": 6650, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 6658, "options": ["hazelnut"], "response": null, "prediction": "hazelnut", "method": "single_candidate"}
+{"sample_id": 6665, "options": ["sesame seeds and products thereof"], "response": null, "prediction": "sesame seeds and products thereof", "method": "single_candidate"}
+{"sample_id": 6668, "options": ["cashew"], "response": null, "prediction": "cashew", "method": "single_candidate"}
+{"sample_id": 6672, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 6682, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 6694, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 6716, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 6748, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 6751, "options": ["toxin"], "response": null, "prediction": "toxin", "method": "single_candidate"}
+{"sample_id": 6755, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 6766, "options": ["other not classified"], "response": null, "prediction": "other not classified", "method": "single_candidate"}
+{"sample_id": 6768, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 6781, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 6782, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 6797, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 6799, "options": ["Aflatoxin"], "response": null, "prediction": "Aflatoxin", "method": "single_candidate"}
+{"sample_id": 6802, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 6805, "options": ["heavy metals"], "response": null, "prediction": "heavy metals", "method": "single_candidate"}
+{"sample_id": 6806, "options": ["staphylococcus"], "response": null, "prediction": "staphylococcus", "method": "single_candidate"}
+{"sample_id": 6821, "options": ["crustaceans and products thereof"], "response": null, "prediction": "crustaceans and products thereof", "method": "single_candidate"}
+{"sample_id": 6824, "options": ["sesame seeds and products thereof"], "response": null, "prediction": "sesame seeds and products thereof", "method": "single_candidate"}
+{"sample_id": 6836, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 6844, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 6853, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 6888, "options": ["unauthorised substance ethylene oxide"], "response": null, "prediction": "unauthorised substance ethylene oxide", "method": "single_candidate"}
+{"sample_id": 6926, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 6933, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 6938, "options": ["too high content of tetrahydrocannabinol (THC)"], "response": null, "prediction": "too high content of tetrahydrocannabinol (THC)", "method": "single_candidate"}
+{"sample_id": 6954, "options": ["patulin"], "response": null, "prediction": "patulin", "method": "single_candidate"}
+{"sample_id": 6955, "options": ["patulin"], "response": null, "prediction": "patulin", "method": "single_candidate"}
+{"sample_id": 6965, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 6972, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 6976, "options": ["unauthorised substance ethylene oxide"], "response": null, "prediction": "unauthorised substance ethylene oxide", "method": "single_candidate"}
+{"sample_id": 6979, "options": ["walnut"], "response": null, "prediction": "walnut", "method": "single_candidate"}
+{"sample_id": 6987, "options": ["sulphur dioxide"], "response": null, "prediction": "sulphur dioxide", "method": "single_candidate"}
+{"sample_id": 6991, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 6993, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 6996, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 7011, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 7088, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 7091, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 7098, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 7099, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 7121, "options": ["insects"], "response": null, "prediction": "insects", "method": "single_candidate"}
+{"sample_id": 7129, "options": ["bad smell / off odor"], "response": null, "prediction": "bad smell / off odor", "method": "single_candidate"}
+{"sample_id": 7145, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 7148, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 7171, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 7173, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 7175, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 7176, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 7179, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 7190, "options": ["sulphur dioxide and sulphites"], "response": null, "prediction": "sulphur dioxide and sulphites", "method": "single_candidate"}
+{"sample_id": 7205, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 7209, "options": ["norovirus"], "response": null, "prediction": "norovirus", "method": "single_candidate"}
+{"sample_id": 7215, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 7228, "options": ["norovirus"], "response": null, "prediction": "norovirus", "method": "single_candidate"}
+{"sample_id": 7241, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 7277, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 7303, "options": ["other not classified"], "response": null, "prediction": "other not classified", "method": "single_candidate"}
+{"sample_id": 7306, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 7327, "options": ["virus"], "response": null, "prediction": "virus", "method": "single_candidate"}
+{"sample_id": 7342, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 7345, "options": ["cashew"], "response": null, "prediction": "cashew", "method": "single_candidate"}
+{"sample_id": 7352, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 7354, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 7356, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 7358, "options": ["almond"], "response": null, "prediction": "almond", "method": "single_candidate"}
+{"sample_id": 7368, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 7373, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 7377, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 7381, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 7382, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 7394, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 7401, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 7418, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 7438, "options": ["norovirus"], "response": null, "prediction": "norovirus", "method": "single_candidate"}
+{"sample_id": 7447, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 7449, "options": ["norovirus"], "response": null, "prediction": "norovirus", "method": "single_candidate"}
+{"sample_id": 7482, "options": ["unauthorised substance sildenafil"], "response": null, "prediction": "unauthorised substance sildenafil", "method": "single_candidate"}
+{"sample_id": 7497, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 7506, "options": ["pecan nut"], "response": null, "prediction": "pecan nut", "method": "single_candidate"}
+{"sample_id": 7508, "options": ["cereals containing gluten and products thereof"], "response": null, "prediction": "cereals containing gluten and products thereof", "method": "single_candidate"}
+{"sample_id": 7509, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 7511, "options": ["salmonella"], "response": null, "prediction": "salmonella", "method": "single_candidate"}
+{"sample_id": 7515, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 7517, "options": ["alkaloids"], "response": null, "prediction": "alkaloids", "method": "single_candidate"}
+{"sample_id": 7520, "options": ["milk and products thereof"], "response": null, "prediction": "milk and products thereof", "method": "single_candidate"}
+{"sample_id": 7532, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 7538, "options": ["inspection issues"], "response": null, "prediction": "inspection issues", "method": "single_candidate"}
+{"sample_id": 100, "options": ["other", "other not classified", "alcohol content", "glass fragment", "pahs"], "response": "other not classified", "prediction": "other not classified", "method": "exact"}
+{"sample_id": 126, "options": ["incorrect labeling", "labelling/misdescription", "milk and products thereof", "undeclared additive", "allergens"], "response": "3. milk and products thereof", "prediction": "milk and products thereof", "method": "exact"}
+{"sample_id": 183, "options": ["chemical", "chemical compound (high content)", "heavy metals", "other not classified chemical hazards", "pahs"], "response": "2. chemical compound (high content)", "prediction": "chemical compound (high content)", "method": "exact"}
+{"sample_id": 275, "options": ["labelling/misdescription", "milk and products thereof", "allergens", "cereals containing gluten and products thereof", "incorrect labeling"], "response": "milk and products thereof", "prediction": "milk and products thereof", "method": "exact"}
+{"sample_id": 277, "options": ["other", "other not classified chemical hazards", "microbiological contamination", "other not classified biological hazards", "chlorine"], "response": "3. microbiological contamination", "prediction": "microbiological contamination", "method": "exact"}
+{"sample_id": 330, "options": ["labelling/misdescription", "allergens", "processing", "cereals containing gluten and products thereof", "incorrect labeling"], "response": "allergens", "prediction": "allergens", "method": "exact"}
+{"sample_id": 339, "options": ["incorrect labeling", "other", "labelling/misdescription", "improper packaging", "undeclared additive"], "response": "other", "prediction": "other", "method": "exact"}
+{"sample_id": 378, "options": ["sesame seeds and products thereof", "labelling/misdescription", "incorrect labeling", "mustard and products thereof", "allergens"], "response": "sesame seeds and products thereof", "prediction": "sesame seeds and products thereof", "method": "exact"}
+{"sample_id": 391, "options": ["labelling/misdescription", "incorrect labeling", "altered organoleptic characteristics", "e 425 - konjac unauthorised", "foreign bodies"], "response": "foreign bodies", "prediction": "foreign bodies", "method": "exact"}
+{"sample_id": 445, "options": ["foreign bodies", "stones", "glass fragment", "plastic fragment", "metal fragment"], "response": "1. foreign bodies", "prediction": "foreign bodies", "method": "exact"}
+{"sample_id": 488, "options": ["soybeans and products thereof", "cereals containing gluten and products thereof", "allergens", "labelling/misdescription", "incorrect labeling"], "response": "allergens", "prediction": "allergens", "method": "exact"}
+{"sample_id": 595, "options": ["high content of cyanide", "incorrect labeling", "amygdalin", "labelling/misdescription", "toxin"], "response": "amygdalin", "prediction": "amygdalin", "method": "exact"}
+{"sample_id": 630, "options": ["labelling/misdescription", "incorrect labeling", "other", "undeclared additive", "spoilage"], "response": "undeclared additive", "prediction": "undeclared additive", "method": "exact"}
+{"sample_id": 637, "options": ["peanuts and products thereof", "nuts", "brazil nut", "pecan nut", "pistachio nut"], "response": "1. peanuts and products thereof", "prediction": "peanuts and products thereof", "method": "exact"}
+{"sample_id": 736, "options": ["poor hygienic state", "improper conditions", "poor or insufficient controls", "unauthorised import", "listeria monocytogenes"], "response": "listeria monocytogenes", "prediction": "listeria monocytogenes", "method": "exact"}
+{"sample_id": 754, "options": ["other not classified chemical hazards", "other", "chlorine", "antibiotics, vet drugs", "chemical"], "response": "1. other not classified chemical hazards", "prediction": "other not classified chemical hazards", "method": "exact"}
+{"sample_id": 792, "options": ["other", "unauthorised placing on the market", "non compliance with HACCP", "unauthorised import", "incorrect labeling"], "response": "2. unauthorised placing on the market", "prediction": "unauthorised placing on the market", "method": "exact"}
+{"sample_id": 890, "options": ["milk and products thereof", "undeclared additive", "insufficient labelling/documentation", "other misbranding issues", "incorrect labeling"], "response": "1. milk and products thereof", "prediction": "milk and products thereof", "method": "exact"}
+{"sample_id": 928, "options": ["microbiological contamination", "spoilage", "other not classified", "other not classified chemical hazards", "bulging packaging"], "response": "1. microbiological contamination", "prediction": "microbiological contamination", "method": "exact"}
+{"sample_id": 980, "options": ["incorrect labeling", "incorrect use by dates", "insufficient labelling/documentation", "misbranding", "misdescription"], "response": "misbranding", "prediction": "misbranding", "method": "exact"}
+{"sample_id": 1045, "options": ["glass fragment", "foreign bodies", "metal fragment", "stones", "other not classified hazards for foreign bodies"], "response": "other not classified hazards for foreign bodies", "prediction": "other not classified hazards for foreign bodies", "method": "exact"}
+{"sample_id": 1051, "options": ["inspection issues", "incorrect use by dates", "unauthorised import", "incorrect labeling", "unauthorised placing on the market"], "response": "incorrect labeling", "prediction": "incorrect labeling", "method": "exact"}
+{"sample_id": 1052, "options": ["sulphur dioxide and sulphites", "soybeans and products thereof", "allergens", "cereals containing gluten and products thereof", "undeclared additive"], "response": "2. soybeans and products thereof", "prediction": "soybeans and products thereof", "method": "exact"}
+{"sample_id": 1062, "options": ["undeclared additive", "toxin", "incorrect labeling", "labelling/misdescription", "alkaloids"], "response": "labelling/misdescription", "prediction": "labelling/misdescription", "method": "exact"}
+{"sample_id": 1079, "options": ["other", "unauthorised import", "inspection issues", "non compliance with HACCP", "specified risk material (srm)"], "response": "other", "prediction": "other", "method": "exact"}
+{"sample_id": 1114, "options": ["soybeans and products thereof", "cereals containing gluten and products thereof", "allergens", "misbranding", "cereals"], "response": "3. allergens", "prediction": "allergens", "method": "exact"}
+{"sample_id": 1315, "options": ["cereals containing gluten and products thereof", "celery and products thereof", "product category/characteristics", "listeria monocytogenes", "cashew"], "response": "1. cereals containing gluten and products thereof", "prediction": "cereals containing gluten and products thereof", "method": "exact"}
+{"sample_id": 1327, "options": ["soybeans and products thereof", "cereals containing gluten and products thereof", "allergens", "misbranding", "other misbranding issues"], "response": "3. allergens", "prediction": "allergens", "method": "exact"}
+{"sample_id": 1392, "options": ["nuts", "other not classified allergen hazards", "almond", "pistachio nut", "peanuts and products thereof"], "response": "1. nuts", "prediction": "nuts", "method": "exact"}
+{"sample_id": 1431, "options": ["insufficient labelling/documentation", "incorrect labeling", "misbranding", "undeclared constituent", "undeclared additive"], "response": "misbranding", "prediction": "misbranding", "method": "exact"}
+{"sample_id": 1432, "options": ["cereals containing gluten and products thereof", "eggs and products thereof", "allergens", "soybeans and products thereof", "product category/characteristics"], "response": "allergens", "prediction": "allergens", "method": "exact"}
+{"sample_id": 1451, "options": ["other", "specified risk material (srm)", "other not classified hazards for foreign bodies", "unauthorised placing on the market", "non compliance with HACCP"], "response": "specified risk material (srm)", "prediction": "specified risk material (srm)", "method": "exact"}
+{"sample_id": 1452, "options": ["glass fragment", "other", "plastic fragment", "damaged packaging", "foreign bodies"], "response": "foreign bodies", "prediction": "foreign bodies", "method": "exact"}
+{"sample_id": 1462, "options": ["undeclared additive", "incorrect labeling", "insufficient labelling/documentation", "misbranding", "cereals containing gluten and products thereof"], "response": "1. undeclared additive", "prediction": "undeclared additive", "method": "exact"}
+{"sample_id": 1625, "options": ["fish and products thereof", "eggs and products thereof"], "response": "To determine the correct specific hazard, the report states: \"The products contain eggs and anchovies, known allergens, which are not declared on the product label.\" Both are listed, but looking at the standard categorization or the primary ambiguity (anchovies being a type of fish), let's check the options provided:\n1. fish and products thereof\n2. eggs and products thereof\n\nSince both are undeclared allergens, and usually, multi-allergen recalls may match either, let's re-read carefully. The dressing contained caesar dressing (which contains anchovies and eggs). The options list them separately. Wait, the prompt asks for \"the specific hazard in this report\". Both eggs and fish are present. However, standard multiple-choice format typically highlights the primary ones or expects one if it's a single-choice question. Let's look closely at the text: \"eggs and anchovies\". Since \"fish and products thereof\" and \"eggs and products thereof\" are both standard allergen categories, let's select one based on the primary or first mentioned, or list both if allowed, but the instruction says \"Which of the following is the specific hazard in this report (e.g. a pathogen, allergen or contaminant", "prediction": "fish and products thereof", "method": "fallback"}
+{"sample_id": 1632, "options": ["other", "incorrect labeling", "antibiotics, vet drugs", "undeclared additive", "other not classified"], "response": "other", "prediction": "other", "method": "exact"}
+{"sample_id": 1635, "options": ["undeclared additive", "cereals containing gluten and products thereof", "incorrect labeling", "insufficient labelling/documentation", "misbranding"], "response": "incorrect labeling", "prediction": "incorrect labeling", "method": "exact"}
+{"sample_id": 1738, "options": ["nuts", "peanuts and products thereof", "brazil nut", "pecan nut", "cashew"], "response": "2. peanuts and products thereof", "prediction": "peanuts and products thereof", "method": "exact"}
+{"sample_id": 1769, "options": ["bulging packaging", "damaged packaging", "other not classified", "packaging defect", "incorrect labeling"], "response": "packaging defect", "prediction": "packaging defect", "method": "exact"}
+{"sample_id": 1779, "options": ["sulphur dioxide and sulphites", "soybeans and products thereof", "incorrect labeling", "allergens", "sulphur dioxide"], "response": "2. soybeans and products thereof", "prediction": "soybeans and products thereof", "method": "exact"}
+{"sample_id": 1813, "options": ["stones", "glass fragment", "plastic fragment", "foreign bodies", "other"], "response": "other", "prediction": "other", "method": "exact"}
+{"sample_id": 1897, "options": ["labelling/misdescription", "salmonella", "allergens", "undeclared additive", "compositional deviation"], "response": "5. compositional deviation", "prediction": "compositional deviation", "method": "exact"}
+{"sample_id": 1964, "options": ["other", "non compliance with HACCP", "unauthorised import", "poor hygienic state", "unauthorised placing on the market"], "response": "other", "prediction": "other", "method": "exact"}
+{"sample_id": 2027, "options": ["foreign bodies", "glass fragment", "metal fragment", "stones", "other not classified hazards for foreign bodies"], "response": "1. foreign bodies", "prediction": "foreign bodies", "method": "exact"}
+{"sample_id": 2062, "options": ["processing", "improper conditions", "other not classified biological hazards", "clostridium botulinum", "staphylococcus"], "response": "other not classified biological hazards", "prediction": "other not classified biological hazards", "method": "exact"}
+{"sample_id": 2140, "options": ["poor or insufficient controls", "incorrect labeling", "processing", "improper conditions", "incorrect use by dates"], "response": "improper conditions", "prediction": "improper conditions", "method": "exact"}
+{"sample_id": 2296, "options": ["cereals containing gluten and products thereof", "allergens", "milk and products thereof", "labelling/misdescription", "incorrect labeling"], "response": "allergens", "prediction": "allergens", "method": "exact"}
+{"sample_id": 2312, "options": ["poor or insufficient controls", "incorrect labeling", "unauthorised import", "incorrect use by dates", "other misbranding issues"], "response": "incorrect use by dates", "prediction": "incorrect use by dates", "method": "exact"}
+{"sample_id": 2333, "options": ["incorrect labeling", "molluscs and products thereof", "soybeans and products thereof", "insufficient labelling/documentation", "crustaceans and products thereof"], "response": "molluscs and products thereof", "prediction": "molluscs and products thereof", "method": "exact"}
+{"sample_id": 2539, "options": ["crustaceans and products thereof", "other", "celery and products thereof", "cyclospora", "cronobacter spp"], "response": "1. crustaceans and products thereof", "prediction": "crustaceans and products thereof", "method": "exact"}
+{"sample_id": 2545, "options": ["eggs and products thereof", "misbranding", "soybeans and products thereof", "other misbranding issues", "fish and products thereof"], "response": "2. misbranding", "prediction": "misbranding", "method": "exact"}
+{"sample_id": 2708, "options": ["metal fragment", "plastic fragment", "foreign bodies", "other not classified hazards for foreign bodies", "stones"], "response": "plastic fragment", "prediction": "plastic fragment", "method": "exact"}
+{"sample_id": 2765, "options": ["nuts", "peanuts and products thereof", "brazil nut", "pecan nut", "other not classified allergen hazards"], "response": "peanuts and products thereof", "prediction": "peanuts and products thereof", "method": "exact"}
+{"sample_id": 2799, "options": ["brazil nut", "nuts", "mustard and products thereof", "pistachio nut", "rubber fragments"], "response": "brazil nut", "prediction": "brazil nut", "method": "exact"}
+{"sample_id": 2868, "options": ["cereals containing gluten and products thereof", "salmonella", "cereals", "product category/characteristics", "undeclared additive"], "response": "1. cereals containing gluten and products thereof", "prediction": "cereals containing gluten and products thereof", "method": "exact"}
+{"sample_id": 2932, "options": ["bulging packaging", "damaged packaging", "glass fragment", "packaging defect", "spoilage"], "response": "packaging defect", "prediction": "packaging defect", "method": "exact"}
+{"sample_id": 2951, "options": ["milk and products thereof", "allergens", "soybeans and products thereof", "other misbranding issues", "labelling/misdescription"], "response": "1. milk and products thereof", "prediction": "milk and products thereof", "method": "exact"}
+{"sample_id": 3021, "options": ["improper conditions", "taste disturbance", "bad smell / off odor", "other", "altered organoleptic characteristics"], "response": "altered organoleptic characteristics", "prediction": "altered organoleptic characteristics", "method": "exact"}
+{"sample_id": 3204, "options": ["processing", "poor or insufficient controls", "toxin", "novel food", "microbiological contamination"], "response": "Microbiological contamination", "prediction": "microbiological contamination", "method": "exact"}
+{"sample_id": 3220, "options": ["cereals containing gluten and products thereof", "incorrect labeling", "allergens", "nuts", "insufficient labelling/documentation"], "response": "allergens", "prediction": "allergens", "method": "exact"}
+{"sample_id": 3472, "options": ["bad smell / off odor", "taste disturbance", "escherichia coli", "spoilage", "altered organoleptic characteristics"], "response": "altered organoleptic characteristics", "prediction": "altered organoleptic characteristics", "method": "exact"}
+{"sample_id": 3552, "options": ["processing", "spoilage", "improper conditions", "salmonella", "taste disturbance"], "response": "2. spoilage", "prediction": "spoilage", "method": "exact"}
+{"sample_id": 3641, "options": ["nuts", "cashew", "other not classified allergen hazards", "pistachio nut", "brazil nut"], "response": "cashew", "prediction": "cashew", "method": "exact"}
+{"sample_id": 3766, "options": ["improper conditions", "escherichia coli", "bacillus spp.", "enteroviruses", "spoilage"], "response": "improper conditions", "prediction": "improper conditions", "method": "exact"}
+{"sample_id": 3772, "options": ["inspection issues", "misdescription", "cereals containing gluten and products thereof", "other misbranding issues", "eggs and products thereof"], "response": "inspection issues", "prediction": "inspection issues", "method": "exact"}
+{"sample_id": 3881, "options": ["packaging defect", "bulging packaging", "damaged packaging", "glass fragment", "other not classified"], "response": "bulging packaging", "prediction": "bulging packaging", "method": "exact"}
+{"sample_id": 3949, "options": ["misbranding", "insufficient labelling/documentation", "inspection issues", "fish and products thereof", "incorrect labeling"], "response": "misbranding", "prediction": "misbranding", "method": "exact"}
+{"sample_id": 4020, "options": ["incorrect labeling", "labelling/misdescription", "cereals containing gluten and products thereof", "insufficient labelling/documentation", "soybeans and products thereof"], "response": "3. cereals containing gluten and products thereof", "prediction": "cereals containing gluten and products thereof", "method": "exact"}
+{"sample_id": 4150, "options": ["other not classified", "unauthorised import", "incorrect labeling", "poor or insufficient controls", "other"], "response": "4. poor or insufficient controls", "prediction": "poor or insufficient controls", "method": "exact"}
+{"sample_id": 4190, "options": ["incorrect labeling", "undeclared additive", "labelling/misdescription", "cereals containing gluten and products thereof", "allergens"], "response": "labelling/misdescription", "prediction": "labelling/misdescription", "method": "exact"}
+{"sample_id": 4231, "options": ["glass fragment", "stones", "other", "foreign bodies", "plastic fragment"], "response": "4. foreign bodies", "prediction": "foreign bodies", "method": "exact"}
+{"sample_id": 4285, "options": ["clostridium botulinum", "poor or insufficient controls", "improper conditions", "other not classified", "processing"], "response": "1. clostridium botulinum", "prediction": "clostridium botulinum", "method": "exact"}
+{"sample_id": 4300, "options": ["incorrect labeling", "insufficient labelling/documentation", "other misbranding issues", "fish and products thereof", "misbranding"], "response": "other misbranding issues", "prediction": "other misbranding issues", "method": "exact"}
+{"sample_id": 4314, "options": ["soybeans and products thereof", "milk and products thereof", "allergens", "other misbranding issues", "cereals containing gluten and products thereof"], "response": "3. allergens", "prediction": "allergens", "method": "exact"}
+{"sample_id": 4477, "options": ["incorrect labeling", "insufficient labelling/documentation", "misbranding", "other misbranding issues", "undeclared constituent"], "response": "misbranding", "prediction": "misbranding", "method": "exact"}
+{"sample_id": 4676, "options": ["incorrect labeling", "insufficient labelling/documentation", "misbranding", "poor or insufficient controls", "non compliance with HACCP"], "response": "misbranding", "prediction": "misbranding", "method": "exact"}
+{"sample_id": 4711, "options": ["incorrect labeling", "insufficient labelling/documentation", "misbranding", "undeclared additive", "listeria monocytogenes"], "response": "misbranding", "prediction": "misbranding", "method": "exact"}
+{"sample_id": 5002, "options": ["vibrio spp", "coliforms", "other", "cyclospora", "enteroviruses"], "response": "1. vibrio spp", "prediction": "vibrio spp", "method": "exact"}
+{"sample_id": 5014, "options": ["paralytic shellfish poisoning (psp) toxins", "other", "antibiotics, vet drugs", "ochratoxin", "cyclospora"], "response": "1. paralytic shellfish poisoning (psp) toxins", "prediction": "paralytic shellfish poisoning (psp) toxins", "method": "exact"}
+{"sample_id": 5147, "options": ["bulging packaging", "packaging defect", "damaged packaging", "other not classified", "glass fragment"], "response": "packaging defect", "prediction": "packaging defect", "method": "exact"}
+{"sample_id": 5252, "options": ["other", "incorrect labeling", "compositional deviation", "undeclared additive", "chlorine"], "response": "undeclared additive", "prediction": "undeclared additive", "method": "exact"}
+{"sample_id": 5331, "options": ["other", "heavy metals", "stones", "alkaloids", "high content of vitamins"], "response": "1. other", "prediction": "other", "method": "exact"}
+{"sample_id": 5543, "options": ["other not classified biological hazards", "microbiological contamination", "clostridium botulinum", "cronobacter spp", "vibrio spp"], "response": "microbiological contamination", "prediction": "microbiological contamination", "method": "exact"}
+{"sample_id": 5603, "options": ["incorrect labeling", "misbranding", "insufficient labelling/documentation", "undeclared additive", "cereals containing gluten and products thereof"], "response": "misbranding", "prediction": "misbranding", "method": "exact"}
+{"sample_id": 5659, "options": ["cereals containing gluten and products thereof", "peanuts and products thereof", "allergens", "cashew", "insufficient labelling/documentation"], "response": "3. allergens", "prediction": "allergens", "method": "exact"}
+{"sample_id": 5696, "options": ["packaging defect", "damaged packaging", "improper packaging", "bulging packaging", "incorrect labeling"], "response": "packaging defect", "prediction": "packaging defect", "method": "exact"}
+{"sample_id": 5743, "options": ["processing", "non compliance with HACCP", "unauthorised placing on the market", "unauthorised import", "unfit for human consumption"], "response": "3. unauthorised placing on the market", "prediction": "unauthorised placing on the market", "method": "exact"}
+{"sample_id": 5768, "options": ["cereals containing gluten and products thereof", "fish and products thereof", "incorrect labeling", "eggs and products thereof", "allergens"], "response": "allergens", "prediction": "allergens", "method": "exact"}
+{"sample_id": 5868, "options": ["mustard and products thereof", "celery and products thereof"], "response": "1. mustard and products thereof", "prediction": "mustard and products thereof", "method": "exact"}
+{"sample_id": 5893, "options": ["milk and products thereof", "other misbranding issues", "allergens", "soybeans and products thereof", "incorrect labeling"], "response": "other misbranding issues", "prediction": "other misbranding issues", "method": "exact"}
+{"sample_id": 5950, "options": ["cereals containing gluten and products thereof", "pseudomonas spp.", "other", "insects", "almond"], "response": "other", "prediction": "other", "method": "exact"}
+{"sample_id": 6095, "options": ["other", "taste disturbance", "bad smell / off odor", "chlorine", "altered organoleptic characteristics"], "response": "altered organoleptic characteristics", "prediction": "altered organoleptic characteristics", "method": "exact"}
+{"sample_id": 6176, "options": ["clostridium botulinum", "other not classified biological hazards", "escherichia coli", "vibrio spp", "insects"], "response": "1. clostridium botulinum", "prediction": "clostridium botulinum", "method": "exact"}
+{"sample_id": 6346, "options": ["sulphur dioxide and sulphites", "incorrect labeling", "peanuts and products thereof", "milk and products thereof", "other not classified"], "response": "other not classified", "prediction": "other not classified", "method": "exact"}
+{"sample_id": 6354, "options": ["other", "metal fragment", "unauthorised placing on the market", "other misbranding issues", "incorrect labeling"], "response": "4. other misbranding issues", "prediction": "other misbranding issues", "method": "exact"}
+{"sample_id": 6411, "options": ["packaging defect", "damaged packaging", "bulging packaging", "plastic fragment", "glass fragment"], "response": "2. damaged packaging", "prediction": "damaged packaging", "method": "exact"}
+{"sample_id": 6458, "options": ["unauthorised import", "other", "inspection issues", "non compliance with HACCP", "poor hygienic state"], "response": "3. inspection issues", "prediction": "inspection issues", "method": "exact"}
+{"sample_id": 6529, "options": ["cashew", "peanuts and products thereof", "almond", "allergens", "brazil nut"], "response": "allergens", "prediction": "allergens", "method": "exact"}
+{"sample_id": 6562, "options": ["glass fragment", "other", "foreign bodies", "stones", "other not classified hazards for foreign bodies"], "response": "3. foreign bodies", "prediction": "foreign bodies", "method": "exact"}
+{"sample_id": 6660, "options": ["peanuts and products thereof", "cashew", "almond", "allergens", "brazil nut"], "response": "4. allergens", "prediction": "allergens", "method": "exact"}
+{"sample_id": 6809, "options": ["milk and products thereof", "allergens", "incorrect labeling", "sulphur dioxide and sulphites", "eggs and products thereof"], "response": "2. allergens", "prediction": "allergens", "method": "exact"}
+{"sample_id": 7047, "options": ["almond", "other not classified allergen hazards", "brazil nut", "pecan nut", "allergens"], "response": "1. almond", "prediction": "almond", "method": "exact"}
+{"sample_id": 7165, "options": ["processing", "non compliance with HACCP", "poor hygienic state", "unauthorised placing on the market", "improper conditions"], "response": "poor hygienic state", "prediction": "poor hygienic state", "method": "exact"}
+{"sample_id": 7307, "options": ["unauthorised substance ethylene oxide", "other", "other not classified chemical hazards", "polycyclic aromatic hydrocarbons", "microbiological contamination"], "response": "other not classified chemical hazards", "prediction": "other not classified chemical hazards", "method": "exact"}
+{"sample_id": 7340, "options": ["other", "altered organoleptic characteristics", "crustaceans and products thereof", "microbiological contamination", "foreign bodies"], "response": "altered organoleptic characteristics", "prediction": "altered organoleptic characteristics", "method": "exact"}

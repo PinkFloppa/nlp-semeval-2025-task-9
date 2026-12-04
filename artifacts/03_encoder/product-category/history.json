@@ -1,0 +1,54 @@
+{
+  "best_epoch": 4,
+  "model": "roberta-base",
+  "epochs": [
+    {
+      "macro_f1_top1": 0.5969917937759579,
+      "candidate_recall": 0.8707964601769912,
+      "avg_candidates": 2.0831858407079644,
+      "epoch": 1,
+      "train_loss": 0.3401556059072415,
+      "minutes": 3.105562237898509
+    },
+    {
+      "macro_f1_top1": 0.6702101873100259,
+      "candidate_recall": 0.815929203539823,
+      "avg_candidates": 1.472566371681416,
+      "epoch": 2,
+      "train_loss": 0.08290585503354668,
+      "minutes": 3.1040852030118304
+    },
+    {
+      "macro_f1_top1": 0.7025947295681102,
+      "candidate_recall": 0.8460176991150442,
+      "avg_candidates": 1.3823008849557523,
+      "epoch": 3,
+      "train_loss": 0.04351357764673109,
+      "minutes": 3.103938110669454
+    },
+    {
+      "macro_f1_top1": 0.7168795022706058,
+      "candidate_recall": 0.8230088495575221,
+      "avg_candidates": 1.2318584070796461,
+      "epoch": 4,
+      "train_loss": 0.02805227959039621,
+      "minutes": 3.269665575027466
+    },
+    {
+      "macro_f1_top1": 0.7120927018128304,
+      "candidate_recall": 0.8212389380530973,
+      "avg_candidates": 1.1610619469026549,
+      "epoch": 5,
+      "train_loss": 0.019369755086294998,
+      "minutes": 3.1043179710706075
+    },
+    {
+      "macro_f1_top1": 0.6719456702495777,
+      "candidate_recall": 0.8123893805309734,
+      "avg_candidates": 1.1185840707964603,
+      "epoch": 6,
+      "train_loss": 0.012177648079756182,
+      "minutes": 3.103928005695343
+    }
+  ]
+}

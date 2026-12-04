@@ -1,0 +1,21 @@
+class,support,f1_bert,f1_llm,diff
+herbs and spices,20,0.8,0.65,-0.15
+other food product / mixed,13,0.353,0.231,-0.122
+confectionery,33,0.691,0.61,-0.081
+"dietetic foods, food supplements, fortified foods",26,0.679,0.6,-0.079
+"soups, broths, sauces and condiments",52,0.789,0.735,-0.054
+prepared dishes and snacks,92,0.588,0.535,-0.053
+fruits and vegetables,103,0.833,0.78,-0.052
+ices and desserts,49,0.959,0.915,-0.044
+"cocoa and cocoa preparations, coffee and tea",42,0.851,0.824,-0.027
+"meat, egg and dairy products",282,0.884,0.862,-0.022
+"nuts, nut products and seeds",54,0.8,0.8,0.0
+honey and royal jelly,2,0.0,0.0,0.0
+food additives and flavourings,4,0.4,0.4,0.0
+cereals and bakery products,121,0.776,0.779,0.003
+fats and oils,6,0.909,0.923,0.014
+seafood,60,0.927,0.941,0.014
+non-alcoholic beverages,19,0.872,0.895,0.023
+alcoholic beverages,16,0.968,1.0,0.032
+pet feed,2,0.8,1.0,0.2
+sugars and syrups,1,0.5,1.0,0.5

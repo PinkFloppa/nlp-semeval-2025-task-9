@@ -1,0 +1,10 @@
+class,support,f1_bert,f1_llm,diff
+food additives and flavourings,2,1.0,0.5,-0.5
+organoleptic aspects,8,0.933,0.737,-0.196
+packaging defect,8,0.714,0.667,-0.048
+chemical,28,0.929,0.912,-0.016
+fraud,41,0.779,0.765,-0.015
+foreign bodies,63,0.976,0.968,-0.008
+allergens,207,0.971,0.965,-0.006
+biological,194,0.982,0.979,-0.003
+other hazard,14,0.643,0.692,0.049

@@ -1,0 +1,998 @@
+sample_id,title,gold,bert,llm,bert_max_prob,outcome
+2,recall notification: fsis-039-94,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.954,both_correct
+18,recall notification: fsis-026-95,fruits and vegetables,"meat, egg and dairy products",prepared dishes and snacks,0.847,both_wrong
+20,recall notification: fsis-028-95,"meat, egg and dairy products",prepared dishes and snacks,"meat, egg and dairy products",0.9,llm_only_correct
+43,black & gold—sliced silverside 250g,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.937,both_correct
+57,nestle—peters—neapolitan ice cream,ices and desserts,ices and desserts,ices and desserts,0.939,both_correct
+60,west coast halal meat specialists—halal sliced polony,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.903,both_correct
+66,leggos—stir through pasta sauces,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.675,both_correct
+73,knispel fruit juices—chilled fruit juice,non-alcoholic beverages,non-alcoholic beverages,non-alcoholic beverages,0.937,both_correct
+86,woolworths limited—cheese king baked ricotta,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.572,both_correct
+100,brisbane fish markets—queenfish,seafood,seafood,seafood,0.938,both_correct
+105,california grocery recalls ground beef products for possible e. colio157:h7 contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.804,both_correct
+113,recall notification report 002-2001,prepared dishes and snacks,prepared dishes and snacks,"meat, egg and dairy products",0.558,bert_only_correct
+114,polycyclic aromatic hydrocarbons in olive pomace oil by san luca from italy,fats and oils,fats and oils,fats and oils,0.922,both_correct
+122,tip top—english white muffins,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.95,both_correct
+126,sanitarium—so good creamy vanilla soy based icecream alternative,ices and desserts,ices and desserts,ices and desserts,0.947,both_correct
+142,norco—country style vanilla custard,ices and desserts,ices and desserts,"meat, egg and dairy products",0.892,bert_only_correct
+163,goodman fielder ltd—patak's 2 naans original bread,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.905,both_correct
+167,recall notification report 014-2002,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.861,both_correct
+171,the swan brewery company—emu export cans of beer,alcoholic beverages,alcoholic beverages,alcoholic beverages,0.859,both_correct
+183,xiao trading pty ltd—frozen salted seasoned crab,seafood,seafood,seafood,0.937,both_correct
+189,masterfoods—kan tong stirfry sauce (sweet & sour),"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.655,both_correct
+212,"manassen foods australia pty ltd—trident thai soup with noodles laksa, soup in a cup with noodles chicken flavour, and soup in a cup with noodles laksa",prepared dishes and snacks,"soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.9,both_wrong
+216,mundella foods—feta supreme mediterranean style feta cheese,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.944,both_correct
+221,campbells—vegetable beef condensed soup,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.89,both_correct
+243,kraft—ravioli bolognese (traditional style ravioli in a rich tomato & beef sauce),prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.732,both_correct
+245,dairy farmers—shrek custard—various sizes,ices and desserts,ices and desserts,"meat, egg and dairy products",0.855,bert_only_correct
+246,archive - allergy alert - undeclared milk protein in various metropolitan brand “dairy-free” sorbets / fruit ices,ices and desserts,ices and desserts,ices and desserts,0.892,both_correct
+255,woolworths limited—homebrand—chicken noodle soup mix,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.639,both_correct
+267,general mills australia pty ltd—latina creamy tomato & roasted mushroom pasta sauce,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.907,both_correct
+268,"all about bread—amaizing cake mix, 500g",cereals and bakery products,cereals and bakery products,cereals and bakery products,0.939,both_correct
+275,dick smith foods—chocolate drink powder - ozechoc,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.639,both_correct
+277,"don smallgoods—white hungarian salami, random weights","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.876,both_correct
+279,"beckett's flat—cabernet merlot 2001 (wine) 750ml,. antique green bottle",alcoholic beverages,alcoholic beverages,alcoholic beverages,0.835,both_correct
+287,sureslim wellness clinic—mild curry spices,herbs and spices,herbs and spices,herbs and spices,0.955,both_correct
+300,baiada poultry—cooked and diced chicken breast,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.727,both_correct
+308,the geographe cheese company—petit fromage 100g plastic tub,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.972,both_correct
+311,only organic—baby food,"dietetic foods, food supplements, fortified foods",prepared dishes and snacks,prepared dishes and snacks,0.84,both_wrong
+319,woolworths limited—homebrand milk chocolate sultanas,confectionery,confectionery,confectionery,0.668,both_correct
+327,buontempo enterprises—orgran fruit bar no added cane sugar,cereals and bakery products,sugars and syrups,cereals and bakery products,0.606,llm_only_correct
+330,general mills australia pty ltd—betty crocker chocolate caramel muffins,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.939,both_correct
+335,the sydney nut and sweet company—rice crackers,cereals and bakery products,prepared dishes and snacks,prepared dishes and snacks,0.56,both_wrong
+339,coles myer supermarkets—bi-lo frozen turkey thigh roast roll,prepared dishes and snacks,"meat, egg and dairy products","meat, egg and dairy products",0.915,both_wrong
+341,master foods—garlic powder,fruits and vegetables,fruits and vegetables,herbs and spices,0.26,bert_only_correct
+378,tip top kitchen collection—classic seed gourmet bread mix,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.905,both_correct
+379,jannei goat dairy—buche blanc fresh goat cheese,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.965,both_correct
+380,simplot australia pty ltd—neptune cooked black tiger prawns,seafood,seafood,seafood,0.907,both_correct
+386,update on recall of lamb meat and offal,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.951,both_correct
+390,p & m quality smallgoods pty ltd—primo thinly sliced pastrami,"meat, egg and dairy products",prepared dishes and snacks,"meat, egg and dairy products",0.537,llm_only_correct
+391,wheylite—various food products,prepared dishes and snacks,cereals and bakery products,other food product / mixed,0.843,both_wrong
+398,nov 8_ 2007 ca firm recalls frozen beef tamales___,"meat, egg and dairy products",prepared dishes and snacks,prepared dishes and snacks,0.816,both_wrong
+402,recall of bottled water suspected of being contaminated with bacillus cereus in the u.s.,non-alcoholic beverages,non-alcoholic beverages,non-alcoholic beverages,0.958,both_correct
+409,marks & spencer recalls own brand sweet and sour chicken meal due to incorrect labelling information,"meat, egg and dairy products","soups, broths, sauces and condiments",prepared dishes and snacks,0.285,both_wrong
+412,2007 - ben & jerry's issues allergy alert on undeclared wheat in ben & jerry's country peach cobbler ice cream: peach ice cream with cinnamon-sugar shortbread pieces & a peach swirl,ices and desserts,ices and desserts,ices and desserts,0.934,both_correct
+428,"green sprouts—pure onion, woolworths onion sprouts",fruits and vegetables,fruits and vegetables,fruits and vegetables,0.928,both_correct
+445,the smith's snackfood company—classic crinkle cut potato chips salt and vinegar,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.935,both_correct
+449,"chrystal and co pty ltd—perfect companions—duo chrystal fresh cabanossi & vintage cheddar and quattro chrystal fresh cabanossi, vintage cheddar, semi dried tomato wedges & mediterranean olives","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.919,both_correct
+468,recall of bottled water which might be contaminated with e. coli in ireland,non-alcoholic beverages,non-alcoholic beverages,non-alcoholic beverages,0.959,both_correct
+469,july 23 fresno ca firm recalls beef cheeck product___,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.944,both_correct
+472,sop international ltd recalls one batch of kong moon rice stick 454g due to the presence of unauthorised 'bt63' genetically modified rice,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.945,both_correct
+473,national foods limited—yoplait go-gurt and yoplait smackers,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.935,both_correct
+476,p & m quality smallgoods pty ltd—primo roast beef thinly sliced 100g and primo pastrami thinly sliced 100g,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.854,both_correct
+478,dorrien wines pty ltd—xii apostles mildara victoria merlot 2007 vintage,alcoholic beverages,alcoholic beverages,alcoholic beverages,0.811,both_correct
+480,mainland—feta crumble 200g & 500g packs,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.881,both_correct
+484,2009 - peanut corporation of america expands nationwide recall of peanut butter - 1/17/09,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.959,both_correct
+488,heinz—bbq sauce with honey and black pepper,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.889,both_correct
+492,2009 - galliker dairy announces voluntary recall of rocky road ice cream and sundae nut cones because of possible health risk,ices and desserts,ices and desserts,ices and desserts,0.939,both_correct
+501,2009 - turkey hill dairy announces voluntary recall of select ice cream flavors following expanded fda investigation of peanut corporation of america,ices and desserts,ices and desserts,ices and desserts,0.939,both_correct
+509,hung’s trading company pty ltd—sesame sauce,"nuts, nut products and seeds","nuts, nut products and seeds","soups, broths, sauces and condiments",0.746,bert_only_correct
+516,tfk trading pty ltd—dimko smoked cheese,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.963,both_correct
+526,"2009 - deluxe ice cream co., a subsidary of mattehorn group inc., recalls all labels of tin roof sundae, goo goo cluster, candy bar half gallon packaged ice cream product, because of possible health risk",ices and desserts,ices and desserts,ices and desserts,0.937,both_correct
+530,2009 - dairy fresh recalls half-gallon containers of southern home tin roof sundae ice cream due to expanded recall by peanut corporation of america,ices and desserts,ices and desserts,ices and desserts,0.949,both_correct
+531,2009 - dean foods of decatur recalls half-gallon containers of iga tin roof sundae ice cream due to expanded recall by peanut corporation of america,ices and desserts,ices and desserts,ices and desserts,0.942,both_correct
+537,2009 - umpqua dairy expands their voluntary recall on its tin roof sundae ice cream products due to expanded peanut recall by peanut corporation of america (pca),ices and desserts,ices and desserts,ices and desserts,0.948,both_correct
+541,no import of shopsy’s deli fresh all beef frankfurters and maple leaf hot dogs original recalled in canada,prepared dishes and snacks,prepared dishes and snacks,"meat, egg and dairy products",0.847,bert_only_correct
+557,2009 - midwest ice cream announces recall of 56 ounce squares and half gallons of meijer's candy bar swirl ice cream due to expanded recall by peanut corporation of america,ices and desserts,ices and desserts,ices and desserts,0.938,both_correct
+560,"2009 - wilcoxson's ice cream co., inc. recalls nutty royale cones because of possible health risk",ices and desserts,ices and desserts,ices and desserts,0.947,both_correct
+565,"2009 - house of flavors recalls ice cream sold in the northeast u.s. due to possible health risk related to expanded recall by setton pistachio of terra bella, inc.",ices and desserts,ices and desserts,ices and desserts,0.941,both_correct
+567,glutenfree bakery—lamingtons,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.952,both_correct
+579,2009 - weaver popcorn company issues a nationwide precautionary voluntary recall of 12 oz. (340g) trail's end® chocolatey peanut clusters,confectionery,"nuts, nut products and seeds",confectionery,0.529,llm_only_correct
+581,2008 - panos brands recalls vegan rella cheddar block,fruits and vegetables,"meat, egg and dairy products",other food product / mixed,0.588,both_wrong
+585,2007 - lochmead dairy issues allergy alert on undeclared almonds in lochmead farms country fresh chocolate premium ice cream,ices and desserts,ices and desserts,ices and desserts,0.939,both_correct
+588,2007 - pa department of health warns consumers of tainted raw milk sold by york county dairy,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.913,both_correct
+593,regal cream products pty ltd—bulla creamy classics - cookies & cream ice cream,ices and desserts,ices and desserts,ices and desserts,0.947,both_correct
+595,no import of our father's farm brand ultra bitter apricot kernels from canada,fruits and vegetables,fruits and vegetables,"nuts, nut products and seeds",0.964,bert_only_correct
+606,"fonterra brands australia pty ltd—hastings valley dairy – vanilla custard, norco vanilla custard and norco lite reduced fat custard",ices and desserts,ices and desserts,"meat, egg and dairy products",0.769,bert_only_correct
+616,mani fold food trading pty ltd—yafang red bean jelly popsicle,confectionery,confectionery,ices and desserts,0.768,bert_only_correct
+621,"2010 - montalvan's sales, inc. recalls",ices and desserts,ices and desserts,ices and desserts,0.936,both_correct
+628,"parmalat australia ltd—vaalia my first yoghurt apple & raspberry, vaalia my first yoghurt banana, vaalia my first yoghurt vanilla, vaalia for toddlers vanilla/strawberry (combo pack) and vaalia for toddlers vanilla/peach (combo pack)","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.965,both_correct
+630,bakery product - labelling - undeclared food additives (preservative (211) and colour (129) - 29 november 2010,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.909,both_correct
+637,cookies - undeclared allergens (peanut and tree nut) - 16 december 2010,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.945,both_correct
+652,2010 - spice industrial inc. recalls lian how white sesame seeds because of possible health risk,herbs and spices,herbs and spices,"nuts, nut products and seeds",0.696,bert_only_correct
+659,2010 - herr foods inc. recalls 'herr's cracked pepper and sea salt flavored' kettle style potato chips because of possible health risk,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.937,both_correct
+663,2010 - ny gourmet salads inc. recalls chick pea salad because of possible health risk,fruits and vegetables,fruits and vegetables,prepared dishes and snacks,0.686,bert_only_correct
+674,iowa firm recalls frozen chicken products due to possible salmonella contamination,"meat, egg and dairy products",prepared dishes and snacks,prepared dishes and snacks,0.718,both_wrong
+694,cuisine resources ltd—maggie beer chicken stock,prepared dishes and snacks,"soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.762,both_wrong
+697,spring hill pure spring water recalled due to the presence of e. coli,non-alcoholic beverages,non-alcoholic beverages,non-alcoholic beverages,0.964,both_correct
+703,2013 - barrel o’ fun snack foods co. issues allergen alert on undeclared milk protein in,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.792,both_correct
+716,2013 - rite aid voluntarily recalls 12 oz. tins of rich fields butter cookies,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.9,both_correct
+720,ayers rock trading pty ltd—lotus brand tapioca chips,prepared dishes and snacks,fruits and vegetables,prepared dishes and snacks,0.869,llm_only_correct
+722,certain ginger beef choice brand ready-to-eat products may contain listeria monocytogenes,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.86,both_correct
+723,lay brothers pty ltd—good luck dried seaweed strips,fruits and vegetables,fruits and vegetables,seafood,0.942,bert_only_correct
+724,certain cheese and dairy products produced by est. 1874 may contain listeria monocytogenes,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.969,both_correct
+736,2013 - flying food group updates recall of sandwiches because of possible health risk,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.909,both_correct
+737,undeclared peanut in certain kawartha brand ice cream,ices and desserts,ices and desserts,ices and desserts,0.951,both_correct
+740,simplot australia—neptune crumbed squid rings,seafood,seafood,seafood,0.932,both_correct
+741,woolworths supermarkets ltd—homebrand mini vegetable spring rolls – 12 pack,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.925,both_correct
+745,huon aquaculture group pty ltd—huon tasmanian smoked salmon range and springs traditional smoked seafood smoked salmon trimmings,seafood,seafood,seafood,0.941,both_correct
+748,woolworths supermarkets ltd—woolworths almond kernel,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.967,both_correct
+754,certain kotoko brand zomi (spiced palm oil) are recalled due to chemical additives,fats and oils,fats and oils,fats and oils,0.466,both_correct
+761,incorrect dairy free claim on certain greisinger sausages sold by aldi stores,"meat, egg and dairy products",cereals and bakery products,"meat, egg and dairy products",0.732,llm_only_correct
+768,farmer gosden’s dairy recalls certain date codes of luxury jersey ice cream due to possible microbiological contamination,ices and desserts,ices and desserts,ices and desserts,0.953,both_correct
+773,"2013 - evergreen fresh sprouts, llc voluntarily recalls alfalfa sprouts and spicy sprouts because of possible health risk",fruits and vegetables,fruits and vegetables,fruits and vegetables,0.875,both_correct
+783,beer – foreign matter (glass) – 15 september 2011,alcoholic beverages,non-alcoholic beverages,alcoholic beverages,0.84,llm_only_correct
+792,p & b (foods) ltd recalls all batches of heera milk powder due to repackaging in an unapproved premises,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.955,both_correct
+800,minnesota firm recalls beef sirloin products due to misbranding and an undeclared allergen,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.958,both_correct
+813,2012 - mondelez global llc conducts voluntary u.s. recall of green & black’s organic peanut and sea salt milk chocolate bar due to possible health risk,confectionery,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.696,both_wrong
+814,certain nestle brand chocolate peanut butter ice cream may contain salmonella bacteria,ices and desserts,ices and desserts,ices and desserts,0.934,both_correct
+825,utah firm recalls ground beef products due to possible e. coli o157:h7 contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.902,both_correct
+828,2012 - schoep's ice cream company issues allergy alert on undeclared allergen in kays classic vanilla bean ice cream,ices and desserts,ices and desserts,ices and desserts,0.947,both_correct
+831,woolworths almonds – microbial contamination (salmonella) – 4 october 2012,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.966,both_correct
+833,north carolina firm recalls chicken quesadilla product due to misbranding and an undeclared allergen,"meat, egg and dairy products",prepared dishes and snacks,prepared dishes and snacks,0.774,both_wrong
+845,archives,"meat, egg and dairy products",fruits and vegetables,"meat, egg and dairy products",0.287,llm_only_correct
+855,2012 - fresh express recalls limited quantity of 9 oz. spinach due to possible health risk,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.951,both_correct
+871,massachusetts firm recalls chili products produced without benefit of inspection,"meat, egg and dairy products",herbs and spices,"soups, broths, sauces and condiments",0.704,both_wrong
+880,north carolina firm recalls chicken salad products due to possible listeria contamination,"meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.86,bert_only_correct
+883,california firm recalls chicken caesar wraps due to misbranding and undeclared allergens,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.799,both_correct
+890,texas firm recalls pork and beef smoked sausage due to misbranding and undeclared allergens,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.953,both_correct
+891,woolworths ltd—woolworths branded cookies with mars (large 4 pack),cereals and bakery products,cereals and bakery products,cereals and bakery products,0.934,both_correct
+906,colorado firm recalls sausage products due to misbranding and undeclared allergen,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.953,both_correct
+922,minnesota firm recalls steakhouse burgers due to misbranding and undeclared allergens,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.869,both_correct
+928,pepsico recalls tropicana kids orange juice drink due to microbiological contamination,non-alcoholic beverages,non-alcoholic beverages,non-alcoholic beverages,0.95,both_correct
+929,chorizo sausages – microbial contamination (listeria monocytogenes) – 31 may 2012,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.947,both_correct
+932,macro wholefood market lactose free christmas chocolates – undeclared allergen (milk) – 8 may 2012,confectionery,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.911,both_wrong
+935,casa—marinated feta cheese,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.967,both_correct
+952,greek salad – microbial contamination (e.coli) – 6 june 2012,fruits and vegetables,fruits and vegetables,prepared dishes and snacks,0.766,bert_only_correct
+957,parmalat australia ltd—pauls smarter white milk,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.958,both_correct
+958,true foods pty ltd—empower power wraps & tony ferguson high fibre wraps,prepared dishes and snacks,cereals and bakery products,cereals and bakery products,0.453,both_wrong
+961,organic biodynamic almonds – microbial (salmonella) – 20 july 2012,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.966,both_correct
+973,coles lite sour cream – microbial contamination (e.coli) – 4 july 2012,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.905,both_correct
+980,archives,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.945,both_correct
+983,2012 - splendid products voluntarily recalls daniella brand mangoes because of possible health risk,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.952,both_correct
+986,xiao trading pty ltd—szechuan hot bean curd preserve,prepared dishes and snacks,prepared dishes and snacks,"soups, broths, sauces and condiments",0.876,bert_only_correct
+1002,"2012 - sunland, inc. announces an expansion of its voluntarily limited recall of almond butter and peanut butter to add cashew butter, tahini and roasted blanched peanut products","nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.952,both_correct
+1017,recall notification report 005-2013,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.942,both_correct
+1045,coles supermarkets australia ltd—coles smart buy white bread 700g,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.928,both_correct
+1046,suraj brand garlic powder recalled due to salmonella,fruits and vegetables,fruits and vegetables,herbs and spices,0.892,bert_only_correct
+1051,recall notification report 070-2013,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.953,both_correct
+1052,aldi—brannans butchery thai style chicken breast kebabs 450g,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.946,both_correct
+1062,asahi premium beverages pty ltd—vodka cruiser pomegranate & guava 275ml bottles,alcoholic beverages,alcoholic beverages,alcoholic beverages,0.902,both_correct
+1066,washington firm recalls chicken noodle soup due to misbranding and undeclared allergen,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.889,both_correct
+1079,"birds eye withdraws frozen bolognese, shepherd’s pie and lasagne due to horse meat investigation",prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.711,both_correct
+1101,iowa firm recalls pork jerky product due to misbranding and undeclared allergen,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.944,both_correct
+1112,sh global trading—walnut and peanut orion cracker and haitai biscuit 70g,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.917,both_correct
+1114,california firm recalls ready-to-eat grilled chicken strips due to misbranding and undeclared allergens,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.863,both_correct
+1116,2013 - salmolux recalls cold smoked salmon products because of possible health risk,seafood,seafood,seafood,0.925,both_correct
+1120,wisconsin firm recalls frozen pizzas due to possible foreign matter contamination,cereals and bakery products,cereals and bakery products,prepared dishes and snacks,0.423,bert_only_correct
+1125,california firm recalls ready-to-eat smoked pork sausage products produced without the benefit of inspection,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.949,both_correct
+1131,undeclared milk and tree nuts in certain shalimar kulfi brand products,ices and desserts,ices and desserts,ices and desserts,0.953,both_correct
+1134,2013 - oskri is expanding the recall of fig dark chocolate bars to include additional lots. lot: 161 through 164,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.879,both_correct
+1135,georgia firm recalls mechanically separated chicken product that may contain plastic,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.858,both_correct
+1148,2009 - nassau candy conducts nationwide recall of various pistachio products due to potential health risk,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.952,both_correct
+1150,2009 - nino salvaggio international marketplace stores conducts pistachio recall in michigan because of possible risk to health,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.952,both_correct
+1162,2009 - bezzerides co. issues nationwide voluntary recall of art's california pistachios due to possible health risk,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.973,both_correct
+1168,2009 - unified grocers issues allergy alert on undeclared milk and soy in mariegold baking bread products,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.947,both_correct
+1169,"2013 - western mixers produce & nuts, inc. recalls pistachios because of possible health risk","nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.969,both_correct
+1180,2009 - country home bakers recalls expired frozen peanut butter cookies,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.913,both_correct
+1181,2009 - multiple brands of trail mix and fruit and nut trail mix recalled as part of nationwide peanut corporation of america recall,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.505,both_correct
+1183,2009 - s&m (usa) enterprise corp. issues an alert on uneviscerated white herring,seafood,seafood,seafood,0.934,both_correct
+1184,2009 - theo chocolate issues nationwide recall of,confectionery,"nuts, nut products and seeds","cocoa and cocoa preparations, coffee and tea",0.46,both_wrong
+1187,2009 - house of spices (india) inc. recalls laxmi hot & spicy peanuts because of possible health risk,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.958,both_correct
+1205,2009 - trauth dairy recalls 8 ounce cups and ? gallon squares of deluxe peanut caramel crunch ice cream due to expanded recall by peanut corporation of america,ices and desserts,ices and desserts,ices and desserts,0.944,both_correct
+1212,certain il villaggio brand gorgonzola dolce cheese may contain listeria monocytogenes,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.964,both_correct
+1222,2009 - conagra foods issues nationwide allergy alert on a limited number of 15 oz. tubs of blue bonnet light spread,fats and oils,prepared dishes and snacks,fats and oils,0.646,llm_only_correct
+1223,"2009 - harry and david conducts hazelnut recall in medford, oregon because of possible risk to health","nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.955,both_correct
+1224,2009 - market of choice recalls hazelnuts because of possible health risks,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.942,both_correct
+1225,2009 - whole foods market� recalls bulk hazelnuts,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.952,both_correct
+1228,2009 - willamette filbert growers recalls shelled hazelnuts and shelled organic hazelnus because of possible health risk,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.941,both_correct
+1230,2009 - jelly belly issues allergy alert on undeclared peanuts in 7.5oz cylinder-style packages of 49 flavors jelly belly jelly beans,confectionery,confectionery,confectionery,0.781,both_correct
+1242,metcash trading limited—black and gold broccoli florets 500g,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.964,both_correct
+1252,kansas firm recalls beef products due to possible e. coli o157:h7 contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.831,both_correct
+1269,illinois firm recalls sliced spiral hams for possible listeria contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.947,both_correct
+1274,arkansas firm recalls frozen chicken products due to misbranding and undeclared allergens,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.884,both_correct
+1291,maryland firm recalls lamb products produced without import inspection,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.954,both_correct
+1296,new jersey firm recalls salad with chicken due to misbranding and undeclared allergen,"meat, egg and dairy products",fruits and vegetables,prepared dishes and snacks,0.35,both_wrong
+1298,president's choice organics brand primavera pasta sauce recalled due to pieces of plastic,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.887,both_correct
+1303,natrel brand milk products recalled due to spoilage,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.965,both_correct
+1314,pc brand yogurt products recalled due to spoilage,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.952,both_correct
+1315,marlow foods ltd recalls a date code of quorn cottage pie,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.698,both_correct
+1317,undeclared wheat (gluten) in certain marks and spencer kebabs labelled as gluten free,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.924,both_correct
+1327,california firm recalls pork products due to misbranding and undeclared allergens,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.955,both_correct
+1328,sunburst snacks golden raisins withdrawal,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.736,both_correct
+1331,washington firm recalls chef salads with ham and turkey due to misbranding and undeclared allergens,fruits and vegetables,prepared dishes and snacks,prepared dishes and snacks,0.49,both_wrong
+1332,samuel's gorge pty ltd—2012 comet tail sparkling shiraz,alcoholic beverages,alcoholic beverages,alcoholic beverages,0.617,both_correct
+1337,lazenbys gourmet sausage recall ‘the black farmer’ premium pork sausage due to contamination with small pieces of metal,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.952,both_correct
+1355,your fresh market brand ground beef products recalled due to e. coli o157:h7,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.896,both_correct
+1357,2013 - pink’s ice cream recalls all ice cream flavors except the coconut non-dairy frozen dessert because of possible health risk,ices and desserts,ices and desserts,ices and desserts,0.94,both_correct
+1385,mazza tinned sweet products recalled,confectionery,"nuts, nut products and seeds",confectionery,0.313,llm_only_correct
+1391,kettle sweet potato chips withdrawn,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.591,both_correct
+1392,2013 - house of flavors issues voluntary recall due to possible undeclared nut allergen in belmont chocolate chip cookie dough ice cream,ices and desserts,ices and desserts,ices and desserts,0.947,both_correct
+1395,2013 - swanson health products recalls full spectrum cilantro,"dietetic foods, food supplements, fortified foods",herbs and spices,herbs and spices,0.887,both_wrong
+1406,sugar coated mixed fruit recalled,fruits and vegetables,sugars and syrups,confectionery,0.363,both_wrong
+1411,ontario firm recalls baby back ribs produced without import inspection,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.925,both_correct
+1413,kentucky firm recalls pork products due to misbranding and undeclared allergen,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.937,both_correct
+1427,metcash trading limited australasia—black and gold apple pie,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.355,both_correct
+1431,recall notification report 029-2014 (pork products),"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.945,both_correct
+1432,coles supermarkets—coles brand rspca approved chicken kiev,prepared dishes and snacks,"meat, egg and dairy products","meat, egg and dairy products",0.86,both_wrong
+1443,various products containing sprouted chia seeds recalled due to salmonella,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.917,both_correct
+1445,missouri firm recalls curry chicken salad for possible listeria contamination,"meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.878,bert_only_correct
+1449,plum baby foods recalls plum bread & butter pudding,prepared dishes and snacks,prepared dishes and snacks,cereals and bakery products,0.932,bert_only_correct
+1451,missouri firm recalls ribeye and carcass products that may contain specified risk materials,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.953,both_correct
+1452,recall of heritage montgomery spring still natural mineral water due to contamination with small black particles,non-alcoholic beverages,non-alcoholic beverages,non-alcoholic beverages,0.961,both_correct
+1455,illinois firm recalls turkey base product due to misbranding and undeclared allergen,"meat, egg and dairy products","meat, egg and dairy products","soups, broths, sauces and condiments",0.456,bert_only_correct
+1460,california firm recalls pork mini buns products due to misbranding and undeclared allergens,"meat, egg and dairy products",prepared dishes and snacks,prepared dishes and snacks,0.634,both_wrong
+1461,iowa firm recalls sausage products containing soy and wheat due to misbranding and undeclared allergens,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.949,both_correct
+1462,recall notification report 040-2014 (pork products),food additives and flavourings,"meat, egg and dairy products",prepared dishes and snacks,0.934,both_wrong
+1463,nevada firm recalls raw pork nugget products containing wheat due to misbranding and undeclared allergens,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.943,both_correct
+1472,various products containing sprouted chia seed powder recalled due to salmonella,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.877,both_correct
+1477,macro natural five grain porridge,cereals and bakery products,prepared dishes and snacks,cereals and bakery products,0.247,llm_only_correct
+1483,young's seafood ltd recalls its chip shop extra large fish cakes 2 pack,seafood,seafood,seafood,0.922,both_correct
+1491,texas firm recalls beef products due to possible foreign matter contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.925,both_correct
+1498,massachusetts firm recalls ground beef products due to possible e. coli o157:h7 contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.948,both_correct
+1500,california firm recalls chicken caesar salad kits for possible listeria contamination,prepared dishes and snacks,"meat, egg and dairy products",prepared dishes and snacks,0.602,llm_only_correct
+1501,a batch of tofutti original minis withdrawn,other food product / mixed,prepared dishes and snacks,ices and desserts,0.768,both_wrong
+1503,saki snacks almonds ground withdrawn because the presence of peanut protein is not mentioned on the label,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.962,both_correct
+1523,louisiana firm recalls frozen chicken breast strips for possible listeria monocytogenes contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.895,both_correct
+1526,woolworths ltd—homebrand beef mince regular 500g,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.958,both_correct
+1527,"new world imports (uk) ltd recalls suk chuen, chi yum yun fai and ginseng bamboo soup stock","soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.937,both_correct
+1542,california firm recalls pork products produced without benefit of inspection,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.958,both_correct
+1555,woolworths limited—homebrand sliced black olives,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.96,both_correct
+1558,2015 - full tilt ice cream recalls all dairy based ice cream products except non-dairy frozen desserts because of possible health risk,ices and desserts,ices and desserts,ices and desserts,0.939,both_correct
+1561,texas firm recalls lamb products imported without benefit of inspection,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.955,both_correct
+1563,minnesota firm recalls pork products produced without benefit of inspection,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.936,both_correct
+1567,golden nuts ltd is withdrawing a batch of liban vert golden sultanas,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.925,both_correct
+1574,2015 - dole fresh vegetables announces precautionary recall of limited number of spinach salads,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.887,both_correct
+1578,alpine fresh brand snap peas recalled due to cyclospora,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.884,both_correct
+1579,"good food concepts recalls beef, pork, and poultry products produced without a fully implemented haccp plan, and misbranded","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.953,both_correct
+1593,adolf’s meat products recalls assorted deli meat due to possible listeria adulteration,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.942,both_correct
+1600,kaisi australia pty ltd—orthodox coconut palm and sasaya coconut drink,non-alcoholic beverages,non-alcoholic beverages,non-alcoholic beverages,0.957,both_correct
+1610,"pelmen foods recalls beef, chicken and pork products produced without benefit of import inspection",prepared dishes and snacks,"meat, egg and dairy products",prepared dishes and snacks,0.703,llm_only_correct
+1625,"ready pac foods, inc. recalls salad kit products due to misbranding and undeclared allergens","meat, egg and dairy products",prepared dishes and snacks,prepared dishes and snacks,0.55,both_wrong
+1632,marshwood farm ltd recalls its fresco yogurts due to unsatisfactory ph levels,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.963,both_correct
+1635,2015 - harveys and winn-dixie recall various bakery oatmeal raisin cookie products,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.94,both_correct
+1645,"athens foods, inc. recalls beef products due to misbranding and undeclared allergens","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.947,both_correct
+1652,best value brand crushed pineapple in pineapple juice recalled due to swollen containers,fruits and vegetables,non-alcoholic beverages,fruits and vegetables,0.943,llm_only_correct
+1655,dodotraders uk ltd withdraws steward’s lazzat spices for chicken containing mustard,herbs and spices,herbs and spices,herbs and spices,0.609,both_correct
+1662,"bellisio foods, inc. recalls boneless pork rib frozen entree products due to possible foreign matter adulteration","meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.945,bert_only_correct
+1664,no name brand popping corn recalled due to presence of insects,cereals and bakery products,cereals and bakery products,"nuts, nut products and seeds",0.776,bert_only_correct
+1670,2015 - thomas produce recalls cucumbers because of possible health risk,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.95,both_correct
+1673,k. heeps recalls pureed meat products due to misbranding and undeclared allergens,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.933,both_correct
+1674,"eat natural 'fruits and fibre with coconut, apricots, oats and spelt flakes breakfast bar' withdrawn because it contains peanuts",cereals and bakery products,cereals and bakery products,cereals and bakery products,0.86,both_correct
+1675,pc organics brand chickpeas recalled due to presence of insects,"nuts, nut products and seeds","nuts, nut products and seeds",fruits and vegetables,0.929,bert_only_correct
+1686,canada firm recalls poultry products produced without benefit of import inspection,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.886,both_correct
+1688,wanis ltd recalls africa's finest ground egusi (melon seeds) due to presence of salmonella,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.945,both_correct
+1704,tek shing trading pty ltd—chilli sauce 275g,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.914,both_correct
+1721,grand papa's inc. recalls fried pork skin products produced without benefit of inspection,"meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.955,bert_only_correct
+1726,glandore estate pty ltd—assorted glandore estate wines,alcoholic beverages,alcoholic beverages,alcoholic beverages,0.909,both_correct
+1727,glandore wine varieties 187ml bottles,alcoholic beverages,alcoholic beverages,alcoholic beverages,0.897,both_correct
+1728,mrs unis spicy foods recalls batches of its modified atmosphere packed products due to concerns over its procedures in place to control clostridium botulinum,"meat, egg and dairy products",herbs and spices,prepared dishes and snacks,0.608,both_wrong
+1729,"stoneridge wholesale division, llc recalls pork tenderloin product due to misbranding and undeclared allergens","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.95,both_correct
+1734,glaxosmithkline consumer healthcare recalls all maxinutrition cyclone milk 330ml ready-to-drink products due to choking hazard risk,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.948,both_correct
+1738,target australia pty ltd—chocolate easter products,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.882,both_correct
+1745,co-op is recalling its co-operative loved by us 4 breaded cod fillets (updated),seafood,seafood,seafood,0.895,both_correct
+1746,persia food ltd is recalling its golden raisins,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.956,both_correct
+1758,beech-nut nutrition recalls baby food product due to possible foreign matter contamination,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",other food product / mixed,0.816,bert_only_correct
+1765,amko foods has recalled its pork dripping with jelly product due to lack of appropriate shelf life analysis and inadequate storage instructions,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","meat, egg and dairy products",0.867,bert_only_correct
+1768,the hut group ltd withdraws a batch of myprotein salt & vinegar protein puffs multipacks,prepared dishes and snacks,prepared dishes and snacks,"dietetic foods, food supplements, fortified foods",0.714,bert_only_correct
+1769,the wine society recalls ottoventi punto 8 2013 wine because the glass wine bottle neck may break when trying to pull out the cork,alcoholic beverages,alcoholic beverages,alcoholic beverages,0.916,both_correct
+1779,trs recalls shan brand fruit chaat seasoning,herbs and spices,herbs and spices,herbs and spices,0.911,both_correct
+1787,"corn maiden foods, inc. recalls beef and pork products due to misbranding and an undeclared allergen","meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.948,bert_only_correct
+1791,golden krust patties recalls beef and chicken products due to misbranding and undeclared allergens,"meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.949,bert_only_correct
+1795,"ohanyan's bastirma and soujouk, co. recalls sausage products due to misbranding and an undeclared allergen","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.956,both_correct
+1801,iceland is recalling its blackened salmon portions due to undeclared almond protein,seafood,seafood,seafood,0.95,both_correct
+1807,brown betty brand coconut milk powder mix recalled due to undeclared milk,fruits and vegetables,fruits and vegetables,"cocoa and cocoa preparations, coffee and tea",0.821,bert_only_correct
+1812,the wine society recalls the society's prosecco wine because the bottles might shatter,alcoholic beverages,alcoholic beverages,alcoholic beverages,0.911,both_correct
+1813,pepper products recalled by altius spices and seasonings inc. due to presence of sand,herbs and spices,herbs and spices,herbs and spices,0.955,both_correct
+1822,president's choice brand hummus and dip products recalled due to a toxin produced by staphylococcus bacteria,fruits and vegetables,fruits and vegetables,"soups, broths, sauces and condiments",0.909,bert_only_correct
+1823,"total packaging of ky, inc. recalls turkey and cheese lunch kits due to misbranding and undeclared allergen","meat, egg and dairy products",prepared dishes and snacks,prepared dishes and snacks,0.85,both_wrong
+1828,yekta foods recalls sommak spice because it contains illegal dyes,herbs and spices,herbs and spices,herbs and spices,0.961,both_correct
+1831,o'donnells tipperary mature irish cheese and red onion crisps recalled,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.389,both_correct
+1832,walker's foods recalls pork products due to misbranding and an undeclared allergen,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.939,both_correct
+1837,roxy brand unsweetened coconut cream powder recalled due to undeclared milk,fruits and vegetables,fruits and vegetables,"soups, broths, sauces and condiments",0.864,bert_only_correct
+1845,shirk's meats recalls pork and beef products due to possible listeria contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.927,both_correct
+1846,2015 - wish-bone salad dressing issues allergy alert on undeclared egg in 24 oz. wish-bone ranch salad dressing,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.897,both_correct
+1854,maple leaf spices brand spice products recalled due to undeclared mustard and sulphites,herbs and spices,herbs and spices,herbs and spices,0.936,both_correct
+1855,tyson fresh meats recalls beef products due to possible e. coli o157:h7 contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.852,both_correct
+1861,"benedetti farms, inc. recalls chicken and turkey sausage products due to misbranding","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.918,both_correct
+1862,"lqnn, inc. recalls poultry, beef and pork products produced without the benefit of inspection and misbranded with unauthorized use of the usda mark of inspection","meat, egg and dairy products","meat, egg and dairy products",other food product / mixed,0.939,bert_only_correct
+1863,genius foods recalls some gluten free products as they may contain gluten,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.74,both_correct
+1873,fovitor international ltd recalls its dzomi palm oil because it contains the illegal dye sudan,fats and oils,fats and oils,fats and oils,0.897,both_correct
+1880,greenland trading corp. recalls squab products produced without benefit of import inspection,"meat, egg and dairy products",seafood,"meat, egg and dairy products",0.345,llm_only_correct
+1884,lidl deluxe elderflower presse recalled due to the presence of undeclared sulphites,non-alcoholic beverages,fruits and vegetables,non-alcoholic beverages,0.758,llm_only_correct
+1885,lombardi brothers meats recalls steak and ground beef products due to possible e. coli o157:h7 contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.951,both_correct
+1886,quorn chef's selection meat free beef steaks recall,prepared dishes and snacks,"meat, egg and dairy products",other food product / mixed,0.955,both_wrong
+1889,taifun tofu basilico recalled,prepared dishes and snacks,other food product / mixed,other food product / mixed,0.809,both_wrong
+1897,pureleaf brand lemon iced tea recalled due to undeclared sugar,non-alcoholic beverages,non-alcoholic beverages,non-alcoholic beverages,0.886,both_correct
+1898,good food made simple recalls turkey and pork products distributed without the opportunity for inspection,"meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.728,bert_only_correct
+1909,top op foods ltd has recalled packs of dhana jeera powder (coriander-cumin powder) because they may contain mustard which is not mentioned on the label,herbs and spices,herbs and spices,herbs and spices,0.954,both_correct
+1910,trader joe's brand dark chocolate covered honey grahams with sea salt recalled due to undeclared milk,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",cereals and bakery products,0.533,bert_only_correct
+1915,müller wiseman dairies pasteurised double cream recalled due to the detection of low levels of listeria monocytogenes,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.916,both_correct
+1926,di stefano cheese co. recalls ham products produced without benefit of inspection,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.961,both_correct
+1941,pc free from brand italian chicken meatballs recalled due to pieces of bone,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.89,both_correct
+1956,blendtech issues allergy alert on undeclared milk allergen in uncle buck's fish batter mix - original,cereals and bakery products,seafood,cereals and bakery products,0.691,llm_only_correct
+1964,dole fresh vegetables announces voluntary withdrawal for salads,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.445,both_correct
+1970,coles supermarkets australia pty ltd—coles brand western australian fresh hilo milk 98% fat free and fresh full cream milk carton 1l,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.958,both_correct
+1989,market district voluntarily recalls new year's pretzels due to an undeclared walnut allergen,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.923,both_correct
+1994,trs wholesale co. ltd recalls bambino quickeat poha because of incorrect declaration of peanut,cereals and bakery products,prepared dishes and snacks,prepared dishes and snacks,0.737,both_wrong
+2003,"publix recalls publix premium chocolate chip cookie dough ice cream due to possible listeria monocytogenes contamination from aspen hills, inc. cookie dough pieces",ices and desserts,ices and desserts,ices and desserts,0.94,both_correct
+2011,tyson foods recalls frozen popcorn chicken products due to possible foreign matter contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.829,both_correct
+2014,kopparberg recalls its sparkling rose strawberry and sparkling rose raspberry 750ml bottles of cider because the bottles may break,alcoholic beverages,alcoholic beverages,alcoholic beverages,0.821,both_correct
+2015,yoma myanmar tea co. issues allergy alert on undeclared peanuts in yoma myanmar tea salad snack,fruits and vegetables,"cocoa and cocoa preparations, coffee and tea",prepared dishes and snacks,0.401,both_wrong
+2019,lizzie’s food factory recalls a batch of its gluten free brownie due to the presence of walnuts,confectionery,cereals and bakery products,cereals and bakery products,0.798,both_wrong
+2027,crider inc. recalls canned organic roasted chicken breast due to possible foreign matter contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.872,both_correct
+2032,granny macs — granny macs dark chocolate coffee beans,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",confectionery,0.949,bert_only_correct
+2043,dr. praeger's brand organic kale & quinoa veggie burgers recalled due to undeclared egg,other food product / mixed,other food product / mixed,other food product / mixed,0.684,both_correct
+2052,piccadilly fine foods recalls beef pie due to misbranding and undeclared allergens,"meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.895,bert_only_correct
+2062,wayne farms llc. recalls ready-to-eat chicken breast products that may be undercooked,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.846,both_correct
+2067,sabra dipping company’s recall prompts secondary recall of vegetable products,prepared dishes and snacks,"soups, broths, sauces and condiments",prepared dishes and snacks,0.785,llm_only_correct
+2069,"hale and hearty soups, llc recalls ready-to-eat chicken chili soup due to possible listeria contamination","soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.915,both_correct
+2073,"omni custom meats, inc recalls roasted chicken quarters due to misbranding and undeclared allergens","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.878,both_correct
+2081,gallo farms pty ltd — gallo marinated fetta,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.974,both_correct
+2087,"olma-xxi, inc. recalls two smoked fish products because of possible health risk",seafood,seafood,seafood,0.937,both_correct
+2092,"flavor trade, llc. recalls beef products produced without benefit of inspection","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.953,both_correct
+2097,"boulder brands, inc. voluntarily recalls earth balance vegan white cheddar mac & cheese and earth balance vegan cheddar mac & cheese due to possible dairy allergen contamination",fruits and vegetables,prepared dishes and snacks,prepared dishes and snacks,0.913,both_wrong
+2099,deep river snacks issues voluntary recall for sour cream & onion kettle chips due to possible salmonella contamination,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.916,both_correct
+2107,linden cookies issues allergy alert on undeclared milk in mini chocolate chip cookies and 3 pack chocolate chip cookies,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.917,both_correct
+2113,h-e-b issues recall on raw shelled pistachios,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.957,both_correct
+2114,arcadia trading inc. recalls lizard fish due to possible health risk,seafood,seafood,seafood,0.929,both_correct
+2121,mccain brand and gordon food service brand potato products recalled due to pieces of plastic,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.492,both_correct
+2126,"vanlaw food products, inc. announces voluntary recall of winco brand ranch dressing","soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.917,both_correct
+2129,"bakkavor foods usa, inc. issues voluntary recalls of certain hummus products because of possible health risks",fruits and vegetables,fruits and vegetables,"soups, broths, sauces and condiments",0.714,bert_only_correct
+2137,"ruiz food products, inc. recalls beef and cheese tortilla products due to possible foreign matter contamination","meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.948,bert_only_correct
+2140,consumers warned about pork products sold by nicholls meats,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.931,both_correct
+2142,herr foods inc. announces voluntary recall of herr’s brand of smoked chipotle flavored kettle cooked potato chips and peddler’s pantry smoked dried chipotle kettle cooked potato chips due to possible health risk,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.917,both_correct
+2148,"southeastern mills, inc. announces recall of certain food ingredients and food mixes due to possible health risk",cereals and bakery products,cereals and bakery products,cereals and bakery products,0.915,both_correct
+2154,fda advises consumers not to eat apple tree goat dairy goat cheese products because of possible listeria contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.966,both_correct
+2155,"royal seafood baza, inc. recalls various ready to eat herring products because of possible health risk",seafood,seafood,seafood,0.941,both_correct
+2159,spar is recalling its egg mayonnaise sandwich filler due to an incorrectly extended ‘use by’ date,prepared dishes and snacks,prepared dishes and snacks,"soups, broths, sauces and condiments",0.458,bert_only_correct
+2160,national steak and poultry recalls ready-to-eat chicken that may be undercooked,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.843,both_correct
+2161,voluntary class ii recall of chocolate hazelnut butter clif® nut butter filled,cereals and bakery products,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.743,both_wrong
+2178,boulder brands uk ltd recalls udi's seeded products because of sesame seeds,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.934,both_correct
+2180,ingredion corn starch products recalled due to presence of metal,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.358,both_correct
+2209,sally sherman foods firm recalls chicken salad products due to possible listeria contamination,"meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.91,bert_only_correct
+2212,weetabix food company recalls oatibix flakes that possibly contain pieces of blue soft rubber,cereals and bakery products,"dietetic foods, food supplements, fortified foods",cereals and bakery products,0.611,llm_only_correct
+2223,the jel sert company issues a voluntary recall of margaritaville banana cream pie filling due to possible salmonella risk,ices and desserts,cereals and bakery products,"soups, broths, sauces and condiments",0.41,both_wrong
+2227,giant eagle voluntarily recalls japanese hand breaded cod fillets due to an undeclared soy allergen,seafood,seafood,seafood,0.915,both_correct
+2229,the co-operative recalls its truly irresistible camembert due to the possible presence of listeria monocytogenes,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.958,both_correct
+2245,z.p.h. edmal recalls its chrzan tarty horseradish (290g jars),fruits and vegetables,fruits and vegetables,"soups, broths, sauces and condiments",0.955,bert_only_correct
+2246,awareness voluntary recalls boost tea due to possible salmonella contamination,non-alcoholic beverages,"cocoa and cocoa preparations, coffee and tea","dietetic foods, food supplements, fortified foods",0.916,both_wrong
+2250,the belgian chocolate mousse company—dark couverture chocolate,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.777,both_correct
+2252,update - ashland food co-op recalls organic raw macadamia nuts because of possible health risk,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.95,both_correct
+2253,coles—coles simply gluten free vanilla cupcake mix,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.905,both_correct
+2264,american gourmet recalls american gourmet roasted/salted pistachios because of possible health risk,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.948,both_correct
+2265,fatherson bakery recalls easter butterfly cakes because of the undeclared presence of cow’s milk,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.941,both_correct
+2269,heron foods recalls its basted turkey breast joint,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.933,both_correct
+2293,"whole foods market recalls mislabeled asparagus, pea and ricotta salad due to undeclared allergen",fruits and vegetables,prepared dishes and snacks,prepared dishes and snacks,0.671,both_wrong
+2296,mountain products inc. recalls pork products due to misbranding and undeclared allergens,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.954,both_correct
+2303,ryszard food distributor inc. issues alert on undeclared sulfites in novus snack golden raisins in 10 ounce plastic packages,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.923,both_correct
+2311,yilin brand sweet potato strips recalled due to undeclared sulphites,prepared dishes and snacks,fruits and vegetables,fruits and vegetables,0.952,both_wrong
+2312,argo poultry recalls whole cooked chickens due to lack of validation of shelf-life applied to products,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.808,both_correct
+2313,mary's home canning recalls mary's home made vegetable soup because of possible health risk,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.884,both_correct
+2328,"7-eleven issues allergy alert on undeclared peanut in fresh fully baked chocolate chunk, sugar and oatmeal raisin cookies",cereals and bakery products,cereals and bakery products,cereals and bakery products,0.932,both_correct
+2333,blue dragon ‘value pack’ 3x sachets of chow mein sauce and ‘value pack’ 3x sachets of oyster stir fry sauce and ‘value pack’ 3x sachets of sweet chilli sauce recalled due to undeclared allergens,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.893,both_correct
+2344,costco wholesale recalls its organic by nature organic vegetable medley due to possible listeria contamination,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.949,both_correct
+2347,kroger recalls simple truth organic frozen mix vegetables after supplier listeria concern,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.936,both_correct
+2351,garland ventures ltd recalls poultry products due to possible listeria contamination,"meat, egg and dairy products",prepared dishes and snacks,prepared dishes and snacks,0.408,both_wrong
+2353,sweetlife australia pty ltd—perfect sweet chocolate bake mix,"cocoa and cocoa preparations, coffee and tea",cereals and bakery products,cereals and bakery products,0.895,both_wrong
+2357,voluntary recall on piggly wiggly brand yellow cut corn,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.873,both_correct
+2358,hmshost recalls multiple brands of cape cod cranberry trail mix because of possible health risk,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.737,both_correct
+2361,pilgrim's pride corp. expands recall of poultry products due to possible foreign matter contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.859,both_correct
+2364,the quaker oats company issues voluntary recall of quaker quinoa granola bars due to possible health risk,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.921,both_correct
+2378,"dakota style foods, inc. recalls product because of possible health risk","nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.958,both_correct
+2380,hy-vee voluntarily recalls six trail mix products due to possible health risk,prepared dishes and snacks,cereals and bakery products,prepared dishes and snacks,0.5,llm_only_correct
+2383,ultimate nutrition issues allergy alert on possible undeclared milk allergen in amino gold products,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.942,both_correct
+2392,sweet earth natural foods issues voluntary recall of mispackaged big sur burritos that contain the santa cruz burrito: potential allergy concern for those with milk allergy,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.895,both_correct
+2396,vitalicious issues allergy alert for undeclared milk in select apple crumb vitatops,cereals and bakery products,fruits and vegetables,cereals and bakery products,0.78,llm_only_correct
+2412,hickory harvest recalls certain sunflower kernel products because of possible listeria monocytogenes,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.937,both_correct
+2420,schulze and burch biscuit co. recalls various millville protein chewy bars products because of possible health risk,cereals and bakery products,cereals and bakery products,"dietetic foods, food supplements, fortified foods",0.511,bert_only_correct
+2427,voluntary recall on pulmuone noodles,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.829,both_correct
+2428,"la autentica foods, llc firm recalls meat tamale products due to possible listeria contamination","meat, egg and dairy products",prepared dishes and snacks,prepared dishes and snacks,0.697,both_wrong
+2431,ajinomoto brand yakitori chicken with japanese-style fried rice recalled due to listeria monocytogenes,"meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.835,bert_only_correct
+2438,the pictsweet company announces voluntary recall of select frozen vegetable items due to possible health risk,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.684,both_correct
+2442,nogii voluntarily recalls nuts about berries paleo bars because of possible health risk related to sunflower seeds,cereals and bakery products,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.336,both_wrong
+2445,asian jade customs brokerage recalls sausage products distributed without benefit of import inspection,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.951,both_correct
+2450,g & m co. recalls beef products due to possible e. coli o157:h7 contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.925,both_correct
+2456,hellofresh recalls frozen peas because of possible health risk,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.633,both_correct
+2460,essential foods recalls four flavors of globespun gourmet wraps because of possible health risk,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.579,both_correct
+2475,eillien's candies inc. voluntarily recalls various sizes and brands of snack products containing roasted-salted sunflower kernels and roasted-unsalted sunflower kernels due to possible health risk,prepared dishes and snacks,"nuts, nut products and seeds","nuts, nut products and seeds",0.793,both_wrong
+2482,"atlantic spice recalls sunflower seeds roasted salted, tropical mix and cranberry health mix because of possible health risk","nuts, nut products and seeds",herbs and spices,"nuts, nut products and seeds",0.595,llm_only_correct
+2493,milk and hazelnuts detected in choklad mörk chocolate sold by ikea,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.942,both_correct
+2495,sykes house farm is recalling a batch of its yorkshire outdoor six pork sausages packs due to a labelling error,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.958,both_correct
+2517,solomon snacks and bakery recalls meat pie products produced without benefit of inspection and due to misbranding and undeclared allergens,"meat, egg and dairy products",prepared dishes and snacks,prepared dishes and snacks,0.727,both_wrong
+2526,giant eagle expands recall of sunflower seeds sold at select giant eagle and market district stores in pittsburgh,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.915,both_correct
+2529,"rucker's wholesale and service co. recalls sunflower kernel, sweet & salty mix, cajun hot mix because of possible health risk",prepared dishes and snacks,"nuts, nut products and seeds",prepared dishes and snacks,0.539,llm_only_correct
+2535,hershey issues voluntary recall of sofit products due to expanded supplier recall of sunflower seeds,cereals and bakery products,"nuts, nut products and seeds","nuts, nut products and seeds",0.915,both_wrong
+2539,woolworths limited—simply cook chicken chasseur,prepared dishes and snacks,"meat, egg and dairy products",prepared dishes and snacks,0.878,llm_only_correct
+2542,baptista's bakery issues allergy alert on undeclared milk in snack factory® original pretzel crisps®,cereals and bakery products,prepared dishes and snacks,cereals and bakery products,0.67,llm_only_correct
+2544,"haring catfish, inc. recalls siluriformes fish products due to possible adulteration",seafood,seafood,seafood,0.942,both_correct
+2545,"michael angelo's gourmet foods, inc. recalls shrimp scampi products due to misbranding and undeclared allergens",seafood,prepared dishes and snacks,prepared dishes and snacks,0.679,both_wrong
+2590,hampton creek issues voluntary recall of mixes containing native forest coconut milk powder because of possible health risk,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.724,both_correct
+2595,f.e.i foods ltd recalls its tiori brand golden vegetable microwaveable rice that contains undeclared egg,cereals and bakery products,cereals and bakery products,prepared dishes and snacks,0.911,bert_only_correct
+2597,hearn kirkwood recalls,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.833,both_correct
+2600,"kabob's acquisition, inc. recalls not ready-to-eat meat and poultry products due to possible e. coli o121 contamination","meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.657,bert_only_correct
+2604,"oriental packing co., inc. issues alert on lead in curry powder",herbs and spices,herbs and spices,herbs and spices,0.948,both_correct
+2607,bakers of paris recalls croissants sold at whole foods market® stores in northern california due to undeclared allergen,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.953,both_correct
+2612,lidl ireland recalls batches of coolree creamery irish yogurt,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.959,both_correct
+2620,unilever recalls batches of ben & jerry’s cookie dough 500ml ice cream because they may contain small pieces of metal,ices and desserts,ices and desserts,ices and desserts,0.937,both_correct
+2621,"wfsp foods, llc recalls pork and chicken sausage products due to misbranding and undeclared allergens","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.942,both_correct
+2624,clayton park bakery recalls sausage roll products because they may contain pieces of plastic,cereals and bakery products,cereals and bakery products,prepared dishes and snacks,0.714,bert_only_correct
+2632,"beyond better foods, llc issues allergy alert on undeclared peanuts in mislabeled ice cream",ices and desserts,ices and desserts,ices and desserts,0.942,both_correct
+2639,new seasons market issues allergy alert on undeclared peanuts in creamy almond butter,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.966,both_correct
+2655,spar uk recalls midget gems because they may contain small pieces of wood,confectionery,"meat, egg and dairy products",confectionery,0.302,llm_only_correct
+2659,coles—coles curried pumpkin & corn burgers 250g,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.684,both_correct
+2694,mann packing voluntarily issuing class 1 recall of organic veggies snacking tray,prepared dishes and snacks,prepared dishes and snacks,fruits and vegetables,0.685,bert_only_correct
+2701,the cider lab ciders,alcoholic beverages,alcoholic beverages,alcoholic beverages,0.916,both_correct
+2707,north carolina firm recalls undercooked turkey breast products,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.819,both_correct
+2708,george weston foods — various garlic bread loaves,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.905,both_correct
+2714,peanut company of australia limited — picky picky peanuts mexican salsa peanuts,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.965,both_correct
+2720,thorntons recalls hollow milk chocolate jolly santa,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.844,both_correct
+2730,thuan phat supermarket croydon park — new choice milky pudding jelly and taro jelly cups,confectionery,confectionery,confectionery,0.884,both_correct
+2733,new covent garden soup co. recalls skinny goan spiced chicken soup because of undeclared allergen,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.928,both_correct
+2743,pepsico recalls doritos lightly salted corn chips because of undeclared soya and wheat (gluten),cereals and bakery products,prepared dishes and snacks,prepared dishes and snacks,0.823,both_wrong
+2749,simplot australia pty ltd — birds eye golden crunch hash browns,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.941,both_correct
+2757,"j & b sausage company, inc. recalls fully cooked shredded beef products due to possible foreign matter contamination","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.943,both_correct
+2759,pastry plus — cookies sweet,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.949,both_correct
+2765,aunt beth’s cookies allergy alert on undeclared nuts in cookies,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.934,both_correct
+2767,high5 recalls energy source summer fruits products due to undeclared allergens,non-alcoholic beverages,non-alcoholic beverages,"dietetic foods, food supplements, fortified foods",0.82,bert_only_correct
+2774,mechanically tenderized steak recalled due to e. coli o157:h7,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.911,both_correct
+2784,weis markets issues recall for undeclared egg allergen in store made blt sandwiches - sandwiches contain egg-based mayonnaise,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.91,both_correct
+2792,yummy market brand fish products recalled due to potential presence of dangerous bacteria,seafood,seafood,seafood,0.934,both_correct
+2793,brightfarms announces voluntary regional recall of produce due to potential presence of e. coli,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.876,both_correct
+2799,r m curtis & co ltd recalls snacking essentials fruit & nut because of undeclared brazil nuts,"nuts, nut products and seeds",prepared dishes and snacks,"nuts, nut products and seeds",0.698,llm_only_correct
+2807,"relish foods, inc. recalls frozen tuna loins because of possible health risk",seafood,seafood,seafood,0.931,both_correct
+2834,gourmet nut recalls gourmet on the go wasabi peas because of undeclared wheat (gluten),fruits and vegetables,fruits and vegetables,prepared dishes and snacks,0.739,bert_only_correct
+2840,lidl recalls alesto snacking pockets range due to undeclared nuts and sulphites,"nuts, nut products and seeds",prepared dishes and snacks,prepared dishes and snacks,0.646,both_wrong
+2850,texas natural meats recalls beef products due to possible specified risk materials contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.945,both_correct
+2868,vinh thuan brand rice flour for cake recalled due to undeclared gluten,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.951,both_correct
+2877,leclerc foods issues limited voluntary recall of fit & active chocolatey chip protein meal bars – due to presence of plastic piece,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.82,both_correct
+2882,chelsea food services firm recalls pork and chicken products due to possible listeria contamination,"meat, egg and dairy products",prepared dishes and snacks,prepared dishes and snacks,0.832,both_wrong
+2901,united natural trading llc announces voluntary recall of dark chocolate almonds and dark chocolate cashew due to possible health risk from an undeclared milk allergen,"nuts, nut products and seeds","cocoa and cocoa preparations, coffee and tea",confectionery,0.383,both_wrong
+2908,food alert - suspected contamination of french infant and young children formulae with salmonella,"meat, egg and dairy products","meat, egg and dairy products","dietetic foods, food supplements, fortified foods",0.896,bert_only_correct
+2916,president's choice brand breaded shrimp products recalled due to undeclared egg,seafood,seafood,seafood,0.921,both_correct
+2918,"caesar's pasta, llc recalls beef meatball products due to misbranding and undeclared allergens","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.945,both_correct
+2923,errington cheese ltd is recalling dunsyre blue cheese because listeria monocytogenes has been found in the product,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.973,both_correct
+2925,meijer voluntarily recalls select meijer brand fresh packaged products containing apples due to potential health risk,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.874,both_correct
+2931,various brands of sandwich products recalled due to listeria monocytogenes,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.82,both_correct
+2932,de bortoli wines — woodfired heathcote sparkling shiraz,alcoholic beverages,alcoholic beverages,alcoholic beverages,0.931,both_correct
+2939,warburn estate bottled wine,alcoholic beverages,alcoholic beverages,alcoholic beverages,0.89,both_correct
+2945,"cousins products llc issues allergy alert and voluntary recall on 16oz creole tomato dressing, best by date 05/18/17, due to undeclared milk","soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.916,both_correct
+2951,ditos issues allergy alert on undeclared milk and soy in heart plastic platter strawberries w/dip with chocolate frosting and heart plastic platter mixed fruit w/dip with chocolate frosting,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.871,both_correct
+2952,poundstretcher recalls chocolate crème oreos because of incorrect allergen labelling,cereals and bakery products,confectionery,cereals and bakery products,0.388,llm_only_correct
+2953,saputo inc. recalls certain gouda cheese products due to potential contamination of listeria monocytogenes,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.965,both_correct
+2999,advanced fresh concepts franchise corp. voluntarily recalls edamame due to potential health risk,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.797,both_correct
+3009,"h & b packing co., inc. recalls boneless beef products due to possible e. coli o103 contamination","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.925,both_correct
+3015,chlorofields recalls asian miicrogreens because of possible health risk,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.783,both_correct
+3018,homestead homebakes recalls products due to undeclared milk (n ireland only),cereals and bakery products,cereals and bakery products,cereals and bakery products,0.934,both_correct
+3020,cleone foods recalls patties because of incorrect labelling,"meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.935,bert_only_correct
+3021,marks and spencer recalls a batch of chicken and vegetable soup due to an off-taint,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.909,both_correct
+3023,ok food inc. recalls breaded chicken products due to possible foreign matter contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.874,both_correct
+3027,"allergy alert issued by whole foods market in hadley, massachusetts for undeclared walnuts in banana chocolate chip muffins",cereals and bakery products,cereals and bakery products,cereals and bakery products,0.807,both_correct
+3028,québec brand milk chocolate bar recalled due to pieces of metal,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.88,both_correct
+3036,thorntons recalls its dark chocolate easter egg with a personalised iced message because of undeclared milk,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.837,both_correct
+3037,wholesome farms brand vanilla sundae cup recalled due to listeria monocytogenes,ices and desserts,ices and desserts,ices and desserts,0.954,both_correct
+3055,seasalt cornwall recalls two varieties of chocolate bars because of undeclared egg* (updated 9 march),"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.907,both_correct
+3067,bleikers smokehouse ltd recalls coldwater prawns and tiger prawns because the products are labelled with incorrect use by dates,seafood,seafood,seafood,0.864,both_correct
+3082,foster poultry farms recalls frozen ready-to-eat breaded chicken patty products due to possible foreign matter contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.899,both_correct
+3091,heinz brand apple juice from concentrate recalled due to mould,fruits and vegetables,fruits and vegetables,non-alcoholic beverages,0.963,bert_only_correct
+3099,aldi recalls its madagascan vanilla extract because of undeclared almonds,food additives and flavourings,herbs and spices,food additives and flavourings,0.564,llm_only_correct
+3116,john morrell and co. recalls beef frank products due to possible foreign matter contamination,prepared dishes and snacks,"meat, egg and dairy products","meat, egg and dairy products",0.768,both_wrong
+3124,various brands of flour and flour products recalled due to e. coli o121,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.953,both_correct
+3128,food alert - a kind of prepackaged flour with possible escherichia coli contamination,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.955,both_correct
+3129,quorn foods recalls chilled cocktail sausages because of incorrect allergen labelling,other food product / mixed,cereals and bakery products,"meat, egg and dairy products",0.884,both_wrong
+3144,presence of casein in nature and moi dairy free vegan pizza,fruits and vegetables,prepared dishes and snacks,other food product / mixed,0.367,both_wrong
+3151,tyson foods inc. recalls ready-to-eat breaded chicken products due to misbranding and undeclared allergens,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.856,both_correct
+3161,"channel fish processing co., inc. recalls siluriformes fish products due to misbranding and undeclared allergens",seafood,seafood,seafood,0.926,both_correct
+3164,blue harbour brand fish products recalled due to undeclared milk,seafood,seafood,seafood,0.917,both_correct
+3168,spar recalls all batches of spar raspberry cheesecake 400g,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.842,both_correct
+3170,a & w hollier wholesale distributors pty ltd — hershey's cookies 'n' creme chocolate block,cereals and bakery products,cereals and bakery products,"cocoa and cocoa preparations, coffee and tea",0.922,bert_only_correct
+3188,entyce food ingredients pty ltd — creative gourmet frozen mixed berries 300g,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.964,both_correct
+3190,creation gardens inc. recalls ground beef and beef primal cut products due to possible e. coli o157:h7 contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.953,both_correct
+3195,"pork king sausage, inc. recalls raw sausage link products due to misbranding and undeclared allergen","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.953,both_correct
+3203,e h booths recalls its fruit teacakes because of incorrect allergen labelling,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.909,both_correct
+3204,recall of marks and spencer haggis and pudding products due to inadequate process controls,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.929,both_correct
+3207,maple leaf natural selections brand original wieners recalled due to spoilage,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.939,both_correct
+3218,daylesford recalls two ham products because of the presence of listeria monocytogenes,herbs and spices,"meat, egg and dairy products","meat, egg and dairy products",0.941,both_wrong
+3220,clif bar recalls its clif builders chocolate mint protein bar because of undeclared peanuts and nuts and incorrect allergen labelling,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.84,both_correct
+3224,peter’s food service recalls various baked goods products as they may contain glass fragments,"meat, egg and dairy products",cereals and bakery products,cereals and bakery products,0.887,both_wrong
+3245,"fair oaks farms, llc recalls pork sausage patties due to possible listeria contamination","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.962,both_correct
+3247,recall of certain frozen organic dark sweet pitted cherry products due to possible contamination by listeria monocytogenes,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.719,both_correct
+3260,trs wholesale ltd recalls trs whole chillies extra hot because of the levels of aflatoxins in excess of legal limits,herbs and spices,fruits and vegetables,herbs and spices,0.949,llm_only_correct
+3261,bateman recalls poultry products due to misbranding and an undeclared allergen,"meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.906,bert_only_correct
+3262,food alert - a batch of frozen buffalo meat from india suspected to contain veterinary drug chloramphenicol,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.742,both_correct
+3263,gold coast brand broccettes - broccoli florettes recalled due to e. coli o26,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.962,both_correct
+3273,love child organics brand baby's first buckwheat + chia organic infant cereal recalled due to undeclared gluten,other food product / mixed,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.685,both_wrong
+3279,hans spanish chorizo 250g,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.88,both_correct
+3280,america new york ri wang food group recalls sausage products due to misbranding and an undeclared allergen,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.962,both_correct
+3287,wakefern food corp. voluntarily recalls shoprite semi-sweet real chocolate chips,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.869,both_correct
+3289,first source issues allergy alert on undeclared milk in tasty treats nonpareils milk chocolate,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.865,both_correct
+3295,america new york ri wang food group issues allergy alert on seafood products,seafood,seafood,seafood,0.925,both_correct
+3315,"simply fresh foods, inc. issues allergy alert on undeclared milk in single serve cups of san francisco seafood salad made with greek yogurt",fruits and vegetables,seafood,prepared dishes and snacks,0.502,both_wrong
+3357,ihf brand sesame seeds recalled due to salmonella,herbs and spices,herbs and spices,"nuts, nut products and seeds",0.727,bert_only_correct
+3363,"farmers, natrel and northumberland brand milk and cream products recalled due to presence of sanitizer","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.967,both_correct
+3365,panera bread preemptively recalls all 2 oz. and 8 oz. cream cheese products,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.944,both_correct
+3369,t. marzetti company voluntarily recalls frozen biscuit dough packed under various brands due to potential listeria contamination,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.951,both_correct
+3377,hong lee trading inc. issues allergen alert on undeclared milk allergens in chao café vietnamese instant coffee mixed 3 in 1,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.95,both_correct
+3394,coconut town brand coconut wafer roll recalled due to undeclared milk,fruits and vegetables,cereals and bakery products,cereals and bakery products,0.881,both_wrong
+3413,hy-vee voluntarily recalls several meat and potato products,"meat, egg and dairy products",fruits and vegetables,prepared dishes and snacks,0.636,both_wrong
+3427,montezuma's chocolates recalls its ‘great british puddings truffle collection’ because it may contain small pieces of plastic,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.916,both_correct
+3435,"sirob imports, inc. issues recall due to elevated lead in spices",herbs and spices,herbs and spices,herbs and spices,0.959,both_correct
+3469,undeclared mustard in a batch of brady family glazed by hand ham,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.948,both_correct
+3470,nuvue foods recalls burrito products due to misbranding and an undeclared allergen,"meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.737,bert_only_correct
+3471,alebrije dist wholesale recalls quesillo queseria “la milagrosa” and “alebrije cheese” because of possible health risk,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.97,both_correct
+3472,north country cookhouse brand italian style meatballs recalled due to potential off-taste,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.941,both_correct
+3479,ron's home style foods recalls ready to eat chicken salad products due to possible listeria contamination,"meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.906,bert_only_correct
+3489,nisa recalls heritage dark chocolate because of undeclared milk,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.928,both_correct
+3492,recall of a batch of the deli green pesto due to detection of salmonella,other food product / mixed,"soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.424,both_wrong
+3497,jay robb enterprises issues allergy alert on undeclared milk allergen in unflavored egg white protein,"meat, egg and dairy products","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.586,both_wrong
+3498,update: eh booths recalls their mince pies because they may contain pieces of white plastic,"meat, egg and dairy products",cereals and bakery products,cereals and bakery products,0.837,both_wrong
+3527,barcelona nut company recalls roasted and salted in shell pistachios because of possible health risk,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.968,both_correct
+3535,"ganaderos borges, inc. recalls pork products due to possible foreign matter contamination","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.948,both_correct
+3545,slimfast recalls advanced vitality strawberry + blueberry burst meal replacement powder shake vegan due to undeclared milk,"nuts, nut products and seeds","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.889,both_wrong
+3552,del monte foods announces limited recall of canned fiesta corn seasoned with red & green peppers due to under processing,"nuts, nut products and seeds",fruits and vegetables,fruits and vegetables,0.516,both_wrong
+3565,presence of peanut in heera ground almonds,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.959,both_correct
+3566,kaisi australia pty ltd - cici mini jelly cups 360g mixed and yoghurt flavours,confectionery,confectionery,confectionery,0.927,both_correct
+3579,"jennie-o turkey store sales, inc. recalls raw ground turkey products due to possible salmonella reading contamination","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.809,both_correct
+3580,northeast brand beancurd sheet and dried beancurd strips recalled due to yeast,other food product / mixed,"meat, egg and dairy products",other food product / mixed,0.896,llm_only_correct
+3622,laila foods is recalling laila mint sauce because of undeclared egg,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.91,both_correct
+3632,a & a finest recalls frozen pork and shrimp dumpling products due to misbranding and an undeclared allergen,seafood,prepared dishes and snacks,prepared dishes and snacks,0.91,both_wrong
+3633,allergy alert issued by sunneen health foods for undeclared pecan in vegan buffalo chicken bites,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.387,both_correct
+3636,market of choice issues allergy alert on undeclared egg in sezam kale salad,fruits and vegetables,fruits and vegetables,prepared dishes and snacks,0.634,bert_only_correct
+3639,triple t specialty meats inc. recalls chicken salad products due to possible salmonella contamination,"meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.893,bert_only_correct
+3641,"seggiano usa, inc. issues allergy alert on undeclared tree nuts","soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.88,both_correct
+3646,lidl recalls favorina dip eggs as allergenic ingredients are not declared in english,"cocoa and cocoa preparations, coffee and tea","soups, broths, sauces and condiments","cocoa and cocoa preparations, coffee and tea",0.843,llm_only_correct
+3655,cocofrio dairy and gluten free frozen dessert strawberry choc chip,ices and desserts,ices and desserts,ices and desserts,0.796,both_correct
+3672,johnston mooney and o'brien recalls bread products due to possible presence of small metal pieces,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.927,both_correct
+3704,c&k meats recalls sausage products because of undeclared sulphur dioxide,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.96,both_correct
+3726,akm foods limited recalls zaiqa gogo pan masala mouth freshener because it contains rhodamine b,"nuts, nut products and seeds","soups, broths, sauces and condiments",confectionery,0.367,both_wrong
+3739,pdx aromatics issues second expanded recall of kratom products because of possible health risk,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","dietetic foods, food supplements, fortified foods",0.731,bert_only_correct
+3752,druxy's fresh deli revolution brand seasoned cooked roast beef recalled due to listeria monocytogenes,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.884,both_correct
+3753,first source issues allergy alert on undeclared peanuts in wegmans 9 oz yogurt raisins,confectionery,confectionery,confectionery,0.589,both_correct
+3755,lidl recalls two varieties of its deluxe wild salmon in puff pastry as allergens are not labelled in english,seafood,seafood,prepared dishes and snacks,0.641,bert_only_correct
+3766,"target corporation recalls frozen ready-to-eat and non-ready-to-eat meat and poultry products due to possible temperature abuse during transport at a single store on oahu, honolulu, hi","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.291,both_correct
+3772,the kansas city baking company recalls ready-to-eat meat products produced without benefit of inspection,"meat, egg and dairy products",prepared dishes and snacks,prepared dishes and snacks,0.781,both_wrong
+3797,koch foods inc. recalls beef products due to possible foreign matter contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.95,both_correct
+3802,seacrest foods recalls l’explorateur soft ripened cheese due to possible health risk,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.969,both_correct
+3805,rose acre farms recalls shell eggs due to possible health risk,"meat, egg and dairy products",food contact materials,"meat, egg and dairy products",0.521,llm_only_correct
+3810,"cal-maine foods, inc. announces voluntary shell egg recall due to possible health risk","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.701,both_correct
+3811,roast beef products recalled by erie meat products ltd. due to listeria monocytogenes,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.922,both_correct
+3816,orange store brand big 'n beefy sandwich recalled due to listeria monocytogenes,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.848,both_correct
+3837,certain irvings farm fresh brand pork products recalled due to e. coli o157:h7,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.955,both_correct
+3859,nutrizone expands recall of various lots of multiple dietary supplements because of possible salmonella health risk,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.929,both_correct
+3861,gaspésien brand ham products recalled due to listeria monocytogenes,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.953,both_correct
+3864,interlink direct ltd recalls its cg classic coconut candy because of undeclared milk,confectionery,confectionery,confectionery,0.83,both_correct
+3865,"power body nutrition ltd. recalls now foods vitamin a 25,000 iu from fish liver oil","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.686,both_correct
+3871,advocare issues allergy alert in select bottles of muscle strength and nighttime recovery product because of undeclared milk allergen on the label,herbs and spices,herbs and spices,"dietetic foods, food supplements, fortified foods",0.884,bert_only_correct
+3874,"bob’s red mill natural foods, inc. voluntarily recalls organic amaranth flour (22 oz.) because of possible health risk",herbs and spices,herbs and spices,cereals and bakery products,0.846,bert_only_correct
+3879,jongga brand kimchi ramen dried soup mix recalled due to undeclared milk,"soups, broths, sauces and condiments","soups, broths, sauces and condiments",prepared dishes and snacks,0.799,bert_only_correct
+3881,illy brand whole coffee beans recalled due to swelling cans from missing air valve,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.914,both_correct
+3885,red kellys no 1 pty ltd — red kellys tasmania creamy caesar dressing,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.906,both_correct
+3888,whole foods market recalls reblochon cheese raw cow cheese due to e. coli o26,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.96,both_correct
+3890,lidl ireland recalls filled potato croquettes as milk is not declared in english,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.872,both_correct
+3898,melanie wholesale issues allergy alert on undeclared peanuts in cookies,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.94,both_correct
+3907,giant food voluntarily recalls giant food frozen broccoli cuts,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.965,both_correct
+3917,pious lion voluntary recall due to possible health risk,"cocoa and cocoa preparations, coffee and tea",herbs and spices,"dietetic foods, food supplements, fortified foods",0.433,both_wrong
+3918,recall of certain flavours of dunnes stores simply better yogurts due to the possible presence of rubber pieces,"meat, egg and dairy products",prepared dishes and snacks,"meat, egg and dairy products",0.69,llm_only_correct
+3935,mary berry’s salad dressing recalled due to undeclared egg,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.911,both_correct
+3936,red kellys tasmania creamy caesar dressing,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.893,both_correct
+3937,remeo gelato recalls stracciatella di bergamo gelato because of undeclared nuts,ices and desserts,ices and desserts,ices and desserts,0.854,both_correct
+3944,kellogg company voluntarily recalls honey smacks cereal due to possible health risk,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.933,both_correct
+3949,winter sausage manufacturing co. recalls poultry and meat products due to misbranding,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.91,both_correct
+3950,"del monte fresh produce n.a., inc. voluntarily recalls limited quantity of vegetable trays in a multistate outbreak of cyclospora illnesses in select retailers in illinois, indiana, iowa, michigan, minnesota, and wisconsin, because of possible health risk",prepared dishes and snacks,fruits and vegetables,fruits and vegetables,0.793,both_wrong
+3975,"aldi, asda, tesco and waitrose recall their own brand soy / soya sauce because they may contain small glass fragments","soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.91,both_correct
+3981,recall of barkat organic gluten free porridge flakes due to moth infestation,cereals and bakery products,"dietetic foods, food supplements, fortified foods",cereals and bakery products,0.349,llm_only_correct
+3994,iron vegan sprouted protein brand protein bars recalled due to pieces of metal,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.769,both_correct
+4005,consumers advised about rolkem cake decoration products,confectionery,confectionery,food additives and flavourings,0.49,bert_only_correct
+4015,certain organica brand pickle in olive oil products recalled due to undeclared mustard,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.325,both_correct
+4017,"the beautiful pig, inc. recalls ready-to-eat and raw pork and beef products produced without the benefit of inspection and shipped under u.s. retention","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.95,both_correct
+4020,kailis bros pty ltd — seafood salad,seafood,seafood,seafood,0.855,both_correct
+4025,hy-vee voluntarily recalls spring pasta salad due to reported illnesses,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.787,both_correct
+4034,certain no name brand chicken nuggets recalled due to salmonella,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.927,both_correct
+4035,christie brand ritz bits sandwiches (cheese and pizza flavours) recalled due to salmonella,prepared dishes and snacks,prepared dishes and snacks,cereals and bakery products,0.861,bert_only_correct
+4044,fresh fodder pty ltd — fresh fodder peppered taramosalata 200g,seafood,pet feed,"soups, broths, sauces and condiments",0.172,both_wrong
+4045,pepperidge farm® announces voluntary recall of four varieties of goldfish® crackers,"meat, egg and dairy products",prepared dishes and snacks,cereals and bakery products,0.86,both_wrong
+4060,tereos uk recalls granulated sugar due to the presence of small metal pieces,sugars and syrups,sugars and syrups,sugars and syrups,0.684,both_correct
+4062,may flower international inc. issues a allergy alert on undeclared milk allergens in “3+2 soda crackers”,prepared dishes and snacks,prepared dishes and snacks,cereals and bakery products,0.897,bert_only_correct
+4087,salt & straw voluntarily recalls certain lots of chocolate gooey brownie ice cream pints due to possible undeclared peanuts,ices and desserts,ices and desserts,ices and desserts,0.927,both_correct
+4089,zakah life recalls kratom because of possible health risk,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","dietetic foods, food supplements, fortified foods",0.839,bert_only_correct
+4099,black & gold frozen mixed vegetables 1kg,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.947,both_correct
+4104,"taylor farms northwest, llc recalls ready-to-eat meatloaf products due to misbranding and undeclared allergens","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.942,both_correct
+4128,plastic fragment in sliced mushrooms by mushroom exchange from australia,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.95,both_correct
+4130,gary gumball,ices and desserts,ices and desserts,confectionery,0.95,bert_only_correct
+4146,eggz on the run pty ltd — glendenning farms eggs,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.931,both_correct
+4150,recall of pure water and baby pure water due to insufficient controls at the production site,non-alcoholic beverages,non-alcoholic beverages,non-alcoholic beverages,0.964,both_correct
+4153,"roya foods, llc recalls halal manti beef dumpling products produced without benefit of inspection",prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.896,both_correct
+4158,dearne valley foods recalls mcwurst scotch egg products because of the possible presence of listeria monocytogenes,"meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.945,bert_only_correct
+4162,future seafoods inc. malpeque oysters brand oysters recalled due to salmonella,seafood,seafood,seafood,0.927,both_correct
+4173,junior's smokehouse processing plant recalls beef jerky products due to possible foreign matter contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.942,both_correct
+4176,recall of cabots of westport basil pesto due to detection of listeria monocytogenes,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.87,both_correct
+4182,certain nora's brand dairy-free frozen desserts recalled due to undeclared milk,ices and desserts,ices and desserts,ices and desserts,0.91,both_correct
+4186,365 everyday value brand salted white corn tortilla chips recalled due to undeclared milk,confectionery,fruits and vegetables,prepared dishes and snacks,0.198,both_wrong
+4190,schweppes australia pty ltd — schweppes lemonade 1.1l,non-alcoholic beverages,non-alcoholic beverages,non-alcoholic beverages,0.939,both_correct
+4191,mauna loa macadamia nut corporation voluntarily recalls,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.903,both_correct
+4195,"dunnes stores recalls its ‘fresh, ready to wash, spinach leaves’ and ‘fresh, ready to wash, mixed leaves, due to contamination with listeria monocytogenes",fruits and vegetables,fruits and vegetables,fruits and vegetables,0.955,both_correct
+4202,escherichia coli in camembert cheese and brie cheese and cheese - semi-soft raw milk rind washed by woombye cheese company from australia,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.975,both_correct
+4208,"sugar and spun brand cotton candy recalled due to undeclared eggs, milk, peanut and wheat",confectionery,confectionery,confectionery,0.914,both_correct
+4226,son of a plum peach n plum sour ale 330ml bottles,alcoholic beverages,alcoholic beverages,alcoholic beverages,0.621,both_correct
+4231,lactantia brand lactose free 2% milk recalled due to presence of brown sediment,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.906,both_correct
+4241,"h & t seafood, inc. recalls siluriformes products produced without benefit of import inspection",seafood,seafood,seafood,0.938,both_correct
+4250,"cec entertainment, inc. brand no yeast proprietary pizza dough premix recalled due to salmonella",cereals and bakery products,cereals and bakery products,cereals and bakery products,0.636,both_correct
+4252,crisp & delicious brand chicken breast nuggets recalled due to salmonella,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.91,both_correct
+4262,"oskri organics corporation recalls oskri organic sunflower butter lot #099, oskri tahini butter lot #193 and thrive sunflower butter lot #233 because of possible health risk","nuts, nut products and seeds","meat, egg and dairy products","nuts, nut products and seeds",0.547,llm_only_correct
+4275,various brands of bread products recalled due to pieces of glass,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.946,both_correct
+4285,"unfi voluntarily recalls arla apetina marinated feta & olives in oil, pitted because of possible health risk","meat, egg and dairy products",fruits and vegetables,"meat, egg and dairy products",0.936,llm_only_correct
+4288,various raw beef and raw veal products recalled due to e. coli o157:h7,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.951,both_correct
+4296,various raw beef and raw veal products recalled due to e. coli o157:h7,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.955,both_correct
+4300,"youbite, llc recalls pork sausage and turkey sausage products due to mislabeling","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.947,both_correct
+4304,birds eye recalls certain batch codes of 50 chicken nuggets as they may contain small pieces of plastic,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.917,both_correct
+4309,various raw beef and raw veal products recalled due to e. coli o157:h7,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.952,both_correct
+4314,mawmaw's chicken pies recalls chicken and meat products due to misbranding and undeclared allergens,prepared dishes and snacks,"meat, egg and dairy products",prepared dishes and snacks,0.63,llm_only_correct
+4319,core powerfoods frozen meals,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.88,both_correct
+4345,lidl gb recalls baresa green pesto alla genovese because of undeclared peanuts,other food product / mixed,"soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.764,both_wrong
+4350,kirkland signature brand non-gmo infant formula for babies sensitive to lactose recalled due to cronobacter spp.,"meat, egg and dairy products","meat, egg and dairy products","dietetic foods, food supplements, fortified foods",0.918,bert_only_correct
+4355,"osi industries, llc recalls ready-to-eat beef patty products due to possible foreign matter contamination","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.953,both_correct
+4356,various raw beef and raw veal products recalled due to e. coli o157:h7,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.952,both_correct
+4392,various raw beef and raw veal products recalled due to e. coli o157:h7,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.961,both_correct
+4395,lipari foods issues recall of ham & cheese wedge sandwiches due to potential contamination of listeria monocytogenes,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.909,both_correct
+4398,blue bell ice cream recalls a select lot of butter crunch half gallons for possible foreign object,ices and desserts,ices and desserts,ices and desserts,0.942,both_correct
+4408,kettle cuisine issues allergy alert on undeclared fish and wheat in marketside creamy cauliflower parmesan soup 16oz,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.874,both_correct
+4411,creative food processing recalls poultry products due to misbranding and undeclared allergens,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.873,both_correct
+4417,welsh cottage cakes recalls its spelt & fruit cake due to undeclared wheat,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.928,both_correct
+4418,"central valley meat co., inc. recalls ground beef products due to possible salmonella dublin contamination","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.868,both_correct
+4461,"kalleske meats — plain mettwurst 500g, bonus 150g","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.949,both_correct
+4472,zorba delicacies recalls all batches of their houmous products due to the possible presence of salmonella,other food product / mixed,prepared dishes and snacks,"soups, broths, sauces and condiments",0.407,both_wrong
+4474,grenache brand caramel spread recalled due to rancidity and off-taste,"soups, broths, sauces and condiments",confectionery,"soups, broths, sauces and condiments",0.244,llm_only_correct
+4477,"padrino foods, llc recalls beef tamales products due to mislabeling",prepared dishes and snacks,prepared dishes and snacks,"meat, egg and dairy products",0.822,bert_only_correct
+4481,wegmans veggie power blend & tofu shiitake slaw,other food product / mixed,fruits and vegetables,prepared dishes and snacks,0.586,both_wrong
+4485,nossack brand european style back bacon recalled due to listeria monocytogenes,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.917,both_correct
+4486,various raw beef and raw veal products recalled due to e. coli o157:h7,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.954,both_correct
+4487,"simmons prepared foods, inc. recalls poultry products due to possible foreign matter contamination","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.718,both_correct
+4496,"you chang trading, inc. recalls siluriformes products produced without benefit of inspection",seafood,seafood,seafood,0.942,both_correct
+4497,pete's fine foods brand cranberry vanilla cardamom granola recalled due to undeclared pecans,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.572,both_correct
+4517,almark foods recalls hard cooked egg products in pails due to possible listeria monocytogenes contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.82,both_correct
+4520,coal river farm — coal river farm various hand made chocolates,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.877,both_correct
+4530,great american deli announces product recall due to possible listeria contamination,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.922,both_correct
+4532,dierbergs markets recalls egg-containing products because of possible health risk,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.892,both_correct
+4533,reichel foods inc. recalls egg-containing products because of possible health risk,prepared dishes and snacks,"meat, egg and dairy products",prepared dishes and snacks,0.882,llm_only_correct
+4535,daly potato company — bacon and dijon gourmet potato salad 400g,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.89,both_correct
+4543,dianne's fine desserts issues allergy alert on undeclared peanut allergen in product sienna turtle brownie item number 8495241115 lot code 19198,confectionery,ices and desserts,cereals and bakery products,0.473,both_wrong
+4561,formaggi della famiglia busti brand pistacchio & miele di pura pecora recalled due to generic e. coli,honey and royal jelly,"nuts, nut products and seeds","meat, egg and dairy products",0.877,both_wrong
+4567,certain rxbar and rxbar kids brand protein bars recalled due to undeclared peanut,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.89,both_correct
+4569,"panola county processing, llc recalls sausage products due to possible processing deviation","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.95,both_correct
+4574,purely bulk brand brewer's yeast recalled due to undeclared peanut,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.906,both_correct
+4575,bean & pod recalls dark chocolate honeycomb dairy free due to undeclared milk,"cocoa and cocoa preparations, coffee and tea",honey and royal jelly,"cocoa and cocoa preparations, coffee and tea",0.671,llm_only_correct
+4586,sid wainer and son initiates class 2 recall for jansal valley dukkah due to potential glass pieces,"soups, broths, sauces and condiments","meat, egg and dairy products",herbs and spices,0.411,both_wrong
+4592,victoria white linen collection marinara sauce recalled due to undeclared cashew,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.895,both_correct
+4598,coconut oil sample detected with harmful contaminant benzo[a]pyrene,fats and oils,fats and oils,fats and oils,0.925,both_correct
+4607,nature's path envirokidz gorilla munch cereal 284g,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.928,both_correct
+4610,bottled drinking water imported from japan suspected to exceed who's guideline value,non-alcoholic beverages,non-alcoholic beverages,non-alcoholic beverages,0.96,both_correct
+4614,eh booths recalls various prepared vegetable products due to the presence of small pieces of metal,fruits and vegetables,"soups, broths, sauces and condiments",fruits and vegetables,0.669,llm_only_correct
+4621,presence of undeclared milk in create a cake home bake dark chocolate chips sold by aldi,cereals and bakery products,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.779,both_wrong
+4622,"sahlen packing company, inc. recalls ready-to-eat deli meat products due to possible foreign matter contamination","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.953,both_correct
+4625,"mcallen cold storage, ltd. recalls siluriformes fish products produced without benefit of inspection",seafood,seafood,seafood,0.924,both_correct
+4626,prepackaged chocolate chunks may contain allergen (milk),"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.802,both_correct
+4628,brewer's yeast powder sold at nature's best recalled due to undeclared peanut,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.906,both_correct
+4630,"allergy alert issued by santa rosa whole foods market for undeclared walnut, milk and eggs in “hipster chipster” cookies",cereals and bakery products,cereals and bakery products,cereals and bakery products,0.944,both_correct
+4632,"richwell group, inc. recalls siluriformes products produced without benefit of import inspection",seafood,seafood,seafood,0.931,both_correct
+4633,maleny herb and garlic feta,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.921,both_correct
+4638,rayan patisserie recalls assorted baklawah due to undeclared allergens,confectionery,prepared dishes and snacks,cereals and bakery products,0.761,both_wrong
+4644,ikea recalls sotsak skumtopp soft marshmallows due to incorrect milk allergen labelling,confectionery,confectionery,confectionery,0.788,both_correct
+4651,"productos la aguadillana, inc. recalls breaded chicken products due to possible foreign matter contamination","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.884,both_correct
+4660,recall of wafle suche due to possible contamination with salmonella,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.527,both_correct
+4663,bridgewater poultry eggs,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.681,both_correct
+4665,better made snack foods issues allergy alert on undeclared milk in 10 ounce $3.99 original potato chips,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.931,both_correct
+4666,century snacks llc recalls snak club honey bliss nut mix due to undeclared allergen,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.752,both_correct
+4676,two brothers pork skins recalls pork skin products due to misbranding and failure to produce under a haccp plan,"meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.944,bert_only_correct
+4681,ash and son eggs,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.811,both_correct
+4682,"aurora packing company, inc. recalls beef products due to possible e. coli o157:h7 contamination","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.95,both_correct
+4683,wedlinka delight recalls metka lososiowa (polish sausage) due to possible contamination with salmonella,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.953,both_correct
+4684,spar recalls blueberry muffins (4 pack) because they may contain pieces of plastic,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.929,both_correct
+4685,theo chocolate issues allergy alert on undeclared milk in 3oz sea salt 70% dark chocolate bars,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.896,both_correct
+4686,australian superfood company raw bars,cereals and bakery products,cereals and bakery products,"dietetic foods, food supplements, fortified foods",0.564,bert_only_correct
+4707,compliments balance brand lean turkey meatballs recalled due to presence of bone fragments,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.911,both_correct
+4711,yoakum packing co. recalls venison sausage products due to mislabeling,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.95,both_correct
+4729,kirkland signature brand harvest burger - veggie burgers recalled due to possible presence of pieces of metal,fruits and vegetables,fruits and vegetables,other food product / mixed,0.684,bert_only_correct
+4739,gpm brand pea shoots recalled due to listeria monocytogenes,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.753,both_correct
+4752,woash wellness brand me time loose-leaf tea recalled due to salmonella,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.84,both_correct
+4755,monolith (uk) recalls halva because it may contain small pieces of metal,confectionery,confectionery,confectionery,0.449,both_correct
+4766,usn recalls 19-anabol testo because of undeclared oats (gluten),"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.833,both_correct
+4779,recall of a batch of cow and gate cheesy broccoli bake due to possible presence of pieces of blue rubber glove,fruits and vegetables,fruits and vegetables,prepared dishes and snacks,0.877,bert_only_correct
+4780,frolicking goat teddy cheese,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.967,both_correct
+4789,city bread brand rye bread recalled due to pieces of plastic,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.916,both_correct
+4794,ingham’s turkey breast roast,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.867,both_correct
+4796,lidl recalls two varieties of lupilu organic biscuits as allergens are not labelled in english,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.931,both_correct
+4812,poundstretcher recalls nestle dolca chocolate negro and dolca chocolate con leche because of incorrect allergen labelling,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.899,both_correct
+4821,"golden flake snack foods, inc., announces voluntary recall of two specific product code lots of hot thin & crispy 5.0 oz. potato chips due to possible health risk",prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.931,both_correct
+4850,feeding change brand young thai coconut meat recalled due to salmonella,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.944,both_correct
+4852,port stephens eggs,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.803,both_correct
+4857,chung jung one rice flavouring - ks nsw,food additives and flavourings,cereals and bakery products,herbs and spices,0.913,both_wrong
+4862,red drago dried mud fish 500g,seafood,seafood,seafood,0.915,both_correct
+4866,the egg basket eggs,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.847,both_correct
+4887,chan's yum cha at home products,cereals and bakery products,prepared dishes and snacks,prepared dishes and snacks,0.868,both_wrong
+4889,certain my/mo brand bulk mochi ice cream products recalled due to undeclared cashew,ices and desserts,ices and desserts,ices and desserts,0.946,both_correct
+4894,undeclared sesame seeds and nuts on some boxed leonidas belgium chocolates,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.792,both_correct
+4925,nutiva expanded voluntary recall for undeclared peanuts in all lots of organic plant based protein superfood 30 shake,"meat, egg and dairy products","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.918,both_wrong
+4927,recall of certain lots of izzy’s maple nut ice cream due to undeclared peanuts,ices and desserts,ices and desserts,ices and desserts,0.948,both_correct
+4928,seattle gourmet foods issues allergy alert on undeclared almonds in 5 pound bags of dilettante chocolates espresso blend,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.946,both_correct
+4932,"certain daesang brand rice seasoning mixes recalled due to undeclared egg, milk, oyster, soy, and wheat",herbs and spices,herbs and spices,food additives and flavourings,0.871,bert_only_correct
+4937,chung jung one rice flavouring - corean food corp,confectionery,cereals and bakery products,food additives and flavourings,0.625,both_wrong
+4938,"taylor farms illinois, inc. recalls bacon quiche products due to misbranding and undeclared allergens","meat, egg and dairy products",prepared dishes and snacks,prepared dishes and snacks,0.85,both_wrong
+4941,flowers foods issues voluntary recall of hamburger and hot dog buns and other bakery foods due to plastic pieces found in products,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.939,both_correct
+4957,wismettac asian foods recalls fish cakes due to undeclared allergens,seafood,seafood,seafood,0.809,both_correct
+4967,growers express issues voluntary recall of multiple fresh vegetable products due to potential contamination of listeria monocytogenes,prepared dishes and snacks,fruits and vegetables,fruits and vegetables,0.929,both_wrong
+4971,mountain rose herbs recalls fennel seed whole because of possible health risk,fruits and vegetables,fruits and vegetables,herbs and spices,0.947,bert_only_correct
+4979,cm&r inc. recalls beef stick products due to misbranding and undeclared allergens,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.961,both_correct
+4986,"home market foods, inc. recalls frozen ready-to-eat beef and pork meatball products due to misbranding and undeclared allergens","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.946,both_correct
+4988,skinnygirl brand belgian dark chocolate truffles recalled due to undeclared milk,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.884,both_correct
+4991,wang korea buldak bong brand and wang korea bbq bong brand fish sausage recalled due to undeclared egg,"meat, egg and dairy products",seafood,seafood,0.918,both_wrong
+5002,salish sea foods lp brand farmed oysters recalled due to vibrio parahaemolyticus,seafood,seafood,seafood,0.924,both_correct
+5011,p&b foods recalls heera premium quality golden sultanas because of undeclared sulphites,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.966,both_correct
+5014,point queen fisheries ltd. brand clams recalled due to a marine biotoxin which causes paralytic shellfish poisoning (psp),seafood,seafood,seafood,0.935,both_correct
+5015,"recall of ""crottin de pays"" goat cheese from france","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.964,both_correct
+5016,taylor farms illinois inc. recalls chicken products due to possible processing defect,"meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.839,bert_only_correct
+5017,dawn food products inc. brand powdered ingredients recalled due to pieces of plastic,cereals and bakery products,"soups, broths, sauces and condiments",food additives and flavourings,0.263,both_wrong
+5018,cook trading recalls green thai chicken curry because of undeclared milk,prepared dishes and snacks,"soups, broths, sauces and condiments",prepared dishes and snacks,0.499,llm_only_correct
+5048,not to consume three kinds of brownies imported from japan with possible presence of mould,confectionery,cereals and bakery products,cereals and bakery products,0.772,both_wrong
+5051,"mountain mel’s essential goods, llc recalls the milk lady’s herbal tea blend, peaceful baby herbal tea blend, and diges-teas herbal tea blend, because of possible health risk","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.899,both_correct
+5057,recall of branded bottled waters due to elevated levels of arsenic,non-alcoholic beverages,non-alcoholic beverages,non-alcoholic beverages,0.951,both_correct
+5058,recall of the fresh fish deli traditional west cork fish pie due to the possible presence of listeria monocytogenes,prepared dishes and snacks,seafood,prepared dishes and snacks,0.846,llm_only_correct
+5061,certain the deli-shop brand pâtés recalled due to listeria monocytogenes,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.892,both_correct
+5098,flagstaff foods frozen meals,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.83,both_correct
+5109,ryding-regency meat packers ltd. brand beef and veal products recalled due to e. coli o157:h7,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.961,both_correct
+5113,metro brand deli trays recalled due to listeria monocytogenes,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.969,both_correct
+5142,"a&w brand, recipe brand and delicia brand margarine recalled due to pieces of plastic",fats and oils,fats and oils,fats and oils,0.844,both_correct
+5143,viande richelieu meat brand horse meat recalled due to presence of clenbuterol,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.886,both_correct
+5147,u-kuva i-africa a taste of africa triple gift set recalled due to a production fault affecting the peri peri mombasa chilli sauce 125ml,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.936,both_correct
+5158,polish specialities recalls knoppers wafers because of undeclared peanuts,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.917,both_correct
+5172,"wintulichs pty ltd — metwurst garlic 300g, 375g, 500g, 700g, metwurst plain 700g and metwurst pepperoni 375g","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.943,both_correct
+5180,natrel and tim hortons brand 2% milk recalled due to sanitizer,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.964,both_correct
+5187,astrochef llc. recalls pepperoni stuffed pizza sandwich products due to misbranding and undeclared allergens,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.823,both_correct
+5205,sunny ridge australia — sunny ridge milk chocolate raspberries 260g,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",confectionery,0.535,bert_only_correct
+5214,liroy b.v. recalls sau tao spinach noodle because of undeclared egg,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.724,both_correct
+5235,comercial mexicana international inc. recalls “tropique assorted fruit jelly bag 30/9pcs/10.06oz and tropique jelly animal jar 6/26oz ” due to possible health risk,confectionery,confectionery,confectionery,0.798,both_correct
+5242,metal pieces in cakes by seerys heatherfield ltd from ireland,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.917,both_correct
+5245,sainsbury’s recalls by sainsbury’s cooked mussels because of contamination with salmonella,seafood,seafood,seafood,0.929,both_correct
+5248,soho florids uk recalls potter’s herbals malt extract with cod liver oil because of possible presence of mould,cereals and bakery products,herbs and spices,"dietetic foods, food supplements, fortified foods",0.695,both_wrong
+5252,undeclared constituent in frozen gluten and wheat free chicken goujons by rosie & jim from ireland,"meat, egg and dairy products",prepared dishes and snacks,"meat, egg and dairy products",0.806,llm_only_correct
+5263,bettinehoeve recalls bettine blanc goat’s cheese because of possible contamination with listeria monocytogenes,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.956,both_correct
+5275,bio living — blue frog gluten free cereals 350g,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.939,both_correct
+5277,bottled chilli paste sample in breach of food labelling regulation,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.915,both_correct
+5288,updated - lidl gb extends its recall of cologran stevia sweetener tablets because of undeclared aspartame (e951),food additives and flavourings,food additives and flavourings,food additives and flavourings,0.844,both_correct
+5289,meijer recalls whole cantaloupes and select cut cantaloupe trays due to potential health risk,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.972,both_correct
+5331,isagenix brand isalean whole blend plant-based shake banana bread flavour may be unsafe due to over-fortification of minerals,"dietetic foods, food supplements, fortified foods",cereals and bakery products,"dietetic foods, food supplements, fortified foods",0.903,llm_only_correct
+5347,montana's brand salisbury meat pot pie recalled due to mould,"meat, egg and dairy products",prepared dishes and snacks,prepared dishes and snacks,0.709,both_wrong
+5375,gelsius brand iqf sliced white apples and iqf diced apples recalled due to undeclared sulphites,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.967,both_correct
+5378,not to consume a kind of cheese from italy with possible shiga toxin-producing e. coli contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.958,both_correct
+5403,nutricia recalls aptamil multigrain banana and berry cereal 7+ months because it may contain small pieces of plastic,cereals and bakery products,"dietetic foods, food supplements, fortified foods",cereals and bakery products,0.644,llm_only_correct
+5405,six string brewing company pty ltd — mr black coffee milk stout 375ml,alcoholic beverages,alcoholic beverages,alcoholic beverages,0.852,both_correct
+5418,tesoros trading company recalls product because of possible health risk,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.869,both_correct
+5420,d’haubry bakery recalls macarons de pauline fraise-pistache-chocolat because of undeclared milk,confectionery,cereals and bakery products,cereals and bakery products,0.527,both_wrong
+5437,undeclared allergen (sulphur dioxide) found in prepackaged date sample,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.909,both_correct
+5471,cls gourmet cl saigon food company recalls meat products produced without benefit of inspection,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.819,both_correct
+5475,prepackaged dried mango sample detected with lead at level that may have breached food adulteration (metallic contamination) regulations,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.956,both_correct
+5484,"recall of woolworths macro almond, brazil & cashew spread due to presence of undeclared allergen (peanut)","nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.929,both_correct
+5496,market of choice issues allergy alert on undeclared almonds in sour cherry baked brie,cereals and bakery products,"meat, egg and dairy products","meat, egg and dairy products",0.953,both_wrong
+5500,unauthorised substance ethylene oxide and unauthorised ingredient (fraud) in rice cakes by jacob’s from poland,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.955,both_correct
+5503,unauthorised substance ethylene oxide and unauthorised ingredient (fraud) in tahini by meridian from united kingdom,"nuts, nut products and seeds","nuts, nut products and seeds","soups, broths, sauces and condiments",0.939,bert_only_correct
+5504,"blendtopia products, llc voluntarily recalls frozen smoothie products due to possible health risk",fruits and vegetables,non-alcoholic beverages,fruits and vegetables,0.748,llm_only_correct
+5520,hbc trading australia pty ltd — petite lentille verte/small green lentils 500g,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.906,both_correct
+5526,goraesa brand fish cakes recalled due to undeclared egg,seafood,seafood,seafood,0.938,both_correct
+5543,john west recalls sardines in tomato sauce because of suspected bacterial contamination,seafood,seafood,seafood,0.91,both_correct
+5546,woolworths group limited — jamie oliver green pesto 190g,other food product / mixed,"soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.837,both_wrong
+5548,arthouse unlimited recalls turtles dark chocolate with sea salt & caramel because of undeclared nuts,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.917,both_correct
+5554,fresh sprouts brand fresh bean sprouts recalled due to salmonella,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.95,both_correct
+5567,nissin foods gmbh recalls nissin demae ramen spicy noodles because of undeclared milk,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.924,both_correct
+5580,tuna yf barrel cut 7.5 oz recalled due to histamine,seafood,seafood,seafood,0.938,both_correct
+5601,soupa cafe brand and the market garden brand soups recalled due to undeclared mustard,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.823,both_correct
+5603,corinthian foods recall 5 lb bags of uncooked sweet potato crusted alaska nuggets 1 oz. due to mislabeling,"meat, egg and dairy products",prepared dishes and snacks,seafood,0.647,both_wrong
+5604,family traditions meat company recalls ready-to-eat meat stick products due to misbranding and an undeclared allergen,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.948,both_correct
+5606,"simplot australia pty ltd — leggo's basil pesto 190g, leggo's sundried tomato pesto 190g and chicken tonight cashew satay cooking sauce 500g","soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.896,both_correct
+5626,"raw seafoods, inc. issues allergy alert on undeclared wheat in wegmans brand oven safe salmon teriyaki and oven safe ginger salmon",seafood,seafood,seafood,0.907,both_correct
+5628,presence of milk in miiro vegan ice lollies,ices and desserts,ices and desserts,ices and desserts,0.766,both_correct
+5634,dadi dang brand pork spring roll recalled due to undeclared milk,prepared dishes and snacks,"meat, egg and dairy products",prepared dishes and snacks,0.466,llm_only_correct
+5652,waitrose & partners recalls waitrose n°1 charentes butter croissants because of undeclared soya,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.947,both_correct
+5659,"dole fresh vegetables, inc. announces voluntary limited recall of h-e-b-branded tuscan herb salad kit due to undeclared allergens",fruits and vegetables,fruits and vegetables,prepared dishes and snacks,0.492,bert_only_correct
+5671,"conagra brands, inc. recalls frozen not-ready-to-eat chicken bowl products due to possible foreign matter contamination","meat, egg and dairy products",prepared dishes and snacks,prepared dishes and snacks,0.718,both_wrong
+5673,"dsd merchandisers, inc. issues allergy alert on undeclared peanut in roasted/salted deluxe mixed nuts in deli tubs.","nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.973,both_correct
+5674,co-op recalls sliced pepperoni because of contamination with e. coli,"meat, egg and dairy products",prepared dishes and snacks,"meat, egg and dairy products",0.377,llm_only_correct
+5678,"sun hong foods, inc. recalls enoki mushroom because of possible health risk",fruits and vegetables,fruits and vegetables,fruits and vegetables,0.942,both_correct
+5684,sejong global trading pty ltd — castard soboro bread 130g,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.943,both_correct
+5696,general mills recalls green giant original sweetcorn because of faulty seams,fruits and vegetables,"nuts, nut products and seeds",fruits and vegetables,0.94,llm_only_correct
+5699,uncooked crispy chicken fritters recalled due to salmonella,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.876,both_correct
+5703,monde nissin australia pty ltd (black swan) — black swan crafted basil dip with cashews and parmesan 200g,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.723,both_correct
+5715,fsis issues public health alert for raw beef ravioli products due to possible e. coli o157:h7 contamination,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.802,both_correct
+5730,fresh fodder pty ltd — babaganoush 200g,"soups, broths, sauces and condiments",fruits and vegetables,"soups, broths, sauces and condiments",0.832,llm_only_correct
+5743,"recall of jlm foods and jlm family butchers meat, meat products and meat preparations due to processing in an unapproved establishment","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.903,both_correct
+5746,medifast inc. issues allergy alert on undeclared milk in optavia essential old fashioned maple & brown sugar oatmeal,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.902,both_correct
+5760,updated: unilever recalls wall’s mini calippo multi-packs because they may contain small pieces of metal,ices and desserts,ices and desserts,ices and desserts,0.776,both_correct
+5768,"rusty’s seafood market issues allergy alert on undeclared allergens (fish, crustacean, shellfish, eggs, milk, soy, and wheat) in all “captain rusty’s seafood dips”","soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.664,both_correct
+5771,lakeside refrigerated services recalls beef products due to possible e.coli o157:h7 contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.947,both_correct
+5777,certain sweetened dried cranberries recalled due to e. coli o157:h7,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.958,both_correct
+5785,"beyond better foods, llc issues allergy alert on undeclared milk in mislabeled chocolate peanut butter pints",ices and desserts,ices and desserts,ices and desserts,0.844,both_correct
+5796,recall of union hall smoked salmon pate due to the presence of listeria monocytogenes,seafood,seafood,seafood,0.941,both_correct
+5803,premier foods recalls bisto original gravy powder because of undeclared milk,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.919,both_correct
+5805,fry’s family foods recalls fry’s mushroom country style pie because of undeclared milk,cereals and bakery products,prepared dishes and snacks,prepared dishes and snacks,0.58,both_wrong
+5812,tasmanian food co dairy — tasmanian cheese co chilli cheddar 150g,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.969,both_correct
+5813,"flagstone foods, llc. issues voluntary recall of wegmans pecan blend due to undeclared almonds and walnuts","nuts, nut products and seeds",prepared dishes and snacks,prepared dishes and snacks,0.559,both_wrong
+5830,allergy alert for undeclared egg in kouign-amann pastries issued by select whole foods market stores in seven states,prepared dishes and snacks,cereals and bakery products,cereals and bakery products,0.798,both_wrong
+5837,"jamaican tastee patties, llc recalls meat and poultry patty products produced without benefit of inspection","meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.943,bert_only_correct
+5852,red onions imported from the usa by sysco in western canada recalled due to salmonella,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.97,both_correct
+5868,jfc (uk) recalls s&b golden curry medium hot sauce mix because of undeclared allergens,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.839,both_correct
+5883,undeclared sulphur dioxide in a batch of sultan premium quality green sultana,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.962,both_correct
+5888,recall of jelly mini cup sweets due to possible choking risk,confectionery,confectionery,confectionery,0.916,both_correct
+5893,faribault foods inc. recalls canned soup product due to misbranding and undeclared allergens,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.884,both_correct
+5897,okf brand rice milk original recalled due to undeclared milk,non-alcoholic beverages,non-alcoholic beverages,non-alcoholic beverages,0.926,both_correct
+5903,allergy alert for undeclared soy (soy milk) in vegan vanilla cake issued by whole foods market stores in seven states,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.926,both_correct
+5915,"oberto snacks, inc. recalls smoked sausage products due to misbranding and an undeclared allergen","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.956,both_correct
+5921,david jones pty ltd — david jones australian sultanas in milk chocolate 160g,confectionery,confectionery,confectionery,0.896,both_correct
+5930,holland & barrett recalls super hair food supplement because of undeclared soya,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.916,both_correct
+5950,co-operative food recalls co-op sliced curly kale because packs may contain thistle,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.953,both_correct
+5965,fsis issues public health alert for ready to eat sausage products due to possible listeria contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.951,both_correct
+5971,"freshouse ii, llc voluntarily recalls select mesh bags and bulk shipments of potatoes, limes, valencia oranges and lemons because of possible health risk",fruits and vegetables,fruits and vegetables,fruits and vegetables,0.922,both_correct
+5973,famous foods brand organic popcorn recalled due to pieces of glass,cereals and bakery products,cereals and bakery products,"nuts, nut products and seeds",0.837,bert_only_correct
+5974,"preferred popcorn, llc brand organic popcorn recalled due to pieces of glass",cereals and bakery products,cereals and bakery products,"nuts, nut products and seeds",0.765,bert_only_correct
+5998,jcj wa pty ltd— miss chow’s vegetarian dumplings 300g,cereals and bakery products,prepared dishes and snacks,prepared dishes and snacks,0.693,both_wrong
+5999,solomon kosher butcher pty ltd — godel’s chicken wurst 200g,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.927,both_correct
+6006,recall of a batch of coastguard seafoods smoked salmon due to the detection of listeria monocytogenes,seafood,seafood,seafood,0.939,both_correct
+6011,pc brand chicken strips – gluten free recalled due to undeclared gluten/wheat,"meat, egg and dairy products","meat, egg and dairy products",prepared dishes and snacks,0.862,bert_only_correct
+6013,butchers choice brand medium ground beef butcher pack recalled due to pieces of plastic,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.95,both_correct
+6014,happy planet brand berkeley butternut squash soup and thai coconut soup recalled due to spoilage,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.918,both_correct
+6016,president's choice brand maple apple flavour seasoned pork loin roast recalled due to undeclared mustard,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.931,both_correct
+6025,update to undeclared cereals containing wheat gluten in denny slow cooked crumbed irish ham,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.773,both_correct
+6048,merrylady brand chocolate and orange non-dairy whip topping recalled due to the presence of milk,other food product / mixed,ices and desserts,other food product / mixed,0.153,llm_only_correct
+6051,amy's brand golden lentil dal soup recalled due to undeclared egg protein,"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.881,both_correct
+6061,bob evans farms inc. recalls pork sausage product due to possible foreign matter contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.952,both_correct
+6062,cfs urges public not to consume loaf from france with possible presence of ethylene oxide,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.749,both_correct
+6071,several retailers recall chilled and frozen seafood products because of possible contamination with salmonella,seafood,seafood,seafood,0.944,both_correct
+6076,alternative foods london recalls oggs zesty lemon cake because of undeclared soya,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.943,both_correct
+6077,maynila's choice brand fish balls recalled due to improperly declared egg,seafood,seafood,seafood,0.926,both_correct
+6079,k s nsw pty ltd — wang korea sweet rice pancake original flavour 180g and wang korea sweet rice pancake green tea flavour 180g,cereals and bakery products,"cocoa and cocoa preparations, coffee and tea",cereals and bakery products,0.484,llm_only_correct
+6086,selection brand baby dill with garlic pickles recalled due to pieces of glass,fruits and vegetables,prepared dishes and snacks,fruits and vegetables,0.737,llm_only_correct
+6089,dole fresh vegetables announces limited voluntary recall of dole™ endless summer salad kit due to undeclared allergens,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.753,both_correct
+6093,unauthorised substance ethylene oxide and unauthorised ingredient (fraud) in salmon fillets by iceland from ireland,seafood,seafood,seafood,0.937,both_correct
+6095,recall of nestle milkybar little treats due to a strong unpleasant salty taste,ices and desserts,prepared dishes and snacks,"cocoa and cocoa preparations, coffee and tea",0.33,both_wrong
+6140,recall of a batch of decathlon forclaz rice and chicken curry due to the presence of the unauthorised pesticide ethylene oxide,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.495,both_correct
+6144,hellofresh issues recall notice for products containing onions due to possible health risk,"soups, broths, sauces and condiments",prepared dishes and snacks,fruits and vegetables,0.657,both_wrong
+6163,driscoll's brand blueberries recalled due to pieces of metal,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.951,both_correct
+6172,out of an abundance of caution maryruth's announces voluntary recall of two lots of its liquid probiotic for infants because of the potential for contamination with pseudomonas aeruginosa,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.943,both_correct
+6176,olivera brand sliced olives recalled due to potential presence of dangerous bacteria,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.96,both_correct
+6182,morrisons recalls morrisons amour classic vanilla ice cream because it may contain pieces of plastic,ices and desserts,ices and desserts,ices and desserts,0.95,both_correct
+6186,recall of batches of nong shim seafood ramyun due to the presence of the unauthorised pesticide ethylene oxide,cereals and bakery products,seafood,prepared dishes and snacks,0.94,both_wrong
+6188,urgent bean and soy sprout voluntary recall,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.923,both_correct
+6194,northeast seafood products recalls seafood products because of possible health risk,seafood,seafood,seafood,0.935,both_correct
+6198,crunchy bakery recalls crusty white loaf because of undeclared sesame,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.958,both_correct
+6206,ilg international trading inc. issues alert on undeclared sulfites in “natural delight collection” natural dried apricots,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.952,both_correct
+6239,harris farm markets persian fetta,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.934,both_correct
+6240,health lab - health lab kids varieties,cereals and bakery products,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.712,both_wrong
+6241,recall of a batch of newgate express chicken flavour instant noodles due to the presence of the unauthorised pesticide ethylene oxide,cereals and bakery products,prepared dishes and snacks,prepared dishes and snacks,0.932,both_wrong
+6273,two prepackaged date samples in breach of food labelling regulation,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.916,both_correct
+6289,st helen's farm recalls st helen’s farm goats butter because it may contain small pieces of metal,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.924,both_correct
+6294,bennett opie ltd recalls opies pickled walnuts because of undeclared mustard and sulphites,"nuts, nut products and seeds","nuts, nut products and seeds",fruits and vegetables,0.644,bert_only_correct
+6310,"seviroli foods inc., of garden city is recalling aplenty rotini with plant based bolognese meal kit due to an undeclared allergen – milk in the product",prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.813,both_correct
+6314,"haifa smoked fish inc expands recall of turbot cold smoked 8 oz package lots # 97, 223, 299, 321 because of possible health risk",seafood,seafood,seafood,0.938,both_correct
+6316,"relish foods, inc recalls frozen tuna steaks because of possible health risk",seafood,seafood,seafood,0.925,both_correct
+6323,bubs naturals is recalling two lots of fountain of youth collagen powder after firm testing found milk protein in the product that uses mct powder oil as an ingredient,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.871,both_correct
+6346,peanuts and products thereof and cashew and milk and products thereof and sulphur dioxide in protein balls by lidl ireland from ireland,prepared dishes and snacks,prepared dishes and snacks,"dietetic foods, food supplements, fortified foods",0.808,bert_only_correct
+6352,russ davis wholesale issues allergy alert on undeclared fish (anchovies) in kowalski’s buffalo cauliflower bites,fruits and vegetables,fruits and vegetables,prepared dishes and snacks,0.907,bert_only_correct
+6354,boots recalls multivitamins because they were incorrectly packaged,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.928,both_correct
+6368,undeclared almonds in some wessex mills muesli and porridge oat products,"dietetic foods, food supplements, fortified foods",cereals and bakery products,cereals and bakery products,0.745,both_wrong
+6383,nerada tea pty ltd — nerada organics lemon & ginger organic herbal infusion 60g (40 tea cup bags),"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.906,both_correct
+6387,fsis issues public health alert for beef meatball products due to misbranding and undeclared allergen,prepared dishes and snacks,"meat, egg and dairy products","meat, egg and dairy products",0.942,both_wrong
+6393,lauria specialty sweets — lauria specialty sweets various assorted biscuits 150g and 190g,cereals and bakery products,confectionery,cereals and bakery products,0.921,llm_only_correct
+6403,fsis issues public health alert for raw ground beef product due to possible e. coli o157:h7 contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.761,both_correct
+6405,pasta evangelists recalls fresh basil pesto because of undeclared pistachio (nuts),"soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.9,both_correct
+6411,pastene brand green olives sliced recalled due to container integrity defects,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.964,both_correct
+6439,"mindo chocolate makers issues allergy alert on undeclared milk in “coffee toffee chocolate bar""","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.876,both_correct
+6441,"western mixers produce & nuts, inc. recalls gelson’s yogurt raisins because of possible allergen heath risk",confectionery,confectionery,confectionery,0.742,both_correct
+6443,glutenull brand goji berries & chocolate cookies recalled due to undeclared milk,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.925,both_correct
+6458,"bc food la, llc recalls ineligible beef products imported from china","meat, egg and dairy products","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.603,both_wrong
+6459,consumption of double happiness brand dried apricot seed mix may cause cyanide poisoning,"nuts, nut products and seeds",fruits and vegetables,"nuts, nut products and seeds",0.959,llm_only_correct
+6467,undeclared sulphur dioxide in a batch of heera golden sultanas,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.956,both_correct
+6471,harris teeter announces voluntary recall of fresh foods market cookies & crème cakes due to undeclared hazelnut,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.956,both_correct
+6473,sabra dipping company issues limited voluntary recall of a single sku of classic hummus,fruits and vegetables,fruits and vegetables,"soups, broths, sauces and condiments",0.83,bert_only_correct
+6476,kolapore springs brand and north shore brand smoked trout products recalled due to potential presence of dangerous bacteria,seafood,seafood,seafood,0.936,both_correct
+6490,sfc recalls sfc chicken products because of the presence of salmonella,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.874,both_correct
+6503,seafood city supermarket brand yellow walking fish clarias recalled due to leucomalachite green,seafood,seafood,seafood,0.937,both_correct
+6506,fsis issues public health alert for raw ground turkey products linked to salmonella hadar illness,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.746,both_correct
+6513,sainsbury's recalls taste the difference medjool dates because of possible contamination with hepatitis a,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.951,both_correct
+6520,byron bay pizza co pty ltd atf ross family trust — byron bay pizza co bbq birdie frozen pizza 500g,cereals and bakery products,cereals and bakery products,prepared dishes and snacks,0.473,bert_only_correct
+6529,co-op gold pure brand organic protien peanut butter – crunchy recalled due to undeclared almond and co-op gold pure brand superfood peanut butter – crunchy recalled due to undeclared almond and cashew,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.903,both_correct
+6531,woodward's brand peanut butter - crunchy unsalted recalled due to undeclared cashew,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.923,both_correct
+6547,original two-bite brand chocolate chip banana bread recalled due to mould,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.926,both_correct
+6558,withdrawal of a batch of iceland luxury 4 hoisin duck quarter pounder burgers due to the presence of salmonella,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.9,both_correct
+6562,fsis issues public health alert for raw ground chorizo sausage products due to possible foreign matter contamination,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.954,both_correct
+6566,"hi-tech pharmaceuticals issues allergy alert on various aps isomorph 28 products and iforce nutrition mass gainz dietary supplements due to possible undeclared milk, eggs, wheat and soy","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.71,both_correct
+6590,asda recalls extra special frozen vegan mushroom and leek pie because of undeclared milk,cereals and bakery products,prepared dishes and snacks,cereals and bakery products,0.647,llm_only_correct
+6613,novo farina recalls simpleas sea salt and balsamic vinegar pea snacks because of undeclared allergens,prepared dishes and snacks,cereals and bakery products,prepared dishes and snacks,0.749,llm_only_correct
+6623,giant eagle voluntarily recalls chicken street taco kit,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.937,both_correct
+6624,gilster-mary lee corp. issues a recall for undeclared milk allergen in full circle organic microwave popcorn salted,cereals and bakery products,cereals and bakery products,prepared dishes and snacks,0.841,bert_only_correct
+6636,pepsico recalls off the eaten path caramelised onion & balsamic vinegar rice & pea chips because of undeclared milk,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.279,both_correct
+6641,california terra garden inc. recalls seafood mushroom because of possible health risk,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.884,both_correct
+6647,recall of plain koko smooth and mellow sold past its use-by date,"dietetic foods, food supplements, fortified foods",fruits and vegetables,non-alcoholic beverages,0.185,both_wrong
+6650,frito-lay issues voluntary allergy alert on undeclared milk in ruffles all dressed potato chips distributed regionally to sam’s club,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.932,both_correct
+6658,cadbury dairy milk brand mini bars milk chocolate recalled due to undeclared hazelnut,"cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.915,both_correct
+6660,co-op gold pure brand organic protien peanut butter – crunchy and superfood peanut butter - crunchy recalled due to undeclared almond and cashew,"nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.907,both_correct
+6665,tesco recalls tesco mini breadsticks (6 pack) because of undeclared sesame,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.951,both_correct
+6668,new world brand organic hemp butter - raw recalled due to undeclared cashew,"soups, broths, sauces and condiments","nuts, nut products and seeds","nuts, nut products and seeds",0.618,both_wrong
+6672,freshpet voluntarily recalls one lot of freshpet® select small dog bite size beef & egg recipe dog food due to potential salmonella contamination,pet feed,pet feed,pet feed,0.84,both_correct
+6682,undeclared sulphur dioxide in golden lion dried shiitake mushrooms,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.909,both_correct
+6694,avanti frozen foods recalls frozen cooked shrimp because of possible health risk,seafood,seafood,seafood,0.895,both_correct
+6716,olde thompson llc issues a voluntary recall of olde thompson and sun harvest organic ground coriander due to possible salmonella risk,herbs and spices,herbs and spices,herbs and spices,0.919,both_correct
+6748,farm boy brand gluten free fresh spinach & ricotta ravioli recalled due to undeclared gluten,prepared dishes and snacks,prepared dishes and snacks,other food product / mixed,0.811,bert_only_correct
+6751,recall of a batch of derg cheddar due to elevated levels of histamine,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.96,both_correct
+6755,morrisons recalls onion bhaji and mango chutney snack pot because of undeclared wheat,"soups, broths, sauces and condiments","soups, broths, sauces and condiments",prepared dishes and snacks,0.867,bert_only_correct
+6766,168 express ltd recalls xzl strong mixed jelly and xzl jelly in school bag products because of a choking hazard,confectionery,confectionery,confectionery,0.886,both_correct
+6768,cahill's brand original irish porter cheese recalled due to listeria monocytogenes,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.97,both_correct
+6781,harvest fresh brand zucchini spirals recalled due to listeria monocytogenes,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.953,both_correct
+6782,excalibur seasoning company recalls seasoning blend because of possible health risk,herbs and spices,herbs and spices,herbs and spices,0.86,both_correct
+6797,kp snacks recalls popchips sea salt flavour because of undeclared milk,prepared dishes and snacks,prepared dishes and snacks,prepared dishes and snacks,0.932,both_correct
+6799,"sunshine mills, inc. issues voluntary recall of certain products due to potentially elevated levels of aflatoxin",pet feed,pet feed,pet feed,0.837,both_correct
+6802,cereals containing gluten and products thereof in ice cream by naturli’ foods from ireland,ices and desserts,ices and desserts,ices and desserts,0.931,both_correct
+6805,cfs urges public not to consume baby rice cereal from australia with possible presence of arsenic,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.804,both_correct
+6806,luigi guffanti brand cheese taleggio dop a latte crudo incarto verde recalled due to staphylococcus aureus,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.947,both_correct
+6809,spar recalls spar crispy breaded haddock fillets and spar crispy breaded cod fillets because of undeclared allergens,seafood,seafood,seafood,0.922,both_correct
+6821,crustaceans and products thereof in ready to eat meal by avoca from ireland,prepared dishes and snacks,cereals and bakery products,prepared dishes and snacks,0.641,llm_only_correct
+6824,halvana brand hummus recalled due to undeclared sesame,fruits and vegetables,fruits and vegetables,"soups, broths, sauces and condiments",0.902,bert_only_correct
+6836,jimmy’s cookies llc issues allergy alert on undeclared peanuts in marketside chocolate candy cookie cake lot# 1133,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.934,both_correct
+6844,randsland brand broccoli floret and broccoli salad kit recalled due to listeria monocytogenes,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.955,both_correct
+6853,voluntary recall of hostess® hamburger buns & hot dog buns due to possible health risks,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.875,both_correct
+6888,recall of several batches of royal green food supplements due to the presence of the unauthorised pesticide ethylene oxide,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.915,both_correct
+6926,frozen all white meat fully cooked diced chicken recalled due to listeria monocytogenes,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.405,both_correct
+6933,seviroli foods voluntarily issues a recall of h-e-b jumbo stuffed shells - 22 oz due to potential presence of foreign material,cereals and bakery products,prepared dishes and snacks,prepared dishes and snacks,0.789,both_wrong
+6938,recall of various unauthorised novel cbd food supplements due to the presence of unsafe levels of delta‐9‐tetrahydrocannabinol (thc),other food product / mixed,other food product / mixed,"dietetic foods, food supplements, fortified foods",0.91,bert_only_correct
+6954,appletiser 750ml,non-alcoholic beverages,non-alcoholic beverages,non-alcoholic beverages,0.517,both_correct
+6955,coca-cola amatil — appletiser 750ml,non-alcoholic beverages,non-alcoholic beverages,non-alcoholic beverages,0.958,both_correct
+6965,"ajinomoto foods north america inc recalls raw, frozen chicken and vegetable potsticker products due to possible foreign matter contamination","soups, broths, sauces and condiments","meat, egg and dairy products",prepared dishes and snacks,0.446,both_wrong
+6972,gosselin smokehouses brand maple smoked salmon recalled due to listeria monocytogenes,seafood,seafood,seafood,0.943,both_correct
+6976,recall of certain batches of aptonia sports food products due to the presence of the unauthorised pesticide ethylene oxide,"dietetic foods, food supplements, fortified foods",prepared dishes and snacks,"dietetic foods, food supplements, fortified foods",0.228,llm_only_correct
+6979,"the baking institute bakery co. issues allergen alert on undeclared walnuts, coconuts and milk in “carrot cake”",cereals and bakery products,cereals and bakery products,cereals and bakery products,0.928,both_correct
+6987,prepackaged shrimp noodles sample in breach of food labelling regulation,other food product / mixed,other food product / mixed,prepared dishes and snacks,0.866,bert_only_correct
+6991,boyne valley group recalls giovanni di firenze salt mills because of possible contamination with plastic pieces,"soups, broths, sauces and condiments","soups, broths, sauces and condiments",herbs and spices,0.699,bert_only_correct
+6993,eat smart brand chopped salad kits recalled due to listeria monocytogenes,prepared dishes and snacks,fruits and vegetables,prepared dishes and snacks,0.791,llm_only_correct
+6996,sfc wholesale recalls the original sfc bargain box because of undeclared milk,"meat, egg and dairy products",cereals and bakery products,prepared dishes and snacks,0.358,both_wrong
+7011,"undeclared egg in moser roth, the collection, milk, white and dark chocolates","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.835,both_correct
+7047,tohato caramel corn original flavour 80g,cereals and bakery products,cereals and bakery products,confectionery,0.804,bert_only_correct
+7088,"corfu foods, inc. recalls swai (siluriformes) products imported without benefit of import reinspection",seafood,seafood,seafood,0.906,both_correct
+7091,"lily's sweets llc recalls lily s peppermint flavor baking chips, 7 oz. pouch","cocoa and cocoa preparations, coffee and tea",prepared dishes and snacks,"cocoa and cocoa preparations, coffee and tea",0.131,llm_only_correct
+7098,frickenschmidt foods llc recalls ready-to-eat beef stick products due to misbranding,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.954,both_correct
+7099,tesco recalls tesco hog roast style pork with apple sauce because it may contain salmonella,"meat, egg and dairy products","soups, broths, sauces and condiments","meat, egg and dairy products",0.633,llm_only_correct
+7121,recall of specific batches of supervalu and centra rice products due to the possible presence of insects,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.934,both_correct
+7129,"president's choice brand roasted cashews with sea salt recalled due to off odour and off taste - recalls, advisories and safety alerts – canada.ca","nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.801,both_correct
+7145,fsis issues public health alert for chicken salad products containing fda-regulated dressing that has been recalled due to foreign material contamination,"soups, broths, sauces and condiments","meat, egg and dairy products",prepared dishes and snacks,0.643,both_wrong
+7148,"made chocolates brand 73% dark chocolate bar and qc brand 73% cacao dark chocolate, extra recalled due to undeclared milk - recalls, advisories and safety alerts – canada.ca","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.94,both_correct
+7165,not to consume pickled vegetable products alleged of unhygienic processing,cereals and bakery products,fruits and vegetables,prepared dishes and snacks,0.559,both_wrong
+7171,the salsa texan issues allergy alert on undeclared wheat contamination in “gluten free coconut flour tortillas”,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.889,both_correct
+7173,st. benoit creamery issues allergy alert on undeclared egg in french vanilla yogurt,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.758,both_correct
+7175,"fruit fresh up, inc recalls products due to possible health risk",fruits and vegetables,fruits and vegetables,fruits and vegetables,0.53,both_correct
+7176,enoki mushroom recall notification,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.938,both_correct
+7179,farm fresh produce llc recalls “twa agriculture mixed mushrooms” because of possible health risk,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.936,both_correct
+7190,"consumer alert: undeclared sulfites in dried ""wife plum""",fruits and vegetables,fruits and vegetables,fruits and vegetables,0.963,both_correct
+7205,southern sky cheese company pty ltd — southern sky cheese company tasmanian halloumi 180g,"meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.971,both_correct
+7209,"certain daily fresh shellfish inc. brand oysters recalled due to norovirus - recalls, advisories and safety alerts – canada.ca",seafood,seafood,seafood,0.911,both_correct
+7215,further recall of some coleslaws and other products containing shredded cabbages or carrots due to the possible presence of listeria monocytogenes,fruits and vegetables,fruits and vegetables,fruits and vegetables,0.528,both_correct
+7228,"intercity packers ltd. brand oyster n/shell royal miyagi ow recalled due to norovirus - recalls, advisories and safety alerts – canada.ca",seafood,seafood,seafood,0.874,both_correct
+7241,"various poppy seeds recalled due to salmonella - recalls, advisories and safety alerts – canada.ca","nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.911,both_correct
+7277,strauss israel announces voluntary recall of certain confectionery products because of possible health risk,confectionery,confectionery,other food product / mixed,0.688,bert_only_correct
+7303,interdragon international trading co and asia oriental market recall xzl milk fruit jelly school bag because of a choking hazard,confectionery,confectionery,confectionery,0.896,both_correct
+7306,coles organic unsweetened coconut milk 1 litre,non-alcoholic beverages,non-alcoholic beverages,non-alcoholic beverages,0.847,both_correct
+7307,garden fortune cookies,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.776,both_correct
+7327,packaging sample of imported frozen shrimp tested positive for covid-19 virus in macao,seafood,seafood,seafood,0.873,both_correct
+7340,"lafleur original brand wieners recalled due to texture and appearance issues - recalls, advisories and safety alerts – canada.ca","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.95,both_correct
+7342,smithfield packaged meats corp. recalls a ready-to-eat bacon topping products due to possible foreign matter contamination,"meat, egg and dairy products","soups, broths, sauces and condiments","meat, egg and dairy products",0.445,llm_only_correct
+7345,"blue moose issues allergy alert for undeclared tree nuts (cashew) and soy in spinach artichoke parmesan dip, 7oz.","soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.603,both_correct
+7352,"country fresh, in cooperation with the j. m. smucker co., voluntarily recalls select items containing peanut butter due to possible salmonella contamination",confectionery,"nuts, nut products and seeds",prepared dishes and snacks,0.697,both_wrong
+7354,"mary’s harvest fresh foods, inc. issues voluntary recall of celery peanut butter cup g&g and apple peanut butter cup g&g because of possible health risk","nuts, nut products and seeds","nuts, nut products and seeds",prepared dishes and snacks,0.773,bert_only_correct
+7356,"taher, inc recalls “fresh seasons power packs”",prepared dishes and snacks,"nuts, nut products and seeds",prepared dishes and snacks,0.817,llm_only_correct
+7358,casper’s ice cream issues allergy alert on mispackaged red button canadian vanilla product lot 344-21-946,ices and desserts,ices and desserts,ices and desserts,0.941,both_correct
+7368,"albanese confectionery group, inc. recalls select peanut butter products because of possible health risk","nuts, nut products and seeds","nuts, nut products and seeds",confectionery,0.923,bert_only_correct
+7373,"indiana botanic gardens, inc. issues allergy alert on undeclared peanuts in prune & senna softgels","dietetic foods, food supplements, fortified foods","nuts, nut products and seeds","dietetic foods, food supplements, fortified foods",0.721,llm_only_correct
+7377,california firm issues voluntary product recall due to undeclared wheat and egg in trader joe’s lemony arugula basil salad kit,prepared dishes and snacks,"soups, broths, sauces and condiments",prepared dishes and snacks,0.367,llm_only_correct
+7381,"certain blue organic poppy seeds recalled due to salmonella - recalls, advisories and safety alerts – canada.ca","nuts, nut products and seeds","nuts, nut products and seeds","nuts, nut products and seeds",0.929,both_correct
+7382,inc shred max raspberry coconut flavour 60g,cereals and bakery products,cereals and bakery products,"dietetic foods, food supplements, fortified foods",0.688,bert_only_correct
+7394,dymski pierogies dba grandma’s cuisine issues allergy alert on undeclared milk in frozen cheese filled pierogis,"meat, egg and dairy products",prepared dishes and snacks,cereals and bakery products,0.463,both_wrong
+7401,"undeclared wheat, barley, oats and rye in some batches of revolution ragu sauce","soups, broths, sauces and condiments","soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.923,both_correct
+7418,"certain abbott brand powdered infant formula products recalled due to possible cronobacter sakazakii and salmonella - recalls, advisories and safety alerts – canada.ca","meat, egg and dairy products","meat, egg and dairy products","dietetic foods, food supplements, fortified foods",0.939,bert_only_correct
+7438,"gelato artigianale al gusto di raspberry gelato recalled due to possible norovirus contamination of raspberries used in product - recalls, advisories and safety alerts – canada.ca",ices and desserts,ices and desserts,ices and desserts,0.9,both_correct
+7447,jenny craig melting moments,cereals and bakery products,"dietetic foods, food supplements, fortified foods",cereals and bakery products,0.343,llm_only_correct
+7449,"certain tri-star seafood supply ltd. spot prawns recalled due to norovirus - recalls, advisories and safety alerts – canada.ca",seafood,seafood,seafood,0.921,both_correct
+7482,shopaax.com issues voluntary recall of kingdom honey royal honey vip due to presence of undeclared sildenafil,honey and royal jelly,"dietetic foods, food supplements, fortified foods","dietetic foods, food supplements, fortified foods",0.649,both_wrong
+7497,herbie's spices,herbs and spices,herbs and spices,herbs and spices,0.926,both_correct
+7506,"certain zabiha halal brand and maple lodge farms brand chicken wiener products recalled due to undeclared pea protein - recalls, advisories and safety alerts – canada.ca","meat, egg and dairy products","meat, egg and dairy products","meat, egg and dairy products",0.938,both_correct
+7508,undeclared wheat in additional batches of zine all4trade bulgur - coarse brown,cereals and bakery products,cereals and bakery products,cereals and bakery products,0.347,both_correct
+7509,"various brands of chocolate products recalled due to improperly declared milk - recalls, advisories and safety alerts – canada.ca","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.925,both_correct
+7511,natural grocers® issues voluntary recall on organic amaranth grain due to potential presence of salmonella,herbs and spices,herbs and spices,cereals and bakery products,0.859,bert_only_correct
+7515,harris smokehouse pty ltd — various smoked fish products,seafood,seafood,seafood,0.947,both_correct
+7517,recall of batches of organic tortilla chips due to the possible presence of tropane alkaloids,confectionery,confectionery,prepared dishes and snacks,0.225,bert_only_correct
+7520,"certain groove chocolate brand and daniel chocolates brand dark chocolate bars recalled due to undeclared milk - recalls, advisories and safety alerts – canada.ca","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea","cocoa and cocoa preparations, coffee and tea",0.937,both_correct
+7532,coles tomato paste,fruits and vegetables,"soups, broths, sauces and condiments","soups, broths, sauces and condiments",0.839,both_wrong
+7538,fsis issues public health alert for rendered pork fat products produced without the benefit of federal inspection,"meat, egg and dairy products","meat, egg and dairy products",fats and oils,0.926,bert_only_correct

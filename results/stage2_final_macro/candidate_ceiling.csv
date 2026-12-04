@@ -1,0 +1,9 @@
+task,split,candidate_recall,ceiling (gold label seen in training)
+hazard-category,val,0.9558,1.0
+product-category,val,0.823,1.0
+hazard,val,0.8973,1.0
+product,val,0.6372,0.9133
+hazard-category,test,0.9589,1.0
+product-category,test,0.8425,1.0
+hazard,test,0.9007,1.0
+product,test,0.675,0.9157

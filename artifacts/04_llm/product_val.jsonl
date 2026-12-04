@@ -1,0 +1,565 @@
+{"sample_id": 8, "options": ["salami"], "response": null, "prediction": "salami", "method": "single_candidate"}
+{"sample_id": 39, "options": ["bread"], "response": null, "prediction": "bread", "method": "single_candidate"}
+{"sample_id": 53, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 56, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 62, "options": ["milk"], "response": null, "prediction": "milk", "method": "single_candidate"}
+{"sample_id": 93, "options": ["salmon"], "response": null, "prediction": "salmon", "method": "single_candidate"}
+{"sample_id": 95, "options": ["minced beef"], "response": null, "prediction": "minced beef", "method": "single_candidate"}
+{"sample_id": 99, "options": ["beer"], "response": null, "prediction": "beer", "method": "single_candidate"}
+{"sample_id": 108, "options": ["wine"], "response": null, "prediction": "wine", "method": "single_candidate"}
+{"sample_id": 115, "options": ["bread"], "response": null, "prediction": "bread", "method": "single_candidate"}
+{"sample_id": 130, "options": ["tuna"], "response": null, "prediction": "tuna", "method": "single_candidate"}
+{"sample_id": 140, "options": ["soy sauce"], "response": null, "prediction": "soy sauce", "method": "single_candidate"}
+{"sample_id": 147, "options": ["olive oil"], "response": null, "prediction": "olive oil", "method": "single_candidate"}
+{"sample_id": 155, "options": ["bread"], "response": null, "prediction": "bread", "method": "single_candidate"}
+{"sample_id": 157, "options": ["bottled mineral water"], "response": null, "prediction": "bottled mineral water", "method": "single_candidate"}
+{"sample_id": 158, "options": ["feta cheese"], "response": null, "prediction": "feta cheese", "method": "single_candidate"}
+{"sample_id": 162, "options": ["noodles"], "response": null, "prediction": "noodles", "method": "single_candidate"}
+{"sample_id": 166, "options": ["ravioli"], "response": null, "prediction": "ravioli", "method": "single_candidate"}
+{"sample_id": 169, "options": ["cheese"], "response": null, "prediction": "cheese", "method": "single_candidate"}
+{"sample_id": 191, "options": ["jellies"], "response": null, "prediction": "jellies", "method": "single_candidate"}
+{"sample_id": 201, "options": ["muesli"], "response": null, "prediction": "muesli", "method": "single_candidate"}
+{"sample_id": 211, "options": ["pasta sauce"], "response": null, "prediction": "pasta sauce", "method": "single_candidate"}
+{"sample_id": 220, "options": ["turkey and turkey preparations"], "response": null, "prediction": "turkey and turkey preparations", "method": "single_candidate"}
+{"sample_id": 240, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 276, "options": ["chicken breast"], "response": null, "prediction": "chicken breast", "method": "single_candidate"}
+{"sample_id": 293, "options": ["ham"], "response": null, "prediction": "ham", "method": "single_candidate"}
+{"sample_id": 313, "options": ["corn"], "response": null, "prediction": "corn", "method": "single_candidate"}
+{"sample_id": 334, "options": ["shrimps"], "response": null, "prediction": "shrimps", "method": "single_candidate"}
+{"sample_id": 338, "options": ["yoghurt"], "response": null, "prediction": "yoghurt", "method": "single_candidate"}
+{"sample_id": 347, "options": ["ready to eat - cook meals"], "response": null, "prediction": "ready to eat - cook meals", "method": "single_candidate"}
+{"sample_id": 352, "options": ["ready to eat - cook meals"], "response": null, "prediction": "ready to eat - cook meals", "method": "single_candidate"}
+{"sample_id": 370, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 384, "options": ["cheese"], "response": null, "prediction": "cheese", "method": "single_candidate"}
+{"sample_id": 405, "options": ["cakes"], "response": null, "prediction": "cakes", "method": "single_candidate"}
+{"sample_id": 408, "options": ["potato chips"], "response": null, "prediction": "potato chips", "method": "single_candidate"}
+{"sample_id": 430, "options": ["oyster sauce"], "response": null, "prediction": "oyster sauce", "method": "single_candidate"}
+{"sample_id": 432, "options": ["biscuits"], "response": null, "prediction": "biscuits", "method": "single_candidate"}
+{"sample_id": 433, "options": ["crackers"], "response": null, "prediction": "crackers", "method": "single_candidate"}
+{"sample_id": 467, "options": ["biscuits"], "response": null, "prediction": "biscuits", "method": "single_candidate"}
+{"sample_id": 481, "options": ["chicken breast"], "response": null, "prediction": "chicken breast", "method": "single_candidate"}
+{"sample_id": 497, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 510, "options": ["sesame"], "response": null, "prediction": "sesame", "method": "single_candidate"}
+{"sample_id": 549, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 550, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 564, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 578, "options": ["peanuts"], "response": null, "prediction": "peanuts", "method": "single_candidate"}
+{"sample_id": 598, "options": ["soup"], "response": null, "prediction": "soup", "method": "single_candidate"}
+{"sample_id": 610, "options": ["beef"], "response": null, "prediction": "beef", "method": "single_candidate"}
+{"sample_id": 611, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 617, "options": ["cookies"], "response": null, "prediction": "cookies", "method": "single_candidate"}
+{"sample_id": 645, "options": ["coriander"], "response": null, "prediction": "coriander", "method": "single_candidate"}
+{"sample_id": 683, "options": ["eggs"], "response": null, "prediction": "eggs", "method": "single_candidate"}
+{"sample_id": 686, "options": ["alfalfa sprouts"], "response": null, "prediction": "alfalfa sprouts", "method": "single_candidate"}
+{"sample_id": 695, "options": ["frozen beef patties"], "response": null, "prediction": "frozen beef patties", "method": "single_candidate"}
+{"sample_id": 757, "options": ["cereal"], "response": null, "prediction": "cereal", "method": "single_candidate"}
+{"sample_id": 759, "options": ["jellies"], "response": null, "prediction": "jellies", "method": "single_candidate"}
+{"sample_id": 804, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 806, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 810, "options": ["ham"], "response": null, "prediction": "ham", "method": "single_candidate"}
+{"sample_id": 811, "options": ["ham"], "response": null, "prediction": "ham", "method": "single_candidate"}
+{"sample_id": 818, "options": ["salads"], "response": null, "prediction": "salads", "method": "single_candidate"}
+{"sample_id": 841, "options": ["dried apricots"], "response": null, "prediction": "dried apricots", "method": "single_candidate"}
+{"sample_id": 853, "options": ["cider"], "response": null, "prediction": "cider", "method": "single_candidate"}
+{"sample_id": 868, "options": ["basil pesto sauce"], "response": null, "prediction": "basil pesto sauce", "method": "single_candidate"}
+{"sample_id": 877, "options": ["sandwiches"], "response": null, "prediction": "sandwiches", "method": "single_candidate"}
+{"sample_id": 907, "options": ["pizza"], "response": null, "prediction": "pizza", "method": "single_candidate"}
+{"sample_id": 912, "options": ["donuts"], "response": null, "prediction": "donuts", "method": "single_candidate"}
+{"sample_id": 916, "options": ["wine"], "response": null, "prediction": "wine", "method": "single_candidate"}
+{"sample_id": 931, "options": ["dark chocolates"], "response": null, "prediction": "dark chocolates", "method": "single_candidate"}
+{"sample_id": 936, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 963, "options": ["ground beef"], "response": null, "prediction": "ground beef", "method": "single_candidate"}
+{"sample_id": 997, "options": ["cheese"], "response": null, "prediction": "cheese", "method": "single_candidate"}
+{"sample_id": 1014, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 1027, "options": ["garlic powder"], "response": null, "prediction": "garlic powder", "method": "single_candidate"}
+{"sample_id": 1039, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 1059, "options": ["sausage"], "response": null, "prediction": "sausage", "method": "single_candidate"}
+{"sample_id": 1070, "options": ["ravioli"], "response": null, "prediction": "ravioli", "method": "single_candidate"}
+{"sample_id": 1090, "options": ["yoghurt"], "response": null, "prediction": "yoghurt", "method": "single_candidate"}
+{"sample_id": 1121, "options": ["cookies"], "response": null, "prediction": "cookies", "method": "single_candidate"}
+{"sample_id": 1167, "options": ["pistachio nuts"], "response": null, "prediction": "pistachio nuts", "method": "single_candidate"}
+{"sample_id": 1175, "options": ["pistachio nuts"], "response": null, "prediction": "pistachio nuts", "method": "single_candidate"}
+{"sample_id": 1178, "options": ["cheese"], "response": null, "prediction": "cheese", "method": "single_candidate"}
+{"sample_id": 1191, "options": ["cookies"], "response": null, "prediction": "cookies", "method": "single_candidate"}
+{"sample_id": 1193, "options": ["peanuts"], "response": null, "prediction": "peanuts", "method": "single_candidate"}
+{"sample_id": 1194, "options": ["peanuts"], "response": null, "prediction": "peanuts", "method": "single_candidate"}
+{"sample_id": 1196, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 1220, "options": ["biscuits"], "response": null, "prediction": "biscuits", "method": "single_candidate"}
+{"sample_id": 1240, "options": ["cured pork meat"], "response": null, "prediction": "cured pork meat", "method": "single_candidate"}
+{"sample_id": 1393, "options": ["chicken breast"], "response": null, "prediction": "chicken breast", "method": "single_candidate"}
+{"sample_id": 1426, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 1440, "options": ["chicken breast"], "response": null, "prediction": "chicken breast", "method": "single_candidate"}
+{"sample_id": 1450, "options": ["gravy mix"], "response": null, "prediction": "gravy mix", "method": "single_candidate"}
+{"sample_id": 1464, "options": ["herring"], "response": null, "prediction": "herring", "method": "single_candidate"}
+{"sample_id": 1468, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 1519, "options": ["crackers"], "response": null, "prediction": "crackers", "method": "single_candidate"}
+{"sample_id": 1550, "options": ["chicken breast"], "response": null, "prediction": "chicken breast", "method": "single_candidate"}
+{"sample_id": 1573, "options": ["pork sausage"], "response": null, "prediction": "pork sausage", "method": "single_candidate"}
+{"sample_id": 1581, "options": ["coconut juice"], "response": null, "prediction": "coconut juice", "method": "single_candidate"}
+{"sample_id": 1586, "options": ["turkey and turkey preparations"], "response": null, "prediction": "turkey and turkey preparations", "method": "single_candidate"}
+{"sample_id": 1597, "options": ["coconut juice"], "response": null, "prediction": "coconut juice", "method": "single_candidate"}
+{"sample_id": 1598, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 1623, "options": ["frozen chicken wings"], "response": null, "prediction": "frozen chicken wings", "method": "single_candidate"}
+{"sample_id": 1642, "options": ["coconut milk"], "response": null, "prediction": "coconut milk", "method": "single_candidate"}
+{"sample_id": 1661, "options": ["salmon"], "response": null, "prediction": "salmon", "method": "single_candidate"}
+{"sample_id": 1667, "options": ["cheese"], "response": null, "prediction": "cheese", "method": "single_candidate"}
+{"sample_id": 1685, "options": ["ground almonds"], "response": null, "prediction": "ground almonds", "method": "single_candidate"}
+{"sample_id": 1691, "options": ["dried plums"], "response": null, "prediction": "dried plums", "method": "single_candidate"}
+{"sample_id": 1712, "options": ["cakes"], "response": null, "prediction": "cakes", "method": "single_candidate"}
+{"sample_id": 1719, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 1772, "options": ["dried beef meat"], "response": null, "prediction": "dried beef meat", "method": "single_candidate"}
+{"sample_id": 1776, "options": ["pasta"], "response": null, "prediction": "pasta", "method": "single_candidate"}
+{"sample_id": 1780, "options": ["palm oil"], "response": null, "prediction": "palm oil", "method": "single_candidate"}
+{"sample_id": 1859, "options": ["salmon"], "response": null, "prediction": "salmon", "method": "single_candidate"}
+{"sample_id": 1877, "options": ["garlic powder"], "response": null, "prediction": "garlic powder", "method": "single_candidate"}
+{"sample_id": 1882, "options": ["soup"], "response": null, "prediction": "soup", "method": "single_candidate"}
+{"sample_id": 1893, "options": ["pork carcass(es)"], "response": null, "prediction": "pork carcass(es)", "method": "single_candidate"}
+{"sample_id": 1903, "options": ["feta cheese"], "response": null, "prediction": "feta cheese", "method": "single_candidate"}
+{"sample_id": 1972, "options": ["milk"], "response": null, "prediction": "milk", "method": "single_candidate"}
+{"sample_id": 2058, "options": ["almond products"], "response": null, "prediction": "almond products", "method": "single_candidate"}
+{"sample_id": 2061, "options": ["mashed chickpeas (hummus)"], "response": null, "prediction": "mashed chickpeas (hummus)", "method": "single_candidate"}
+{"sample_id": 2066, "options": ["mung bean sprouts"], "response": null, "prediction": "mung bean sprouts", "method": "single_candidate"}
+{"sample_id": 2111, "options": ["cookies"], "response": null, "prediction": "cookies", "method": "single_candidate"}
+{"sample_id": 2125, "options": ["bread"], "response": null, "prediction": "bread", "method": "single_candidate"}
+{"sample_id": 2185, "options": ["pistachio nuts"], "response": null, "prediction": "pistachio nuts", "method": "single_candidate"}
+{"sample_id": 2194, "options": ["granola"], "response": null, "prediction": "granola", "method": "single_candidate"}
+{"sample_id": 2197, "options": ["chia seeds"], "response": null, "prediction": "chia seeds", "method": "single_candidate"}
+{"sample_id": 2257, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 2262, "options": ["ginger slices"], "response": null, "prediction": "ginger slices", "method": "single_candidate"}
+{"sample_id": 2287, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 2288, "options": ["almonds"], "response": null, "prediction": "almonds", "method": "single_candidate"}
+{"sample_id": 2295, "options": ["cinnamon rolls"], "response": null, "prediction": "cinnamon rolls", "method": "single_candidate"}
+{"sample_id": 2297, "options": ["salads"], "response": null, "prediction": "salads", "method": "single_candidate"}
+{"sample_id": 2307, "options": ["cakes"], "response": null, "prediction": "cakes", "method": "single_candidate"}
+{"sample_id": 2324, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 2329, "options": ["cookies"], "response": null, "prediction": "cookies", "method": "single_candidate"}
+{"sample_id": 2367, "options": ["sunflower seed"], "response": null, "prediction": "sunflower seed", "method": "single_candidate"}
+{"sample_id": 2403, "options": ["chicken breast"], "response": null, "prediction": "chicken breast", "method": "single_candidate"}
+{"sample_id": 2436, "options": ["dietary supplement"], "response": null, "prediction": "dietary supplement", "method": "single_candidate"}
+{"sample_id": 2441, "options": ["protein balls"], "response": null, "prediction": "protein balls", "method": "single_candidate"}
+{"sample_id": 2448, "options": ["cookies"], "response": null, "prediction": "cookies", "method": "single_candidate"}
+{"sample_id": 2477, "options": ["macadamia nuts"], "response": null, "prediction": "macadamia nuts", "method": "single_candidate"}
+{"sample_id": 2518, "options": ["sunflower seed"], "response": null, "prediction": "sunflower seed", "method": "single_candidate"}
+{"sample_id": 2524, "options": ["sunflower seed"], "response": null, "prediction": "sunflower seed", "method": "single_candidate"}
+{"sample_id": 2541, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 2549, "options": ["frozen fish fillets"], "response": null, "prediction": "frozen fish fillets", "method": "single_candidate"}
+{"sample_id": 2551, "options": ["chocolate bars"], "response": null, "prediction": "chocolate bars", "method": "single_candidate"}
+{"sample_id": 2566, "options": ["flavoured whey protein preparations"], "response": null, "prediction": "flavoured whey protein preparations", "method": "single_candidate"}
+{"sample_id": 2603, "options": ["ground beef"], "response": null, "prediction": "ground beef", "method": "single_candidate"}
+{"sample_id": 2626, "options": ["macadamia nuts"], "response": null, "prediction": "macadamia nuts", "method": "single_candidate"}
+{"sample_id": 2670, "options": ["salmon"], "response": null, "prediction": "salmon", "method": "single_candidate"}
+{"sample_id": 2673, "options": ["soup"], "response": null, "prediction": "soup", "method": "single_candidate"}
+{"sample_id": 2674, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 2695, "options": ["candies"], "response": null, "prediction": "candies", "method": "single_candidate"}
+{"sample_id": 2700, "options": ["soup"], "response": null, "prediction": "soup", "method": "single_candidate"}
+{"sample_id": 2726, "options": ["almonds"], "response": null, "prediction": "almonds", "method": "single_candidate"}
+{"sample_id": 2758, "options": ["soup"], "response": null, "prediction": "soup", "method": "single_candidate"}
+{"sample_id": 2810, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 2813, "options": ["soup"], "response": null, "prediction": "soup", "method": "single_candidate"}
+{"sample_id": 2815, "options": ["dark chocolates"], "response": null, "prediction": "dark chocolates", "method": "single_candidate"}
+{"sample_id": 2820, "options": ["salads"], "response": null, "prediction": "salads", "method": "single_candidate"}
+{"sample_id": 2846, "options": ["sandwiches"], "response": null, "prediction": "sandwiches", "method": "single_candidate"}
+{"sample_id": 2858, "options": ["wraps"], "response": null, "prediction": "wraps", "method": "single_candidate"}
+{"sample_id": 2862, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 2864, "options": ["salmon"], "response": null, "prediction": "salmon", "method": "single_candidate"}
+{"sample_id": 2872, "options": ["coconut juice"], "response": null, "prediction": "coconut juice", "method": "single_candidate"}
+{"sample_id": 2883, "options": ["biscuits"], "response": null, "prediction": "biscuits", "method": "single_candidate"}
+{"sample_id": 2967, "options": ["salads"], "response": null, "prediction": "salads", "method": "single_candidate"}
+{"sample_id": 2970, "options": ["cheese"], "response": null, "prediction": "cheese", "method": "single_candidate"}
+{"sample_id": 2989, "options": ["salami"], "response": null, "prediction": "salami", "method": "single_candidate"}
+{"sample_id": 2992, "options": ["salads"], "response": null, "prediction": "salads", "method": "single_candidate"}
+{"sample_id": 2998, "options": ["frozen pizza"], "response": null, "prediction": "frozen pizza", "method": "single_candidate"}
+{"sample_id": 3022, "options": ["soup"], "response": null, "prediction": "soup", "method": "single_candidate"}
+{"sample_id": 3026, "options": ["Catfishes (freshwater)"], "response": null, "prediction": "Catfishes (freshwater)", "method": "single_candidate"}
+{"sample_id": 3034, "options": ["other not classified meat products"], "response": null, "prediction": "other not classified meat products", "method": "single_candidate"}
+{"sample_id": 3052, "options": ["cheese"], "response": null, "prediction": "cheese", "method": "single_candidate"}
+{"sample_id": 3060, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 3073, "options": ["veal"], "response": null, "prediction": "veal", "method": "single_candidate"}
+{"sample_id": 3076, "options": ["ham"], "response": null, "prediction": "ham", "method": "single_candidate"}
+{"sample_id": 3080, "options": ["ginger powder"], "response": null, "prediction": "ginger powder", "method": "single_candidate"}
+{"sample_id": 3081, "options": ["ground beef"], "response": null, "prediction": "ground beef", "method": "single_candidate"}
+{"sample_id": 3100, "options": ["sandwiches"], "response": null, "prediction": "sandwiches", "method": "single_candidate"}
+{"sample_id": 3139, "options": ["veal"], "response": null, "prediction": "veal", "method": "single_candidate"}
+{"sample_id": 3183, "options": ["other not classified meat products"], "response": null, "prediction": "other not classified meat products", "method": "single_candidate"}
+{"sample_id": 3191, "options": ["flour"], "response": null, "prediction": "flour", "method": "single_candidate"}
+{"sample_id": 3193, "options": ["sandwiches"], "response": null, "prediction": "sandwiches", "method": "single_candidate"}
+{"sample_id": 3199, "options": ["sandwiches"], "response": null, "prediction": "sandwiches", "method": "single_candidate"}
+{"sample_id": 3213, "options": ["potato salad"], "response": null, "prediction": "potato salad", "method": "single_candidate"}
+{"sample_id": 3217, "options": ["cookies"], "response": null, "prediction": "cookies", "method": "single_candidate"}
+{"sample_id": 3239, "options": ["yoghurt"], "response": null, "prediction": "yoghurt", "method": "single_candidate"}
+{"sample_id": 3244, "options": ["cakes"], "response": null, "prediction": "cakes", "method": "single_candidate"}
+{"sample_id": 3256, "options": ["sauce"], "response": null, "prediction": "sauce", "method": "single_candidate"}
+{"sample_id": 3258, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 3292, "options": ["beer"], "response": null, "prediction": "beer", "method": "single_candidate"}
+{"sample_id": 3316, "options": ["milk chocolate covered raisins"], "response": null, "prediction": "milk chocolate covered raisins", "method": "single_candidate"}
+{"sample_id": 3334, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 3344, "options": ["potato salad"], "response": null, "prediction": "potato salad", "method": "single_candidate"}
+{"sample_id": 3440, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 3567, "options": ["wraps"], "response": null, "prediction": "wraps", "method": "single_candidate"}
+{"sample_id": 3588, "options": ["candies"], "response": null, "prediction": "candies", "method": "single_candidate"}
+{"sample_id": 3590, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 3594, "options": ["raw beef meat"], "response": null, "prediction": "raw beef meat", "method": "single_candidate"}
+{"sample_id": 3676, "options": ["turnips"], "response": null, "prediction": "turnips", "method": "single_candidate"}
+{"sample_id": 3682, "options": ["corn"], "response": null, "prediction": "corn", "method": "single_candidate"}
+{"sample_id": 3717, "options": ["algae"], "response": null, "prediction": "algae", "method": "single_candidate"}
+{"sample_id": 3798, "options": ["cakes"], "response": null, "prediction": "cakes", "method": "single_candidate"}
+{"sample_id": 3833, "options": ["salads"], "response": null, "prediction": "salads", "method": "single_candidate"}
+{"sample_id": 3848, "options": ["waffles"], "response": null, "prediction": "waffles", "method": "single_candidate"}
+{"sample_id": 3869, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 3883, "options": ["margarine"], "response": null, "prediction": "margarine", "method": "single_candidate"}
+{"sample_id": 3911, "options": ["potato chips"], "response": null, "prediction": "potato chips", "method": "single_candidate"}
+{"sample_id": 3925, "options": ["mitragyna speciosa (kratom)"], "response": null, "prediction": "mitragyna speciosa (kratom)", "method": "single_candidate"}
+{"sample_id": 3942, "options": ["ground turmeric"], "response": null, "prediction": "ground turmeric", "method": "single_candidate"}
+{"sample_id": 3956, "options": ["sprouts"], "response": null, "prediction": "sprouts", "method": "single_candidate"}
+{"sample_id": 3984, "options": ["chocolate bars"], "response": null, "prediction": "chocolate bars", "method": "single_candidate"}
+{"sample_id": 4019, "options": ["wine"], "response": null, "prediction": "wine", "method": "single_candidate"}
+{"sample_id": 4036, "options": ["frozen vegetables"], "response": null, "prediction": "frozen vegetables", "method": "single_candidate"}
+{"sample_id": 4037, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 4179, "options": ["lemonade (lemon soda)"], "response": null, "prediction": "lemonade (lemon soda)", "method": "single_candidate"}
+{"sample_id": 4183, "options": ["mayonnaise"], "response": null, "prediction": "mayonnaise", "method": "single_candidate"}
+{"sample_id": 4196, "options": ["mango"], "response": null, "prediction": "mango", "method": "single_candidate"}
+{"sample_id": 4203, "options": ["Fishes not identified"], "response": null, "prediction": "Fishes not identified", "method": "single_candidate"}
+{"sample_id": 4246, "options": ["dried figs"], "response": null, "prediction": "dried figs", "method": "single_candidate"}
+{"sample_id": 4260, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 4266, "options": ["brie cheese"], "response": null, "prediction": "brie cheese", "method": "single_candidate"}
+{"sample_id": 4273, "options": ["vanilla drink"], "response": null, "prediction": "vanilla drink", "method": "single_candidate"}
+{"sample_id": 4312, "options": ["dark chocolates"], "response": null, "prediction": "dark chocolates", "method": "single_candidate"}
+{"sample_id": 4326, "options": ["frozen diced chicken roast"], "response": null, "prediction": "frozen diced chicken roast", "method": "single_candidate"}
+{"sample_id": 4327, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 4330, "options": ["bottled water"], "response": null, "prediction": "bottled water", "method": "single_candidate"}
+{"sample_id": 4419, "options": ["cheese"], "response": null, "prediction": "cheese", "method": "single_candidate"}
+{"sample_id": 4491, "options": ["ready to eat - cook meals"], "response": null, "prediction": "ready to eat - cook meals", "method": "single_candidate"}
+{"sample_id": 4522, "options": ["tahini"], "response": null, "prediction": "tahini", "method": "single_candidate"}
+{"sample_id": 4603, "options": ["cakes"], "response": null, "prediction": "cakes", "method": "single_candidate"}
+{"sample_id": 4649, "options": ["turkey and turkey preparations"], "response": null, "prediction": "turkey and turkey preparations", "method": "single_candidate"}
+{"sample_id": 4657, "options": ["pastry"], "response": null, "prediction": "pastry", "method": "single_candidate"}
+{"sample_id": 4688, "options": ["bread"], "response": null, "prediction": "bread", "method": "single_candidate"}
+{"sample_id": 4776, "options": ["Fishes not identified"], "response": null, "prediction": "Fishes not identified", "method": "single_candidate"}
+{"sample_id": 4784, "options": ["salmon"], "response": null, "prediction": "salmon", "method": "single_candidate"}
+{"sample_id": 4803, "options": ["soup"], "response": null, "prediction": "soup", "method": "single_candidate"}
+{"sample_id": 4805, "options": ["almond milk"], "response": null, "prediction": "almond milk", "method": "single_candidate"}
+{"sample_id": 4853, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 4879, "options": ["milk"], "response": null, "prediction": "milk", "method": "single_candidate"}
+{"sample_id": 4909, "options": ["seasoning"], "response": null, "prediction": "seasoning", "method": "single_candidate"}
+{"sample_id": 4936, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 5052, "options": ["cakes"], "response": null, "prediction": "cakes", "method": "single_candidate"}
+{"sample_id": 5099, "options": ["flour"], "response": null, "prediction": "flour", "method": "single_candidate"}
+{"sample_id": 5103, "options": ["corn"], "response": null, "prediction": "corn", "method": "single_candidate"}
+{"sample_id": 5105, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 5124, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 5137, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 5141, "options": ["veal"], "response": null, "prediction": "veal", "method": "single_candidate"}
+{"sample_id": 5177, "options": ["pastry tartlets"], "response": null, "prediction": "pastry tartlets", "method": "single_candidate"}
+{"sample_id": 5197, "options": ["sandwiches"], "response": null, "prediction": "sandwiches", "method": "single_candidate"}
+{"sample_id": 5221, "options": ["cheddar cheese"], "response": null, "prediction": "cheddar cheese", "method": "single_candidate"}
+{"sample_id": 5238, "options": ["dark chocolates"], "response": null, "prediction": "dark chocolates", "method": "single_candidate"}
+{"sample_id": 5253, "options": ["ready to eat - cook meals"], "response": null, "prediction": "ready to eat - cook meals", "method": "single_candidate"}
+{"sample_id": 5306, "options": ["non-alcoholic beer"], "response": null, "prediction": "non-alcoholic beer", "method": "single_candidate"}
+{"sample_id": 5312, "options": ["halva"], "response": null, "prediction": "halva", "method": "single_candidate"}
+{"sample_id": 5317, "options": ["cookies"], "response": null, "prediction": "cookies", "method": "single_candidate"}
+{"sample_id": 5416, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 5425, "options": ["tahini"], "response": null, "prediction": "tahini", "method": "single_candidate"}
+{"sample_id": 5461, "options": ["garlic powder"], "response": null, "prediction": "garlic powder", "method": "single_candidate"}
+{"sample_id": 5498, "options": ["cookies"], "response": null, "prediction": "cookies", "method": "single_candidate"}
+{"sample_id": 5507, "options": ["ready to eat - cook meals"], "response": null, "prediction": "ready to eat - cook meals", "method": "single_candidate"}
+{"sample_id": 5557, "options": ["oysters"], "response": null, "prediction": "oysters", "method": "single_candidate"}
+{"sample_id": 5577, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 5579, "options": ["spring rolls"], "response": null, "prediction": "spring rolls", "method": "single_candidate"}
+{"sample_id": 5640, "options": ["salmon"], "response": null, "prediction": "salmon", "method": "single_candidate"}
+{"sample_id": 5656, "options": ["Fishes not identified"], "response": null, "prediction": "Fishes not identified", "method": "single_candidate"}
+{"sample_id": 5663, "options": ["spring rolls"], "response": null, "prediction": "spring rolls", "method": "single_candidate"}
+{"sample_id": 5666, "options": ["spring rolls"], "response": null, "prediction": "spring rolls", "method": "single_candidate"}
+{"sample_id": 5682, "options": ["fruit juice"], "response": null, "prediction": "fruit juice", "method": "single_candidate"}
+{"sample_id": 5694, "options": ["cocktail sausage rolls"], "response": null, "prediction": "cocktail sausage rolls", "method": "single_candidate"}
+{"sample_id": 5704, "options": ["fresh mushrooms"], "response": null, "prediction": "fresh mushrooms", "method": "single_candidate"}
+{"sample_id": 5729, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 5731, "options": ["curry"], "response": null, "prediction": "curry", "method": "single_candidate"}
+{"sample_id": 5754, "options": ["dumplings"], "response": null, "prediction": "dumplings", "method": "single_candidate"}
+{"sample_id": 5756, "options": ["dip-sauce"], "response": null, "prediction": "dip-sauce", "method": "single_candidate"}
+{"sample_id": 5783, "options": ["salads"], "response": null, "prediction": "salads", "method": "single_candidate"}
+{"sample_id": 5865, "options": ["chocolate drink powder"], "response": null, "prediction": "chocolate drink powder", "method": "single_candidate"}
+{"sample_id": 5910, "options": ["peaches"], "response": null, "prediction": "peaches", "method": "single_candidate"}
+{"sample_id": 5958, "options": ["onions"], "response": null, "prediction": "onions", "method": "single_candidate"}
+{"sample_id": 6010, "options": ["candies"], "response": null, "prediction": "candies", "method": "single_candidate"}
+{"sample_id": 6020, "options": ["ground beef"], "response": null, "prediction": "ground beef", "method": "single_candidate"}
+{"sample_id": 6074, "options": ["corn"], "response": null, "prediction": "corn", "method": "single_candidate"}
+{"sample_id": 6096, "options": ["pancakes"], "response": null, "prediction": "pancakes", "method": "single_candidate"}
+{"sample_id": 6107, "options": ["pepperoni"], "response": null, "prediction": "pepperoni", "method": "single_candidate"}
+{"sample_id": 6208, "options": ["salmon"], "response": null, "prediction": "salmon", "method": "single_candidate"}
+{"sample_id": 6233, "options": ["cauliflower"], "response": null, "prediction": "cauliflower", "method": "single_candidate"}
+{"sample_id": 6388, "options": ["cookies"], "response": null, "prediction": "cookies", "method": "single_candidate"}
+{"sample_id": 6483, "options": ["pet feed"], "response": null, "prediction": "pet feed", "method": "single_candidate"}
+{"sample_id": 6511, "options": ["peanuts"], "response": null, "prediction": "peanuts", "method": "single_candidate"}
+{"sample_id": 6521, "options": ["sauce"], "response": null, "prediction": "sauce", "method": "single_candidate"}
+{"sample_id": 6548, "options": ["pickled beetroot"], "response": null, "prediction": "pickled beetroot", "method": "single_candidate"}
+{"sample_id": 6614, "options": ["bakery products"], "response": null, "prediction": "bakery products", "method": "single_candidate"}
+{"sample_id": 6625, "options": ["soy products"], "response": null, "prediction": "soy products", "method": "single_candidate"}
+{"sample_id": 6673, "options": ["oysters"], "response": null, "prediction": "oysters", "method": "single_candidate"}
+{"sample_id": 6678, "options": ["high protein bars"], "response": null, "prediction": "high protein bars", "method": "single_candidate"}
+{"sample_id": 6691, "options": ["desserts"], "response": null, "prediction": "desserts", "method": "single_candidate"}
+{"sample_id": 6719, "options": ["cakes"], "response": null, "prediction": "cakes", "method": "single_candidate"}
+{"sample_id": 6732, "options": ["cabbage"], "response": null, "prediction": "cabbage", "method": "single_candidate"}
+{"sample_id": 6763, "options": ["dietary supplement"], "response": null, "prediction": "dietary supplement", "method": "single_candidate"}
+{"sample_id": 6764, "options": ["dried apricots"], "response": null, "prediction": "dried apricots", "method": "single_candidate"}
+{"sample_id": 6832, "options": ["potato chips"], "response": null, "prediction": "potato chips", "method": "single_candidate"}
+{"sample_id": 6839, "options": ["dried shrimp noodles"], "response": null, "prediction": "dried shrimp noodles", "method": "single_candidate"}
+{"sample_id": 6877, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 6907, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 6910, "options": ["dark chocolates"], "response": null, "prediction": "dark chocolates", "method": "single_candidate"}
+{"sample_id": 6960, "options": ["thermal processed pork meat"], "response": null, "prediction": "thermal processed pork meat", "method": "single_candidate"}
+{"sample_id": 7019, "options": ["tahini (sesame paste)"], "response": null, "prediction": "tahini (sesame paste)", "method": "single_candidate"}
+{"sample_id": 7083, "options": ["infant formula"], "response": null, "prediction": "infant formula", "method": "single_candidate"}
+{"sample_id": 7122, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 7137, "options": ["sauerkraut meal"], "response": null, "prediction": "sauerkraut meal", "method": "single_candidate"}
+{"sample_id": 7142, "options": ["fresh mushrooms"], "response": null, "prediction": "fresh mushrooms", "method": "single_candidate"}
+{"sample_id": 7143, "options": ["butter"], "response": null, "prediction": "butter", "method": "single_candidate"}
+{"sample_id": 7144, "options": ["dark chocolates"], "response": null, "prediction": "dark chocolates", "method": "single_candidate"}
+{"sample_id": 7158, "options": ["pet feed"], "response": null, "prediction": "pet feed", "method": "single_candidate"}
+{"sample_id": 7199, "options": ["lime"], "response": null, "prediction": "lime", "method": "single_candidate"}
+{"sample_id": 7234, "options": ["sausage"], "response": null, "prediction": "sausage", "method": "single_candidate"}
+{"sample_id": 7236, "options": ["chocolate products"], "response": null, "prediction": "chocolate products", "method": "single_candidate"}
+{"sample_id": 7245, "options": ["chocolate products"], "response": null, "prediction": "chocolate products", "method": "single_candidate"}
+{"sample_id": 7249, "options": ["mango"], "response": null, "prediction": "mango", "method": "single_candidate"}
+{"sample_id": 7251, "options": ["blue poppy seeds"], "response": null, "prediction": "blue poppy seeds", "method": "single_candidate"}
+{"sample_id": 7317, "options": ["desserts"], "response": null, "prediction": "desserts", "method": "single_candidate"}
+{"sample_id": 7410, "options": ["protein bar"], "response": null, "prediction": "protein bar", "method": "single_candidate"}
+{"sample_id": 7428, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 7448, "options": ["salads"], "response": null, "prediction": "salads", "method": "single_candidate"}
+{"sample_id": 7492, "options": ["protein bar"], "response": null, "prediction": "protein bar", "method": "single_candidate"}
+{"sample_id": 7504, "options": ["cookies"], "response": null, "prediction": "cookies", "method": "single_candidate"}
+{"sample_id": 7523, "options": ["biscuits"], "response": null, "prediction": "biscuits", "method": "single_candidate"}
+{"sample_id": 9, "options": ["sliced ham", "ham", "ham slices", "dry sausage", "cooked ham"], "response": "cooked ham", "prediction": "cooked ham", "method": "exact"}
+{"sample_id": 14, "options": ["cooked chicken", "chicken", "chicken based products", "chicken breast", "chicken meat products"], "response": "cooked chicken", "prediction": "cooked chicken", "method": "exact"}
+{"sample_id": 109, "options": ["cheese", "mackerel", "mozzarella cheese", "beef", "feta cheese"], "response": "1. cheese", "prediction": "cheese", "method": "exact"}
+{"sample_id": 159, "options": ["cereal", "breakfast cereals", "oats", "biscuits", "breakfast cereals for babies"], "response": "breakfast cereals", "prediction": "breakfast cereals", "method": "exact"}
+{"sample_id": 205, "options": ["pastry", "ready to eat - cook meals", "pasta", "salami", "other dairy products"], "response": "pasta", "prediction": "pasta", "method": "exact"}
+{"sample_id": 217, "options": ["millet porridge", "ready to eat - cook meals", "custard", "pastry products", "pastry"], "response": "custard", "prediction": "custard", "method": "exact"}
+{"sample_id": 236, "options": ["ready to eat - cook meals", "sausage", "chicken based products", "cocktail sausage rolls", "ham"], "response": "sausage", "prediction": "sausage", "method": "exact"}
+{"sample_id": 237, "options": ["cereal", "breakfast cereals", "biscuits", "chocolate products", "cereals"], "response": "breakfast cereals", "prediction": "breakfast cereals", "method": "exact"}
+{"sample_id": 241, "options": ["chicken based products", "chicken"], "response": "chicken", "prediction": "chicken", "method": "exact"}
+{"sample_id": 260, "options": ["bottled water", "mineral water", "water for human consumption", "bottled mineral water", "other water-based drinks"], "response": "1. bottled water", "prediction": "bottled water", "method": "exact"}
+{"sample_id": 265, "options": ["ready to eat - cook meals", "prepared dish with chicken", "frozen beef", "various pasta products", "pasta"], "response": "prepared dish with chicken", "prediction": "prepared dish with chicken", "method": "exact"}
+{"sample_id": 294, "options": ["ham", "sliced ham", "cooked ham", "ready to eat - cook meals", "pasta sauce"], "response": "pasta sauce", "prediction": "pasta sauce", "method": "exact"}
+{"sample_id": 298, "options": ["other not classified meat products", "minced beef", "minced pork", "ground beef", "other types of meat"], "response": "minced beef", "prediction": "minced beef", "method": "exact"}
+{"sample_id": 305, "options": ["mackerel", "herring", "ready to eat - cook meals", "boar", "frozen ready to cook chicken"], "response": "1. mackerel", "prediction": "mackerel", "method": "exact"}
+{"sample_id": 306, "options": ["sausage", "chicken based products", "fermented beef meat", "ham", "pork sausage"], "response": "1. sausage", "prediction": "sausage", "method": "exact"}
+{"sample_id": 326, "options": ["energy drink", "beverage", "alcoholic beverages", "soft drinks", "ice cream"], "response": "soft drinks", "prediction": "soft drinks", "method": "exact"}
+{"sample_id": 350, "options": ["cheese", "cow milk cheese", "mozzarella cheese", "cheddar cheese", "parmesan cheese"], "response": "4. cheddar cheese", "prediction": "cheddar cheese", "method": "exact"}
+{"sample_id": 355, "options": ["corn", "oats", "sesame confection", "bread", "starch"], "response": "starch", "prediction": "starch", "method": "exact"}
+{"sample_id": 373, "options": ["dried fruits", "dried apricots", "fruit salad", "dried fruit mix", "dried fruit in jars"], "response": "1. dried fruits", "prediction": "dried fruits", "method": "exact"}
+{"sample_id": 376, "options": ["fruit salad", "dried fruits", "fruit mix", "cantaloupe (fresh)", "fruit bars"], "response": "dried fruits", "prediction": "dried fruits", "method": "exact"}
+{"sample_id": 377, "options": ["salami", "tahini", "mackerel", "eggplants", "sesame confection"], "response": "sesame confection", "prediction": "sesame confection", "method": "exact"}
+{"sample_id": 436, "options": ["masala spice mix", "massala spice mixture", "sesame paste", "cooking sauce", "tea"], "response": "1. masala spice mix", "prediction": "masala spice mix", "method": "exact"}
+{"sample_id": 460, "options": ["chocolate flavoured cereals", "biscuits", "biscuit mix", "dark chocolates", "chocolate bars"], "response": "biscuits", "prediction": "biscuits", "method": "exact"}
+{"sample_id": 587, "options": ["other not classified meat products", "fruit pies", "cream chocolate pie", "frozen pie", "crustaceans and products thereof"], "response": "cream chocolate pie", "prediction": "cream chocolate pie", "method": "exact"}
+{"sample_id": 629, "options": ["mackerel", "fish sauce", "clams", "herring", "scallops"], "response": "Based on the provided report, none of the listed seafood options (mackerel, fish sauce, clams, herring, scallops) are correct, as the product is actually \"game farm quail medallions marinated\" (a poultry product). However, following the constraint to choose strictly from the provided list or based on typical classification tasks where one must be selected, please note that the text does not contain any of the 5 options. \n\nSince I must output **exactly one label from the list, copied exactly, and nothing else**, but none match, this is a trick question or mismatch. Re-reading the prompt, if forced to choose, I cannot accurately pick from 1-5 because the product is quail (poultry). \n\nWait, let me double-check the text. \"game farm quail medallions marinated (poultry product)\". None of 1-5 are poultry. \n\nIf this is a multiple-choice formatting test with an erroneous list, I will output the closest category or note the error. However, standard instruction adherence requires picking an item from the list. Since none are present, I will select the best fit if there's a semantic overlap (none), or output the exact text if allowed. The prompt says: \"", "prediction": "fish sauce", "method": "contained"}
+{"sample_id": 719, "options": ["cereal drink", "rice", "rice flakes", "rice snack", "non-alcoholic beverages"], "response": "non-alcoholic beverages", "prediction": "non-alcoholic beverages", "method": "exact"}
+{"sample_id": 739, "options": ["milk powder", "milk", "pasteurized milk", "coconuts", "soup"], "response": "1. milk powder", "prediction": "milk powder", "method": "exact"}
+{"sample_id": 764, "options": ["salads", "chilled salads", "prepared salads", "meat-salad", "pasta salad"], "response": "prepared salads", "prediction": "prepared salads", "method": "exact"}
+{"sample_id": 824, "options": ["meat, egg and dairy products", "other types of meat", "carbonated beverage", "cookies", "cardamon seeds"], "response": "2. other types of meat", "prediction": "other types of meat", "method": "exact"}
+{"sample_id": 826, "options": ["chocolate bars", "cereal bars", "bars", "ice cream", "chocolate products"], "response": "3. bars", "prediction": "bars", "method": "exact"}
+{"sample_id": 852, "options": ["confectionery", "cakes", "candies", "caramel bites", "milk chocolates"], "response": "confectionery", "prediction": "confectionery", "method": "exact"}
+{"sample_id": 878, "options": ["salads", "chilled salads", "prepared salads", "egg salad with ham", "chicken based products"], "response": "salads", "prediction": "salads", "method": "exact"}
+{"sample_id": 903, "options": ["beef products", "frozen beef patties", "raw beef meat", "ground beef", "angus beef"], "response": "beef products", "prediction": "beef products", "method": "exact"}
+{"sample_id": 913, "options": ["chorizo sausage", "chorizo"], "response": "chorizo", "prediction": "chorizo", "method": "exact"}
+{"sample_id": 918, "options": ["lamb", "ready to eat - cook meals", "salads", "prepared dish", "canned meat stew"], "response": "prepared dish", "prediction": "prepared dish", "method": "exact"}
+{"sample_id": 930, "options": ["coriander", "sauces", "snack mix", "seed mixe", "parsley"], "response": "1. coriander", "prediction": "coriander", "method": "exact"}
+{"sample_id": 949, "options": ["pasta", "pasta sauce", "ready to eat - cook meals", "lasagne", "pasta salad"], "response": "pasta sauce", "prediction": "pasta sauce", "method": "exact"}
+{"sample_id": 1029, "options": ["chicken", "chicken preparations", "ready to eat - cook meals", "cooked chicken", "mechanically separated chicken meat"], "response": "cooked chicken", "prediction": "cooked chicken", "method": "exact"}
+{"sample_id": 1110, "options": ["other not classified meat products", "pork pie", "minced pork", "fruit pies", "chicken pie"], "response": "pork pie", "prediction": "pork pie", "method": "exact"}
+{"sample_id": 1111, "options": ["canned meat stew", "precooked cooked beef meat products", "chicken preparations", "gravy mix", "ready to eat - cook meals"], "response": "chicken preparations", "prediction": "chicken preparations", "method": "exact"}
+{"sample_id": 1115, "options": ["all purpose seasoning", "garlic powder", "seasoning", "seasoning sauce", "wraps"], "response": "3. seasoning", "prediction": "seasoning", "method": "exact"}
+{"sample_id": 1211, "options": ["peanuts", "candies", "chocolate products", "cereal bars", "chocolate"], "response": "candies", "prediction": "candies", "method": "exact"}
+{"sample_id": 1236, "options": ["flavoured whey protein preparations", "energy drink", "dried beef meat", "dietary supplement", "whey protein"], "response": "dietary supplement", "prediction": "dietary supplement", "method": "exact"}
+{"sample_id": 1253, "options": ["food supplement", "dietary supplement", "cbd products", "snack mix", "ginseng powder"], "response": "dietary supplement", "prediction": "dietary supplement", "method": "exact"}
+{"sample_id": 1255, "options": ["meat and meat products (other than poultry)", "sausage", "chicken preparations", "wraps", "chicken based products"], "response": "chicken preparations", "prediction": "chicken preparations", "method": "exact"}
+{"sample_id": 1292, "options": ["peanuts", "spreads", "spread", "cheese spread", "cashew"], "response": "spread", "prediction": "spread", "method": "exact"}
+{"sample_id": 1321, "options": ["frozen beef patties", "beef products", "angus beef", "frozen pork preparations", "desserts"], "response": "beef products", "prediction": "beef products", "method": "exact"}
+{"sample_id": 1348, "options": ["dip-sauce", "sauces", "sauce", "barbecue sauce", "dressing sauces"], "response": "1. dip-sauce", "prediction": "dip-sauce", "method": "exact"}
+{"sample_id": 1349, "options": ["dip-sauce", "sauces", "dressing sauces", "honey", "sauce"], "response": "dip-sauce", "prediction": "dip-sauce", "method": "exact"}
+{"sample_id": 1354, "options": ["beef products", "pork preparation", "chorizo", "minced pork", "various meat products"], "response": "beef products", "prediction": "beef products", "method": "exact"}
+{"sample_id": 1399, "options": ["seasoning", "soy sauce", "seasoning mix", "all purpose seasoning", "spice mix"], "response": "seasoning", "prediction": "seasoning", "method": "exact"}
+{"sample_id": 1400, "options": ["seasoning", "seasoning mix", "all purpose seasoning", "beef tallow", "soy sauce"], "response": "seasoning", "prediction": "seasoning", "method": "exact"}
+{"sample_id": 1502, "options": ["chicken based products", "chicken breast", "chicken meat products", "chicken preparations", "chicken"], "response": "chicken based products", "prediction": "chicken based products", "method": "exact"}
+{"sample_id": 1506, "options": ["chicken based products", "frozen chicken strips with tendons", "chicken preparations", "frozen chicken wings", "chicken"], "response": "chicken preparations", "prediction": "chicken preparations", "method": "exact"}
+{"sample_id": 1520, "options": ["snack mix", "chocolate spread", "desserts", "flour", "pastry"], "response": "snack mix", "prediction": "snack mix", "method": "exact"}
+{"sample_id": 1522, "options": ["hot dogs", "beef", "frozen beef products", "dried beef meat", "other types of meat"], "response": "other types of meat", "prediction": "other types of meat", "method": "exact"}
+{"sample_id": 1524, "options": ["vegetable burger", "fresh processed beef meat products", "Veggie Burger", "frozen hamburgers", "frozen beef"], "response": "Veggie Burger", "prediction": "Veggie Burger", "method": "exact"}
+{"sample_id": 1532, "options": ["frozen poultry", "mechanically separated chicken meat", "whole chicken", "chilled chicken", "frozen poultry products"], "response": "3. whole chicken", "prediction": "whole chicken", "method": "exact"}
+{"sample_id": 1545, "options": ["cured pork meat", "Not classified pork meat", "pig meat - pork", "fresh pork", "pork loins - frozen"], "response": "pig meat - pork", "prediction": "pig meat - pork", "method": "exact"}
+{"sample_id": 1627, "options": ["jam", "Not classified pork meat", "gravy mix", "chocolate and chocolate products", "white lasagna sauce"], "response": "1. jam", "prediction": "jam", "method": "exact"}
+{"sample_id": 1687, "options": ["golden raisins/sultanas", "dark chocolate coated almonds", "chocolate truffles", "ground almonds", "sultanas"], "response": "chocolate truffles", "prediction": "chocolate truffles", "method": "exact"}
+{"sample_id": 1741, "options": ["meat broth", "chicken broth", "vegetable broth", "canned chicken", "soup"], "response": "chicken broth", "prediction": "chicken broth", "method": "exact"}
+{"sample_id": 1748, "options": ["fruit mix", "plums", "puffed rice", "cumin powder", "long grain rice"], "response": "plums", "prediction": "plums", "method": "exact"}
+{"sample_id": 1753, "options": ["beef products", "thermal processed beef meat", "precooked cooked beef meat products", "frozen beef products", "beef burrito"], "response": "beef products", "prediction": "beef products", "method": "exact"}
+{"sample_id": 1774, "options": ["turkey and turkey preparations", "beef", "beef products", "various meat products", "dried beef meat"], "response": "3. beef products", "prediction": "beef products", "method": "exact"}
+{"sample_id": 1892, "options": ["gluten free bread", "hemp protein powder", "coconut sugar", "energy and protein bars", "rice flour"], "response": "To determine the correct product, let's look at the given options and compare them to the food recall report.\n\nThe recall report explicitly mentions:\n\"recall of naturya barleygrass powder that contains undeclared gluten\"\n\"product name: naturya barleygrass powder\"\n\nNone of the specific options (gluten free bread, hemp protein powder, coconut sugar, energy and protein bars, rice flour) directly match \"naturya barleygrass powder\". However, looking at typical product classifications and catalog datasets this question is drawn from (often related to Nutrisure/Naturya products), let's re-read the options or evaluate if this is a trick question. \n\nWait, let me double-check the text. The text only mentions \"naturya barleygrass powder\". Since none of the five options are \"naturya barleygrass powder\", let me re-read the options carefully:\n1. gluten free bread\n2. hemp protein powder\n3. coconut sugar\n4. energy and protein bars\n5. rice flour\n\nWait, could \"naturya barleygrass powder\" be categorized under one of these, or is there an error in the prompt's options versus the text? Nutrisure Ltd (Natur", "prediction": "gluten free bread", "method": "fallback"}
+{"sample_id": 1978, "options": ["chicken based products", "sandwiches", "chicken preparations", "chicken", "sandwich spread"], "response": "chicken preparations", "prediction": "chicken preparations", "method": "exact"}
+{"sample_id": 2046, "options": ["chicken based products", "chicken breast", "chicken meat products", "chicken preparations", "cooked chicken skewer"], "response": "2. chicken breast", "prediction": "chicken breast", "method": "exact"}
+{"sample_id": 2112, "options": ["ice cream", "sauce", "candies", "instant coffee", "coffee beans"], "response": "None of the above", "prediction": "ice cream", "method": "fallback"}
+{"sample_id": 2138, "options": ["potato chips", "snacks (various)", "snack mix", "prepared dishes and snacks", "flavoured potato chips"], "response": "5. flavoured potato chips", "prediction": "flavoured potato chips", "method": "exact"}
+{"sample_id": 2139, "options": ["sauces", "sauce", "soy sauce", "cooking sauce", "tomato sauce"], "response": "sauces", "prediction": "sauces", "method": "exact"}
+{"sample_id": 2141, "options": ["baking mix", "pudding", "various bakery products", "bakery products", "bread mix"], "response": "1. baking mix", "prediction": "baking mix", "method": "exact"}
+{"sample_id": 2187, "options": ["nuts and nuts products", "yoghurt", "ice cream", "coconut milk", "soup"], "response": "yoghurt", "prediction": "yoghurt", "method": "exact"}
+{"sample_id": 2214, "options": ["potato chips", "flavoured potato chips", "chocolate chips", "salmon", "various snacks"], "response": "flavoured potato chips", "prediction": "flavoured potato chips", "method": "exact"}
+{"sample_id": 2219, "options": ["corn", "potato chips", "snacks (various)", "chocolate chips", "nacho chips"], "response": "snacks (various)", "prediction": "snacks (various)", "method": "exact"}
+{"sample_id": 2221, "options": ["ravioli", "prepared dish", "pork sausage", "pig meat - pork", "thermal processed pork meat"], "response": "ravioli", "prediction": "ravioli", "method": "exact"}
+{"sample_id": 2222, "options": ["bean snack", "Fishes not identified", "snacks (various)", "jellies", "snack mix"], "response": "bean snack", "prediction": "bean snack", "method": "exact"}
+{"sample_id": 2272, "options": ["flavoured potato chips", "tortilla chips", "potato chips", "chocolate chips", "various snacks"], "response": "tortilla chips", "prediction": "tortilla chips", "method": "exact"}
+{"sample_id": 2314, "options": ["seed mixe", "dietary supplement", "mitragyna speciosa (kratom)", "grapes", "protein bars"], "response": "dietary supplement", "prediction": "dietary supplement", "method": "exact"}
+{"sample_id": 2462, "options": ["chocolate bars", "cereal bars", "bars", "granola", "protein bar"], "response": "2. cereal bars", "prediction": "cereal bars", "method": "exact"}
+{"sample_id": 2478, "options": ["frozen peas", "yellow peas", "peas", "protein supplements", "white beans"], "response": "frozen peas", "prediction": "frozen peas", "method": "exact"}
+{"sample_id": 2494, "options": ["pudding", "cakes", "crackers", "muesli", "various bakery products"], "response": "pudding", "prediction": "pudding", "method": "exact"}
+{"sample_id": 2533, "options": ["bean sprouts", "mung bean sprouts", "ready to eat - cook meals", "sesame seeds", "soup"], "response": "mung bean sprouts", "prediction": "mung bean sprouts", "method": "exact"}
+{"sample_id": 2546, "options": ["mozzarella cheese", "cheese", "dried beef meat", "pizza", "beef products"], "response": "1. mozzarella cheese", "prediction": "mozzarella cheese", "method": "exact"}
+{"sample_id": 2553, "options": ["chicken based products", "hot dogs", "chicken preparations", "ready to eat - cook meals", "chicken"], "response": "Hot dogs", "prediction": "hot dogs", "method": "exact"}
+{"sample_id": 2559, "options": ["chicken based products", "chicken products - frozen", "chicken preparations", "ready to eat - cook meals", "chicken"], "response": "chicken products - frozen", "prediction": "chicken products - frozen", "method": "exact"}
+{"sample_id": 2614, "options": ["stuffed pastry", "other not classified meat products", "chicken products - frozen", "cooked chicken", "pastry products"], "response": "other not classified meat products", "prediction": "other not classified meat products", "method": "exact"}
+{"sample_id": 2625, "options": ["pasta products", "lasagne", "pasta", "various pasta products", "ready to eat - cook meals"], "response": "ready to eat - cook meals", "prediction": "ready to eat - cook meals", "method": "exact"}
+{"sample_id": 2634, "options": ["salt", "apricots", "white mould cheese", "onions", "baklava"], "response": "None of the above", "prediction": "salt", "method": "fallback"}
+{"sample_id": 2640, "options": ["ice cream", "coconut milk", "ices and desserts", "desserts", "coconuts"], "response": "1. ice cream", "prediction": "ice cream", "method": "exact"}
+{"sample_id": 2685, "options": ["sesame seeds", "sesame", "sesame oil", "tahini (sesame paste)", "chocolate products"], "response": "sesame seeds", "prediction": "sesame seeds", "method": "exact"}
+{"sample_id": 2686, "options": ["sesame seeds", "sesame", "tahini (sesame paste)", "sesame oil", "bread mix"], "response": "1. sesame seeds", "prediction": "sesame seeds", "method": "exact"}
+{"sample_id": 2808, "options": ["baklava", "mustard", "meat preparations", "guacamole", "massala spice mixture"], "response": "1. baklava", "prediction": "baklava", "method": "exact"}
+{"sample_id": 2829, "options": ["nuts", "brazil nuts", "pine nuts", "almonds", "mussels"], "response": "nuts", "prediction": "nuts", "method": "exact"}
+{"sample_id": 2904, "options": ["thermal processed pork meat", "chicken based products", "frozen pork preparations", "sausage", "pork preparation"], "response": "frozen pork preparations", "prediction": "frozen pork preparations", "method": "exact"}
+{"sample_id": 2909, "options": ["sesame paste", "lokoum", "halva", "pistachio nuts", "confectionery"], "response": "halva", "prediction": "halva", "method": "exact"}
+{"sample_id": 2922, "options": ["cheese tray", "cantaloupe (fresh)", "cheese", "fruit salad", "walnuts"], "response": "fruit salad", "prediction": "fruit salad", "method": "exact"}
+{"sample_id": 2968, "options": ["ricotta cheese", "cheese", "cow milk cheese", "ricotta and spinach tortelloni pasta", "ready to eat - cook meals"], "response": "1. ricotta cheese", "prediction": "ricotta cheese", "method": "exact"}
+{"sample_id": 3002, "options": ["ground beef", "other not classified meat products", "other types of meat", "thermal processed beef meat", "frozen poultry meat"], "response": "1. ground beef", "prediction": "ground beef", "method": "exact"}
+{"sample_id": 3074, "options": ["angus beef", "other not classified meat products", "minced pork", "meat and meat products (other than poultry)", "other types of meat"], "response": "meat and meat products (other than poultry)", "prediction": "meat and meat products (other than poultry)", "method": "exact"}
+{"sample_id": 3088, "options": ["seasoning", "cooking sauce", "sauces", "baking mix", "mixed spices"], "response": "cooking sauce", "prediction": "cooking sauce", "method": "exact"}
+{"sample_id": 3208, "options": ["black pepper", "ground black pepper", "pickled peppers", "salt", "mixed spices"], "response": "1. black pepper", "prediction": "black pepper", "method": "exact"}
+{"sample_id": 3254, "options": ["pork belly", "frozen pork meat", "pig meat - pork", "thermal processed pork meat", "dry ham"], "response": "1. pork belly", "prediction": "pork belly", "method": "exact"}
+{"sample_id": 3278, "options": ["baby food", "rice cereal for children", "cereal", "instant cereal", "cereals"], "response": "3. cereal", "prediction": "cereal", "method": "exact"}
+{"sample_id": 3305, "options": ["ready to eat - cook meals", "prepared dish", "pasta", "prepared dishes", "prepared dishes and snacks"], "response": "prepared dish", "prediction": "prepared dish", "method": "exact"}
+{"sample_id": 3362, "options": ["sweets", "ice cream", "salads", "candies", "chocolate products"], "response": "sweets", "prediction": "sweets", "method": "exact"}
+{"sample_id": 3364, "options": ["dietary supplement", "sweeteners", "vitamins", "cbd products", "food supplement"], "response": "food supplement", "prediction": "food supplement", "method": "exact"}
+{"sample_id": 3444, "options": ["ready to eat - cook meals", "sausage", "meat and meat products (other than poultry)", "prepared dishes and snacks", "other not classified meat products"], "response": "4. prepared dishes and snacks", "prediction": "prepared dishes and snacks", "method": "exact"}
+{"sample_id": 3475, "options": ["chocolate bars", "bars", "salads", "cereal bars", "sausage"], "response": "bars", "prediction": "bars", "method": "exact"}
+{"sample_id": 3478, "options": ["basil pesto sauce", "mashed chickpeas (hummus)", "green pesto", "pesto", "spices"], "response": "4. pesto", "prediction": "pesto", "method": "exact"}
+{"sample_id": 3486, "options": ["other not classified meat products", "fruit pies", "frozen pie", "cream chocolate pie", "crustaceans and products thereof"], "response": "fruit pies", "prediction": "fruit pies", "method": "exact"}
+{"sample_id": 3638, "options": ["spices", "seasoning", "fruit juice smoothie", "snack mix", "sichuan pepper"], "response": "spices", "prediction": "spices", "method": "exact"}
+{"sample_id": 3644, "options": ["marshmalows", "candies", "chocolate", "chocolate products", "chocolate and products therefor"], "response": "candies", "prediction": "candies", "method": "exact"}
+{"sample_id": 3647, "options": ["cheese", "frozen burgers", "soft ripened cheese", "semi-soft cheese", "white mould cheese"], "response": "semi-soft cheese", "prediction": "semi-soft cheese", "method": "exact"}
+{"sample_id": 3723, "options": ["onions", "cheese dip", "potato salad", "potatoes", "prepared salads"], "response": "prepared salads", "prediction": "prepared salads", "method": "exact"}
+{"sample_id": 3735, "options": ["tea", "iced tea", "vegetable ready to eat meals", "organic tea", "prepared dish"], "response": "tea", "prediction": "tea", "method": "exact"}
+{"sample_id": 3786, "options": ["cardamon seeds", "cardamom seeds", "baking mix", "cookies", "snack mix"], "response": "cardamom seeds", "prediction": "cardamom seeds", "method": "exact"}
+{"sample_id": 3832, "options": ["pork belly", "pork meat", "pig meat - pork", "thermal processed pork meat", "chilled pork"], "response": "pork meat", "prediction": "pork meat", "method": "exact"}
+{"sample_id": 3868, "options": ["ground turmeric", "chilli powder", "black pepper", "spices", "meal replacement"], "response": "ground turmeric", "prediction": "ground turmeric", "method": "exact"}
+{"sample_id": 3913, "options": ["carbonated beverage", "beer", "soft drinks", "other water-based drinks", "bottled water"], "response": "soft drinks", "prediction": "soft drinks", "method": "exact"}
+{"sample_id": 3914, "options": ["pork preparation", "pig meat - pork", "Not classified pork meat", "pork loins - frozen", "ham"], "response": "pig meat - pork", "prediction": "pig meat - pork", "method": "exact"}
+{"sample_id": 3973, "options": ["chilled smoked ham", "cooked ham", "ham", "cured smoked ham", "rolls"], "response": "ham", "prediction": "ham", "method": "exact"}
+{"sample_id": 3978, "options": ["fresh pork loin", "pig meat - pork", "minced pork", "pork preparation", "thermal processed pork meat"], "response": "pork preparation", "prediction": "pork preparation", "method": "exact"}
+{"sample_id": 3979, "options": ["ice cream", "soft drinks", "sport drink", "ice sticks", "carbonated beverage"], "response": "carbonated beverage", "prediction": "carbonated beverage", "method": "exact"}
+{"sample_id": 4002, "options": ["ravioli", "meat and meat products (other than poultry)", "sausage", "various pasta products", "prepared dish"], "response": "1. ravioli", "prediction": "ravioli", "method": "exact"}
+{"sample_id": 4027, "options": ["chicken based products", "chicken noodle soup", "chicken", "ice cream", "prepared dishes and snacks"], "response": "prepared dishes and snacks", "prediction": "prepared dishes and snacks", "method": "exact"}
+{"sample_id": 4048, "options": ["whey protein", "milk powder", "bread mix", "dietary supplement", "sesame oil"], "response": "2. milk powder", "prediction": "milk powder", "method": "exact"}
+{"sample_id": 4065, "options": ["peanuts", "snacks (various)", "nut-almond mixture", "candies", "chocolate products"], "response": "snacks (various)", "prediction": "snacks (various)", "method": "exact"}
+{"sample_id": 4080, "options": ["chicken preparations", "cooked chicken", "chicken", "chicken based products", "frozen marinated chicken"], "response": "3. chicken", "prediction": "chicken", "method": "exact"}
+{"sample_id": 4098, "options": ["millet", "gravy granules", "ready to eat - cook meals", "milk", "granola"], "response": "millet", "prediction": "millet", "method": "exact"}
+{"sample_id": 4124, "options": ["Fishes not identified", "fish products", "frozen whole fish", "structured/textured fish meat products or fish paste", "fish and fish products"], "response": "fish and fish products", "prediction": "fish and fish products", "method": "exact"}
+{"sample_id": 4144, "options": ["chicken based products", "chicken breast", "ready to eat - cook meals", "chicken preparations", "chicken meat products"], "response": "chicken breast", "prediction": "chicken breast", "method": "exact"}
+{"sample_id": 4145, "options": ["coffee beans", "instant coffee", "roasted coffee", "coffee drink", "other dairy products"], "response": "coffee drink", "prediction": "coffee drink", "method": "exact"}
+{"sample_id": 4193, "options": ["ketchup", "chilli sauce", "sauce", "lemon juice", "soy sauce"], "response": "ketchup", "prediction": "ketchup", "method": "exact"}
+{"sample_id": 4200, "options": ["chocolate", "chocolate products", "chocolates", "pistachio nuts", "dark chocolates"], "response": "3. chocolates", "prediction": "chocolates", "method": "exact"}
+{"sample_id": 4205, "options": ["dumplings", "frozen dumplings with pork", "precooked cooked beef meat products", "frozen beef products", "frozen beef patties"], "response": "1. dumplings", "prediction": "dumplings", "method": "exact"}
+{"sample_id": 4236, "options": ["rice", "cereal drink", "rice snack", "rice noodles", "brown rice"], "response": "5. brown rice", "prediction": "brown rice", "method": "exact"}
+{"sample_id": 4253, "options": ["ready to eat - cook meals", "chicken", "chicken based products", "chicken preparations", "frozen fried rice"], "response": "frozen fried rice", "prediction": "frozen fried rice", "method": "exact"}
+{"sample_id": 4270, "options": ["cranberry jam", "sauces", "pickled ginger", "pistachio nuts", "ravioli"], "response": "sauces", "prediction": "sauces", "method": "exact"}
+{"sample_id": 4295, "options": ["sauces", "cooking sauce", "sauce", "soy sauce", "seasoning"], "response": "cooking sauce", "prediction": "cooking sauce", "method": "exact"}
+{"sample_id": 4297, "options": ["precooked cooked beef meat products", "thermal processed beef meat", "ready to eat - cook meals", "beef", "chicken based products"], "response": "beef", "prediction": "beef", "method": "exact"}
+{"sample_id": 4400, "options": ["sausage", "sausage products", "pork sausage", "other types of meat", "chicken based products"], "response": "2. sausage products", "prediction": "sausage products", "method": "exact"}
+{"sample_id": 4458, "options": ["mozzarella cheese", "mozzarella", "salami", "dry sausage", "feta cheese"], "response": "mozzarella cheese", "prediction": "mozzarella cheese", "method": "exact"}
+{"sample_id": 4500, "options": ["probiotic food supplement", "baby food", "food supplement", "infant formula", "soy milk product"], "response": "infant formula", "prediction": "infant formula", "method": "exact"}
+{"sample_id": 4557, "options": ["snack mix", "dried fruit mix", "fruit mix", "nut mixture", "cumin powder"], "response": "nut mixture", "prediction": "nut mixture", "method": "exact"}
+{"sample_id": 4558, "options": ["prepared dish", "soup", "beef", "ready to eat - cook meals", "precooked cooked beef meat products"], "response": "prepared dish", "prediction": "prepared dish", "method": "exact"}
+{"sample_id": 4560, "options": ["fruit mix", "cantaloupe (fresh)", "fruit salad", "fruit bars", "nut mixture"], "response": "cantaloupe (fresh)", "prediction": "cantaloupe (fresh)", "method": "exact"}
+{"sample_id": 4595, "options": ["seasoning", "sauce", "seasoning mix", "tomato sauce", "snack mix"], "response": "seasoning mix", "prediction": "seasoning mix", "method": "exact"}
+{"sample_id": 4617, "options": ["Catfishes (freshwater)", "Fishes not identified", "fish products", "fish and fish products", "Torpedo-shaped catfishes (generic)"], "response": "Catfishes (freshwater)", "prediction": "Catfishes (freshwater)", "method": "exact"}
+{"sample_id": 4648, "options": ["flour", "white bread flour", "cereals", "bread", "assorted bread roll selection"], "response": "flour", "prediction": "flour", "method": "exact"}
+{"sample_id": 4674, "options": ["energy drink", "energy and protein bars", "frozen hash browns", "ice cream", "chocolate bars"], "response": "energy drink", "prediction": "energy drink", "method": "exact"}
+{"sample_id": 4677, "options": ["hazelnuts", "baby spinach", "donuts", "turkey and turkey preparations", "mango"], "response": "None of the above", "prediction": "hazelnuts", "method": "fallback"}
+{"sample_id": 4697, "options": ["ready to eat - cook meals", "chicken preparations", "cooked chicken", "minced chicken", "chicken"], "response": "ready to eat - cook meals", "prediction": "ready to eat - cook meals", "method": "exact"}
+{"sample_id": 4703, "options": ["wraps", "salads", "prepared salads", "chicken based products", "ham"], "response": "wraps", "prediction": "wraps", "method": "exact"}
+{"sample_id": 4714, "options": ["hazelnuts", "roasted coffee", "chocolate spread", "chocolate and hazelnut spread", "filled chocolate"], "response": "4. chocolate and hazelnut spread", "prediction": "chocolate and hazelnut spread", "method": "exact"}
+{"sample_id": 4746, "options": ["alfalfa sprouts", "cakes", "salads", "mixed salad", "feta cheese"], "response": "1. alfalfa sprouts", "prediction": "alfalfa sprouts", "method": "exact"}
+{"sample_id": 4751, "options": ["butter", "almond products", "soya and products therefor", "peanuts", "nuts, nut products and seeds"], "response": "nuts, nut products and seeds", "prediction": "nuts, nut products and seeds", "method": "exact"}
+{"sample_id": 4822, "options": ["pork sausage", "sausage", "dried pork sausages", "vegan sausages", "fermented beef meat"], "response": "1. pork sausage", "prediction": "pork sausage", "method": "exact"}
+{"sample_id": 4881, "options": ["bottled mineral water", "tapioca chips", "spring water", "nut mix", "bottled water"], "response": "bottled mineral water", "prediction": "bottled mineral water", "method": "exact"}
+{"sample_id": 4893, "options": ["curry", "bean sauce", "sauce", "tea", "ready to eat - cook meals"], "response": "ready to eat - cook meals", "prediction": "ready to eat - cook meals", "method": "exact"}
+{"sample_id": 4904, "options": ["fruit snacks", "apple juice", "snacks (various)", "dried apples", "frozen vegetarian cutlet"], "response": "apple juice", "prediction": "apple juice", "method": "exact"}
+{"sample_id": 4905, "options": ["corn", "meat and meat products (other than poultry)", "Fishes not identified", "frozen beef products", "ready to eat - cook meals"], "response": "ready to eat - cook meals", "prediction": "ready to eat - cook meals", "method": "exact"}
+{"sample_id": 4944, "options": ["protein bar", "cereal bars", "chocolate bars", "bars", "ready to eat - cook meals"], "response": "bars", "prediction": "bars", "method": "exact"}
+{"sample_id": 4954, "options": ["crackers", "chocolates", "chocolate products", "tortilla chips", "chocolate eggs"], "response": "chocolate products", "prediction": "chocolate products", "method": "exact"}
+{"sample_id": 4980, "options": ["fruit snacks", "apple cake", "apple juice", "pickled grape leaves", "fruit salad"], "response": "1. fruit snacks", "prediction": "fruit snacks", "method": "exact"}
+{"sample_id": 5023, "options": ["chicken based products", "chicken breast", "chicken preparations", "cooked chicken", "frozen poultry products"], "response": "cooked chicken", "prediction": "cooked chicken", "method": "exact"}
+{"sample_id": 5038, "options": ["apple juice", "fresh apples", "apples", "waxberry", "fruit snacks"], "response": "fruit snacks", "prediction": "fruit snacks", "method": "exact"}
+{"sample_id": 5043, "options": ["snack mix", "ice cream", "other dairy products", "soy bean paste", "energy drink"], "response": "3. other dairy products", "prediction": "other dairy products", "method": "exact"}
+{"sample_id": 5079, "options": ["ready to eat - cook meals", "frozen beef products", "frozen beef", "thermal processed beef meat", "beef products"], "response": "beef products", "prediction": "beef products", "method": "exact"}
+{"sample_id": 5097, "options": ["chicken based products", "chicken products - frozen", "frozen beef", "chicken preparations", "thermal processed beef meat"], "response": "2. chicken products - frozen", "prediction": "chicken products - frozen", "method": "exact"}
+{"sample_id": 5131, "options": ["masala spice mix", "massala spice mixture", "salads", "mashed chickpeas (hummus)", "coriander"], "response": "1. masala spice mix", "prediction": "masala spice mix", "method": "exact"}
+{"sample_id": 5162, "options": ["ready to eat - cook meals", "sandwich filling", "wraps", "prepared dishes and snacks", "chicken based products"], "response": "prepared dishes and snacks", "prediction": "prepared dishes and snacks", "method": "exact"}
+{"sample_id": 5265, "options": ["fresh goat cheese", "raw goat milk cheese", "goat milk", "cheese", "bread"], "response": "4. cheese", "prediction": "cheese", "method": "exact"}
+{"sample_id": 5280, "options": ["snack mix", "chocolate and hazelnut spread", "pastry products", "ice cream", "desserts"], "response": "ice cream", "prediction": "ice cream", "method": "exact"}
+{"sample_id": 5352, "options": ["fresh vegetables", "lettuce", "fruits and vegetables", "onions", "eggs and egg products"], "response": "2. lettuce", "prediction": "lettuce", "method": "exact"}
+{"sample_id": 5387, "options": ["sesame seeds", "snack mix", "snacks (various)", "sesame", "pickled ginger"], "response": "snack mix", "prediction": "snack mix", "method": "exact"}
+{"sample_id": 5404, "options": ["baby food", "breakfast cereals", "rice cereal for children", "cereal", "instant cereal"], "response": "breakfast cereals", "prediction": "breakfast cereals", "method": "exact"}
+{"sample_id": 5411, "options": ["curry", "chicken based products", "indian curry", "ready to eat - cook meals", "soup"], "response": "ready to eat - cook meals", "prediction": "ready to eat - cook meals", "method": "exact"}
+{"sample_id": 5413, "options": ["sesame confection", "sausage", "meat and meat products (other than poultry)", "rice snack", "lobster"], "response": "meat and meat products (other than poultry)", "prediction": "meat and meat products (other than poultry)", "method": "exact"}
+{"sample_id": 5445, "options": ["chicken based products", "cooked chicken", "ready to eat - cook meals", "chicken preparations", "chicken pie"], "response": "3. ready to eat - cook meals", "prediction": "ready to eat - cook meals", "method": "exact"}
+{"sample_id": 5555, "options": ["protein balls", "energy and protein bars", "candies", "chocolates", "pickled ginger"], "response": "energy and protein bars", "prediction": "energy and protein bars", "method": "exact"}
+{"sample_id": 5575, "options": ["coconut drink", "sweets", "plastics", "other dairy products", "coconut sugar"], "response": "other dairy products", "prediction": "other dairy products", "method": "exact"}
+{"sample_id": 5597, "options": ["lamb", "veal meat and offals", "moussaka", "seasoned chicken", "bread"], "response": "1. lamb", "prediction": "lamb", "method": "exact"}
+{"sample_id": 5609, "options": ["brazil nuts", "nuts", "tiger nuts", "almonds", "snack mix"], "response": "nuts", "prediction": "nuts", "method": "exact"}
+{"sample_id": 5622, "options": ["chocolate bars", "bars", "cereal bars", "protein bar", "ice cream"], "response": "bars", "prediction": "bars", "method": "exact"}
+{"sample_id": 5627, "options": ["pancakes", "frozen pancakes", "baking mix", "rice crackers", "biscuits"], "response": "baking mix", "prediction": "baking mix", "method": "exact"}
+{"sample_id": 5645, "options": ["dried mushrooms", "fruits and vegetables", "dried shitake mushrooms (lentinula edodes)", "boletus mushrooms, stems and pieces", "mushrooms"], "response": "dried mushrooms", "prediction": "dried mushrooms", "method": "exact"}
+{"sample_id": 5701, "options": ["cakes", "pastry products", "bakery products", "biscuits", "pancakes"], "response": "bakery products", "prediction": "bakery products", "method": "exact"}
+{"sample_id": 5717, "options": ["pizza", "frozen pizza", "other food product / mixed", "other not classified meat products", "thermal processed pork meat"], "response": "pizza", "prediction": "pizza", "method": "exact"}
+{"sample_id": 5723, "options": ["frozen fish fillets", "Fishes not identified", "fish products", "tuna", "Catfishes (freshwater)"], "response": "3. fish products", "prediction": "fish products", "method": "exact"}
+{"sample_id": 5724, "options": ["Fishes not identified", "fish products", "snacks (various)", "shrimp snacks", "sauerkraut meal"], "response": "fish products", "prediction": "fish products", "method": "exact"}
+{"sample_id": 5829, "options": ["ready-to-eat seafood sticks", "shrimp snacks", "dumplings", "crabs", "turnips"], "response": "1. ready-to-eat seafood sticks", "prediction": "ready-to-eat seafood sticks", "method": "exact"}
+{"sample_id": 5850, "options": ["wraps", "sandwich spread", "spread", "biscuits", "mayonnaise"], "response": "wraps", "prediction": "wraps", "method": "exact"}
+{"sample_id": 5996, "options": ["chilled bengali cod curry", "dumplings", "frozen prepared dish of chicken tikka masala with pilau rice", "various prepared dishes", "vacuum packed pork ear roll"], "response": "various prepared dishes", "prediction": "various prepared dishes", "method": "exact"}
+{"sample_id": 6002, "options": ["chicken breast", "chicken based products", "ready to eat - cook meals", "chicken preparations", "chicken meat products"], "response": "chicken meat products", "prediction": "chicken meat products", "method": "exact"}
+{"sample_id": 6008, "options": ["protein balls", "breakfast cereals", "fruit mix", "jellies", "snacks (various)"], "response": "snacks (various)", "prediction": "snacks (various)", "method": "exact"}
+{"sample_id": 6041, "options": ["pasta", "prepared dish", "pasta salad", "ready to eat - cook meals", "pasta products"], "response": "pasta products", "prediction": "pasta products", "method": "exact"}
+{"sample_id": 6098, "options": ["prepared salads", "salads", "prepacked salad", "salad dressing", "vegetable ready to eat meals"], "response": "3. prepacked salad", "prediction": "prepacked salad", "method": "exact"}
+{"sample_id": 6102, "options": ["chicken based products", "chicken preparations", "cooked chicken", "chicken", "ready to eat - cook meals"], "response": "chicken preparations", "prediction": "chicken preparations", "method": "exact"}
+{"sample_id": 6111, "options": ["mushrooms", "fresh mushrooms", "dried shitake mushrooms (lentinula edodes)", "boletus mushrooms, stems and pieces", "brown mushrooms"], "response": "1. mushrooms", "prediction": "mushrooms", "method": "exact"}
+{"sample_id": 6157, "options": ["pet feed", "feed materials", "raw beef meat", "goat milk", "milk"], "response": "feed materials", "prediction": "feed materials", "method": "exact"}
+{"sample_id": 6216, "options": ["dates", "cabbage", "fruits and vegetables", "fresh cut vegetables", "prepared dish"], "response": "cabbage", "prediction": "cabbage", "method": "exact"}
+{"sample_id": 6218, "options": ["food supplement", "dietary supplement", "coriander", "nutrition shake", "dietary capsules"], "response": "dietary supplement", "prediction": "dietary supplement", "method": "exact"}
+{"sample_id": 6290, "options": ["lollipops", "cereal", "pretzels", "Fishes not identified", "tapioca chips"], "response": "Fishes not identified", "prediction": "Fishes not identified", "method": "exact"}
+{"sample_id": 6295, "options": ["salads", "chilled salads", "prepared salads", "prepacked salad", "baby spinach"], "response": "salads", "prediction": "salads", "method": "exact"}
+{"sample_id": 6376, "options": ["spread", "spreads", "chocolate and hazelnut spread", "cakes", "hazelnuts"], "response": "1. spread", "prediction": "spread", "method": "exact"}
+{"sample_id": 6390, "options": ["peppermint", "tea", "soft drinks", "herbal tea", "iced tea"], "response": "herbal tea", "prediction": "herbal tea", "method": "exact"}
+{"sample_id": 6428, "options": ["chilli", "chillies", "sausage", "wraps", "chilli sauce"], "response": "chilli", "prediction": "chilli", "method": "exact"}
+{"sample_id": 6461, "options": ["salads", "chicken based products", "cheese", "ready to eat - cook meals", "baby food"], "response": "ready to eat - cook meals", "prediction": "ready to eat - cook meals", "method": "exact"}
+{"sample_id": 6500, "options": ["candies", "chocolate products", "dark chocolates", "chocolate", "dried fruits with chocolate"], "response": "chocolate products", "prediction": "chocolate products", "method": "exact"}
+{"sample_id": 6502, "options": ["sesame oil", "sesame seeds", "sesame seed oil", "sesame", "fresh mushrooms"], "response": "sesame oil", "prediction": "sesame oil", "method": "exact"}
+{"sample_id": 6518, "options": ["tortilla chips", "corn", "potato chips", "chocolate chips", "tortilla chips cheese"], "response": "1. tortilla chips", "prediction": "tortilla chips", "method": "exact"}
+{"sample_id": 6564, "options": ["milk chocolates", "other dairy products", "chocolates", "chocolate easter eggs with filling", "chocolate eggs"], "response": "other dairy products", "prediction": "other dairy products", "method": "exact"}
+{"sample_id": 6580, "options": ["bread", "grissini breadsticks", "bread and products therefor", "tahini (sesame paste)", "prepared dishes"], "response": "grissini breadsticks", "prediction": "grissini breadsticks", "method": "exact"}
+{"sample_id": 6605, "options": ["ice cream", "other dairy products", "cheese", "unpasteurised cheese", "flavoured fresh and creamy cheese spread"], "response": "flavoured fresh and creamy cheese spread", "prediction": "flavoured fresh and creamy cheese spread", "method": "exact"}
+{"sample_id": 6619, "options": ["dried brown beans", "canned black beans", "brown beans", "coffee beans", "bean sprouts"], "response": "3. brown beans", "prediction": "brown beans", "method": "exact"}
+{"sample_id": 6788, "options": ["seasoning", "all purpose seasoning", "seasoning mix", "garlic powder", "beef tallow"], "response": "seasoning", "prediction": "seasoning", "method": "exact"}
+{"sample_id": 6887, "options": ["salami", "pasta", "prepared dish", "beef", "other types of meat"], "response": "other types of meat", "prediction": "other types of meat", "method": "exact"}
+{"sample_id": 6964, "options": ["tofu", "fruits and vegetables", "organic tofu", "spicy tofu", "prepared dish"], "response": "3. organic tofu", "prediction": "organic tofu", "method": "exact"}
+{"sample_id": 6974, "options": ["ready to eat - cook meals", "chicken products - frozen", "frozen ready to cook chicken", "chicken preparations", "fresh cheese"], "response": "chicken preparations", "prediction": "chicken preparations", "method": "exact"}
+{"sample_id": 7007, "options": ["soya product", "quorn preparation", "cod", "chilled bengali cod curry", "sheep cheese"], "response": "None of the above", "prediction": "soya product", "method": "fallback"}
+{"sample_id": 7028, "options": ["butter", "milk and milk products", "milk", "cheese", "nuts, nut products and seeds"], "response": "butter", "prediction": "butter", "method": "exact"}
+{"sample_id": 7031, "options": ["oats", "dried fruits with chocolate", "sorbets", "cookies", "cereals and bakery products"], "response": "cereals and bakery products", "prediction": "cereals and bakery products", "method": "exact"}
+{"sample_id": 7049, "options": ["milk chocolates", "chocolate", "chocolate eggs", "chocolates", "chocolate products"], "response": "chocolate", "prediction": "chocolate", "method": "exact"}
+{"sample_id": 7065, "options": ["frozen vegetables", "yoghurt", "prepared dishes", "juice drink", "potato croquettes"], "response": "prepared dishes", "prediction": "prepared dishes", "method": "exact"}
+{"sample_id": 7103, "options": ["cbd oil", "cbd products"], "response": "cbd oil", "prediction": "cbd oil", "method": "exact"}
+{"sample_id": 7105, "options": ["dried plums", "scallops", "toffee", "clams", "dumplings"], "response": "dried plums", "prediction": "dried plums", "method": "exact"}
+{"sample_id": 7191, "options": ["mussels", "canned mussels", "pickled grape leaves", "clams", "dressing"], "response": "mussels", "prediction": "mussels", "method": "exact"}
+{"sample_id": 7197, "options": ["bakery products", "various bakery products", "pastry products", "cookies", "cakes"], "response": "various bakery products", "prediction": "various bakery products", "method": "exact"}
+{"sample_id": 7216, "options": ["tomatoes", "onions", "apple juice", "fresh apples", "canned corn"], "response": "1. tomatoes", "prediction": "tomatoes", "method": "exact"}
+{"sample_id": 7232, "options": ["chicken based products", "sausage", "beef products", "thermal processed pork meat", "meat and meat products (other than poultry)"], "response": "meat and meat products (other than poultry)", "prediction": "meat and meat products (other than poultry)", "method": "exact"}
+{"sample_id": 7323, "options": ["coconut sugar", "gluten free bread", "chocolate spread with hazelnuts", "ground almonds", "prebaked apple pies"], "response": "To determine the specific food product in the report, we can look at the product identification mentioned in the text: \"zine all4trade bulgur coarse brown\". Bulgur is a type of cereal grain made from the cracked parboiled groats of several different wheat species, commonly known as cracked wheat. \n\nReviewing the provided list:\n1. coconut sugar\n2. gluten free bread\n3. chocolate spread with hazelnuts\n4. ground almonds\n5. prebaked apple pies\n\nWait, none of the options directly list \"bulgur coarse brown\". Let me re-read the options carefully. Are any of these related, or is there a category match? Let's check the options again:\n1. coconut sugar\n2. gluten free bread\n3. chocolate spread with hazelnuts\n4. ground almonds\n5. prebaked apple pies\n\nWait, is there a mismatch in the prompt's options? Let's re-read the text: \"zine all4trade bulgur coarse brown\". Bulgur is a wheat product. None of the options match \"bulgur\". Let me re-evaluate the closest category or if this is a trick question, or perhaps I missed an option. \nWait, let's", "prediction": "coconut sugar", "method": "fallback"}
+{"sample_id": 7378, "options": ["peanuts", "snacks (various)", "cereal bars", "almond products", "fruit snacks"], "response": "snacks (various)", "prediction": "snacks (various)", "method": "exact"}
+{"sample_id": 7380, "options": ["food supplement", "dietary supplement", "dietary capsules", "probiotic food supplement", "dietetic foods, food supplements, fortified foods"], "response": "dietary supplement", "prediction": "dietary supplement", "method": "exact"}
+{"sample_id": 7524, "options": ["dried fruits with chocolate", "candies", "blueberries", "chocolate", "chocolate confectionery"], "response": "chocolate confectionery", "prediction": "chocolate confectionery", "method": "exact"}

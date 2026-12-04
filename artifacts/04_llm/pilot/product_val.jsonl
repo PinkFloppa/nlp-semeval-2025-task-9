@@ -1,0 +1,25 @@
+{"sample_id": 8, "options": ["salami"], "response": null, "prediction": "salami", "method": "single_candidate"}
+{"sample_id": 39, "options": ["bread"], "response": null, "prediction": "bread", "method": "single_candidate"}
+{"sample_id": 53, "options": ["ice cream"], "response": null, "prediction": "ice cream", "method": "single_candidate"}
+{"sample_id": 56, "options": ["chicken based products"], "response": null, "prediction": "chicken based products", "method": "single_candidate"}
+{"sample_id": 62, "options": ["milk"], "response": null, "prediction": "milk", "method": "single_candidate"}
+{"sample_id": 93, "options": ["salmon"], "response": null, "prediction": "salmon", "method": "single_candidate"}
+{"sample_id": 95, "options": ["minced beef"], "response": null, "prediction": "minced beef", "method": "single_candidate"}
+{"sample_id": 99, "options": ["beer"], "response": null, "prediction": "beer", "method": "single_candidate"}
+{"sample_id": 108, "options": ["wine"], "response": null, "prediction": "wine", "method": "single_candidate"}
+{"sample_id": 115, "options": ["bread"], "response": null, "prediction": "bread", "method": "single_candidate"}
+{"sample_id": 130, "options": ["tuna"], "response": null, "prediction": "tuna", "method": "single_candidate"}
+{"sample_id": 140, "options": ["soy sauce"], "response": null, "prediction": "soy sauce", "method": "single_candidate"}
+{"sample_id": 147, "options": ["olive oil"], "response": null, "prediction": "olive oil", "method": "single_candidate"}
+{"sample_id": 155, "options": ["bread"], "response": null, "prediction": "bread", "method": "single_candidate"}
+{"sample_id": 157, "options": ["bottled mineral water"], "response": null, "prediction": "bottled mineral water", "method": "single_candidate"}
+{"sample_id": 158, "options": ["feta cheese"], "response": null, "prediction": "feta cheese", "method": "single_candidate"}
+{"sample_id": 162, "options": ["noodles"], "response": null, "prediction": "noodles", "method": "single_candidate"}
+{"sample_id": 166, "options": ["ravioli"], "response": null, "prediction": "ravioli", "method": "single_candidate"}
+{"sample_id": 169, "options": ["cheese"], "response": null, "prediction": "cheese", "method": "single_candidate"}
+{"sample_id": 191, "options": ["jellies"], "response": null, "prediction": "jellies", "method": "single_candidate"}
+{"sample_id": 201, "options": ["muesli"], "response": null, "prediction": "muesli", "method": "single_candidate"}
+{"sample_id": 9, "options": ["sliced ham", "ham", "ham slices", "dry sausage", "cooked ham"], "response": "cooked ham", "prediction": "cooked ham", "method": "exact"}
+{"sample_id": 14, "options": ["cooked chicken", "chicken", "chicken based products", "chicken breast", "chicken meat products"], "response": "1. cooked chicken", "prediction": "cooked chicken", "method": "exact"}
+{"sample_id": 109, "options": ["cheese", "mackerel", "mozzarella cheese", "beef", "feta cheese"], "response": "cheese", "prediction": "cheese", "method": "exact"}
+{"sample_id": 159, "options": ["cereal", "breakfast cereals", "oats", "biscuits", "breakfast cereals for babies"], "response": "breakfast cereals", "prediction": "breakfast cereals", "method": "exact"}

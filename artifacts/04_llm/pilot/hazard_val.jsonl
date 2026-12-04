@@ -1,0 +1,25 @@
+{"sample_id": 8, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 9, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 14, "options": ["enteroviruses"], "response": null, "prediction": "enteroviruses", "method": "single_candidate"}
+{"sample_id": 53, "options": ["pecan nut"], "response": null, "prediction": "pecan nut", "method": "single_candidate"}
+{"sample_id": 56, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 62, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 93, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 95, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 109, "options": ["plastic fragment"], "response": null, "prediction": "plastic fragment", "method": "single_candidate"}
+{"sample_id": 115, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 130, "options": ["Aflatoxin"], "response": null, "prediction": "Aflatoxin", "method": "single_candidate"}
+{"sample_id": 147, "options": ["polycyclic aromatic hydrocarbons"], "response": null, "prediction": "polycyclic aromatic hydrocarbons", "method": "single_candidate"}
+{"sample_id": 158, "options": ["listeria monocytogenes"], "response": null, "prediction": "listeria monocytogenes", "method": "single_candidate"}
+{"sample_id": 159, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 162, "options": ["metal fragment"], "response": null, "prediction": "metal fragment", "method": "single_candidate"}
+{"sample_id": 166, "options": ["soybeans and products thereof"], "response": null, "prediction": "soybeans and products thereof", "method": "single_candidate"}
+{"sample_id": 169, "options": ["escherichia coli"], "response": null, "prediction": "escherichia coli", "method": "single_candidate"}
+{"sample_id": 191, "options": ["eggs and products thereof"], "response": null, "prediction": "eggs and products thereof", "method": "single_candidate"}
+{"sample_id": 201, "options": ["peanuts and products thereof"], "response": null, "prediction": "peanuts and products thereof", "method": "single_candidate"}
+{"sample_id": 39, "options": ["metal fragment", "other", "foreign bodies", "rubber fragments", "other not classified hazards for foreign bodies"], "response": "foreign bodies", "prediction": "foreign bodies", "method": "exact"}
+{"sample_id": 99, "options": ["bulging packaging", "yeasts", "packaging defect", "damaged packaging", "other not classified"], "response": "yeasts", "prediction": "yeasts", "method": "exact"}
+{"sample_id": 108, "options": ["bulging packaging", "damaged packaging", "packaging defect", "other not classified", "incorrect labeling"], "response": "packaging defect", "prediction": "packaging defect", "method": "exact"}
+{"sample_id": 140, "options": ["chemical", "chemical compound (high content)", "heavy metals", "other not classified chemical hazards", "pahs"], "response": "chemical", "prediction": "chemical", "method": "exact"}
+{"sample_id": 155, "options": ["moulds", "incorrect use by dates", "abnormal smell", "improper packaging", "yeasts"], "response": "1. moulds", "prediction": "moulds", "method": "exact"}
+{"sample_id": 157, "options": ["other not classified biological hazards", "microbiological contamination", "clostridium botulinum", "vibrio spp", "pathogenic bacteria"], "response": "microbiological contamination", "prediction": "microbiological contamination", "method": "exact"}
