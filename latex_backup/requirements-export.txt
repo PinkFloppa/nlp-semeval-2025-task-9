@@ -1,0 +1,2 @@
+# Only needed for exporting draw.io diagrams; not for model training/evaluation.
+playwright==1.65.1

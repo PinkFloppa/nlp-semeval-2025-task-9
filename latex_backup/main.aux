@@ -1,0 +1,138 @@
+\relax 
+\providecommand\babel@aux[2]{}
+\@nameuse{bbl@beforestart}
+\catcode `^\active 
+\catcode `"\active 
+\catcode `'\active 
+\catcode `-\active 
+\babel@aux{slovak}{}
+\citation{zhang-etal-2025-srcb}
+\citation{le-etal-2025-anastasia}
+\citation{phan-chiang-2025-mymy}
+\citation{wan-etal-2025-pateam}
+\citation{randl-etal-2025-semeval}
+\citation{wan-etal-2025-pateam}
+\citation{wan-etal-2025-pateam}
+\citation{randl-etal-2025-semeval}
+\citation{randl-etal-2024-cicle,randl-etal-2025-semeval}
+\citation{randl-etal-2025-semeval,randl_2025_15007331}
+\citation{randl_2025_15007331}
+\citation{randl_2025_15007331}
+\citation{randl-etal-2025-semeval}
+\citation{randl-etal-2025-semeval}
+\citation{zhang-etal-2025-srcb,le-etal-2025-anastasia,phan-chiang-2025-mymy,wan-etal-2025-pateam}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Formulácia problému, ciele a motivácia projektu}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2}Dataset, relevantná literatúra, prehľad existujúcich riešení}{2}{}\protected@file@percent }
+\citation{randl-etal-2025-semeval}
+\citation{zhang-etal-2025-srcb}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Distribúcie cieľových atribút v poskytnutom datasete.}}{3}{}\protected@file@percent }
+\newlabel{fig:dataset_distribution}{{1}{3}{Dataset, relevantná literatúra, prehľad existujúcich riešení}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1}Prehľad riešení dosahujúcich najlepšie výsledky}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.1.1}SRCB (Ricoh Software Research Center (Beijing)) \cite  {zhang-etal-2025-srcb}}{3}{}\protected@file@percent }
+\citation{zhang-etal-2025-srcb}
+\citation{le-etal-2025-anastasia}
+\citation{pant2024web}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Architektúra modulu predikcie pomocou LLM (prevzaté priamo z \cite  {zhang-etal-2025-srcb}).}}{4}{}\protected@file@percent }
+\newlabel{fig:srcb_llm_prediction_module}{{2}{4}{SRCB (Ricoh Software Research Center (Beijing)) \cite  {zhang-etal-2025-srcb}}{}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.1.2}Anastasia \cite  {le-etal-2025-anastasia}}{4}{}\protected@file@percent }
+\citation{le-etal-2025-anastasia}
+\citation{le-etal-2025-anastasia}
+\citation{lin2017focal}
+\citation{phan-chiang-2025-mymy}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Presné kombinácie modelov použitých v riešení. Každý single-task riadok predstavuje dva modely (jeden pre kategóriu hazardu a jeden pre kategóriu produktu) a obsahuje aj výsledné váhy použité pri mäkkom hlasovaní (prevzaté priamo z \cite  {le-etal-2025-anastasia}).}}{5}{}\protected@file@percent }
+\newlabel{fig:anastasia_models}{{3}{5}{Anastasia \cite  {le-etal-2025-anastasia}}{}{}}
+\newlabel{eq:focal_loss}{{1}{5}{Anastasia \cite  {le-etal-2025-anastasia}}{}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.1.3}MyMy \cite  {phan-chiang-2025-mymy}}{5}{}\protected@file@percent }
+\citation{phan-chiang-2025-mymy}
+\citation{phan-chiang-2025-mymy}
+\citation{wan-etal-2025-pateam}
+\citation{hu2021lora}
+\citation{breiman1996bagging}
+\citation{wan-etal-2025-pateam}
+\citation{wan-etal-2025-pateam}
+\citation{randl-etal-2025-semeval}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Pipeline na augmentáciu dát a architektúra systému použité v riešení MyMy. Google BERT slúži iba na ilustráciu, modely doladené v rámci riešenia boli Gemini Flash 2.0, PubMedBERT a ModernBERT (prevzaté priamo z \cite  {phan-chiang-2025-mymy}).}}{6}{}\protected@file@percent }
+\newlabel{fig:mymy_architecture}{{4}{6}{MyMy \cite  {phan-chiang-2025-mymy}}{}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.1.4}PATeam \cite  {wan-etal-2025-pateam}}{6}{}\protected@file@percent }
+\citation{randl_2025_15007331}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Prehľad systému riešenia PATeam. Hoci je v štádiu trénovania modelu zobrazený model Qwen2.5-32B, všetky uvádzané výsledky boli získané s modelom Phi-4 (prevzaté priamo z \cite  {wan-etal-2025-pateam}).}}{7}{}\protected@file@percent }
+\newlabel{fig:pateam_overview}{{5}{7}{PATeam \cite  {wan-etal-2025-pateam}}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3}Vyhodnocovacie metriky a metodológia}{7}{}\protected@file@percent }
+\newlabel{eq:macro_f1}{{2}{7}{Vyhodnocovacie metriky a metodológia}{}{}}
+\newlabel{eq:product_subset}{{3}{7}{Vyhodnocovacie metriky a metodológia}{}{}}
+\newlabel{eq:task_score}{{4}{7}{Vyhodnocovacie metriky a metodológia}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Metodológia}{7}{}\protected@file@percent }
+\citation{wei2019eda}
+\citation{lin2017focal}
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Pipeline navrhnutého baseline riešenia.}}{8}{}\protected@file@percent }
+\newlabel{fig:baseline_architecture}{{6}{8}{Návrh baseline riešenia}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4}Návrh a implementácia baseline riešenia}{8}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}Návrh baseline riešenia}{8}{}\protected@file@percent }
+\citation{wei2019eda}
+\citation{lin2017focal}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}Implementácia baseline riešenia}{9}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {4.2.1}Príprava dát}{9}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {4.2.2}Augmentácia dát}{9}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {4.2.3}Modul výberu kandidátov}{9}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {4.2.4}Predikcia pomocou LLM}{9}{}\protected@file@percent }
+\citation{github}
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces Kód použitý na generáciu promptu pre LLM použitý na určenie výsledného predikovaného označenia.}}{10}{}\protected@file@percent }
+\newlabel{fig:baseline_prompt}{{7}{10}{Predikcia pomocou LLM}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5}Výsledky baseline riešenia}{10}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {6}Použitie agentov a LLM mimo riešenia}{10}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Pipeline navrhnutého rozšírenia baseline riešenia}}{11}{}\protected@file@percent }
+\newlabel{fig:stage2_diagram}{{8}{11}{Rozšírenie baseline riešenia}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7}Rozšírenie baseline riešenia}{11}{}\protected@file@percent }
+\newlabel{sec:stage2_extension}{{7}{11}{Rozšírenie baseline riešenia}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.1}Rozšírenie promptu o definície a príklady}{11}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.2}Podmienené použitie LLM podľa istoty klasifikátora}{12}{}\protected@file@percent }
+\newlabel{subsec:gating}{{7.2}{12}{Podmienené použitie LLM podľa istoty klasifikátora}{}{}}
+\newlabel{eq:stage2_gate}{{5}{12}{Podmienené použitie LLM podľa istoty klasifikátora}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.3}Využitie hierarchie medzi označeniami}{12}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {8}Návrh a realizácia experimentov druhej etapy}{12}{}\protected@file@percent }
+\newlabel{sec:stage2_experiments}{{8}{12}{Návrh a realizácia experimentov druhej etapy}{}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Presný spôsob získania predikcií pre každú podúlohu pri šiestich porovnávaných systémoch.}}{13}{}\protected@file@percent }
+\newlabel{tab:stage2_system_mapping}{{1}{13}{Návrh a realizácia experimentov druhej etapy}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.1}Ladenie prahov rozhodovania}{13}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Prahy zvolené na validácii a podiel testovacích správ, pre ktoré stratégia macro vyberá LLM predikciu. Podiel označuje výber vetvy, nie zmeraný počet API volaní.}}{13}{}\protected@file@percent }
+\newlabel{tab:stage2_thresholds}{{2}{13}{Ladenie prahov rozhodovania}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.2}Neistota výsledkov a analýza obmedzení}{13}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {9}Interpretácia výsledkov experimentov}{14}{}\protected@file@percent }
+\newlabel{sec:stage2_results}{{9}{14}{Interpretácia výsledkov experimentov}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {9.1}Experiment 1: spresnenie LLM promptu pre ST1}{14}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Skóre ST1 pri zmene promptu LLM. Pomlčka znamená, že pre daný variant nie je uložený testovací beh.}}{14}{}\protected@file@percent }
+\newlabel{tab:stage2_prompts}{{3}{14}{Experiment 1: spresnenie LLM promptu pre ST1}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {9.2}Experiment 2: výber medzi predikciami dvoch postupov}{14}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {9.3}Experiment 3: podľa čoho vybrať rozhodovacie prahy}{15}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {9.4}Experiment 4: kontrola súladu kategórie a konkrétneho označenia}{15}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Súhrn experimentov. Stĺpce Val. obsahujú validačné skóre, stĺpce Test testovacie skóre. Rozšírený LLM používa nový prompt iba pre ST1; predikcie ST2 zostali pôvodné. Hierarchia pri podmienenom LLM používa prahy macro.}}{15}{}\protected@file@percent }
+\newlabel{tab:stage2_systems}{{4}{15}{Experiment 4: kontrola súladu kategórie a konkrétneho označenia}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {9.5}Prečo zostáva určovanie konkrétneho produktu náročné}{16}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces Dostupnosť správneho označenia v ST2. Recall kandidátov znamená podiel správ, pri ktorých je správna odpoveď v zozname možností. Známe označenie znamená, že sa správna odpoveď vyskytovala v trénovacom slovníku.}}{16}{}\protected@file@percent }
+\newlabel{tab:stage2_candidates}{{5}{16}{Prečo zostáva určovanie konkrétneho produktu náročné}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {10}Záver, obmedzenia a reprodukovateľnosť}{16}{}\protected@file@percent }
+\newlabel{sec:stage2_conclusion}{{10}{16}{Záver, obmedzenia a reprodukovateľnosť}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {10.1}Reprodukcia vyhodnotenia z uložených predikcií}{16}{}\protected@file@percent }
+\newlabel{subsec:stage2_reproduction}{{10.1}{16}{Reprodukcia vyhodnotenia z uložených predikcií}{}{}}
+\bibstyle{unsrt}
+\bibdata{references}
+\bibcite{zhang-etal-2025-srcb}{{1}{}{{}}{{}}}
+\bibcite{le-etal-2025-anastasia}{{2}{}{{}}{{}}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {10.2}Opakovanie LLM experimentov, tréningu a zostavenie správy}{17}{}\protected@file@percent }
+\bibcite{phan-chiang-2025-mymy}{{3}{}{{}}{{}}}
+\bibcite{wan-etal-2025-pateam}{{4}{}{{}}{{}}}
+\bibcite{randl-etal-2025-semeval}{{5}{}{{}}{{}}}
+\bibcite{randl-etal-2024-cicle}{{6}{}{{}}{{}}}
+\bibcite{randl_2025_15007331}{{7}{}{{}}{{}}}
+\bibcite{pant2024web}{{8}{}{{}}{{}}}
+\bibcite{lin2017focal}{{9}{}{{}}{{}}}
+\bibcite{hu2021lora}{{10}{}{{}}{{}}}
+\bibcite{breiman1996bagging}{{11}{}{{}}{{}}}
+\bibcite{wei2019eda}{{12}{}{{}}{{}}}
+\bibcite{github}{{13}{}{{}}{{}}}
+\providecommand\NAT@force@numbers{}\NAT@force@numbers
+\@writefile{toc}{\contentsline {section}{\numberline {A}Použitie LLM a AI agentov v druhej etape}{19}{}\protected@file@percent }
+\newlabel{app:stage2_ai}{{A}{19}{Použitie LLM a AI agentov v druhej etape}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {A.1}LLM v klasifikačných experimentoch}{19}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {A.2}AI agent pri analýze a spracovaní dokumentácie}{19}{}\protected@file@percent }
+\gdef \@abspage@last{20}

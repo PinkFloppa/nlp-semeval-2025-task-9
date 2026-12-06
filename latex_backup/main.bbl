@@ -1,0 +1,100 @@
+\begin{thebibliography}{10}
+
+\bibitem{zhang-etal-2025-srcb}
+Yuming Zhang, Hongyu Li, Yongwei Zhang, Shanshan Jiang, and Bin Dong.
+\newblock {SRCB} at {S}em{E}val-2025 task 9: {LLM} finetuning approach based on
+  external attention mechanism in the food hazard detection.
+\newblock In Sara Rosenthal, Aiala Ros{\'a}, Debanjan Ghosh, and Marcos
+  Zampieri, editors, {\em Proceedings of the 19th {I}nternational {W}orkshop on
+  {S}emantic {E}valuation ({S}em{E}val-2025)}, pages 996--1003, Vienna,
+  Austria, July 2025. Association for Computational Linguistics.
+
+\bibitem{le-etal-2025-anastasia}
+Tung~Thanh Le, Tri~Minh Ngo, and Trung~Hieu Dang.
+\newblock Anastasia at {S}em{E}val-2025 task 9: Subtask 1, ensemble learning
+  with data augmentation and focal loss for food risk classification.
+\newblock In Sara Rosenthal, Aiala Ros{\'a}, Debanjan Ghosh, and Marcos
+  Zampieri, editors, {\em Proceedings of the 19th {I}nternational {W}orkshop on
+  {S}emantic {E}valuation ({S}em{E}val-2025)}, pages 141--147, Vienna, Austria,
+  July 2025. Association for Computational Linguistics.
+
+\bibitem{phan-chiang-2025-mymy}
+Ben Phan and Jung-Hsien Chiang.
+\newblock {M}y{M}y at {S}em{E}val-2025 task 9: A robust knowledge-augmented
+  data approach for reliable food hazard detection.
+\newblock In Sara Rosenthal, Aiala Ros{\'a}, Debanjan Ghosh, and Marcos
+  Zampieri, editors, {\em Proceedings of the 19th {I}nternational {W}orkshop on
+  {S}emantic {E}valuation ({S}em{E}val-2025)}, pages 812--822, Vienna, Austria,
+  July 2025. Association for Computational Linguistics.
+
+\bibitem{wan-etal-2025-pateam}
+Xue Wan, Fengping Su, Ling Sun, Yuyang Lin, and Pengfei Chen.
+\newblock {PAT}eam at {S}em{E}val-2025 task 9: {LLM}-augmented fusion for
+  {AI}-driven food safety hazard detection.
+\newblock In Sara Rosenthal, Aiala Ros{\'a}, Debanjan Ghosh, and Marcos
+  Zampieri, editors, {\em Proceedings of the 19th {I}nternational {W}orkshop on
+  {S}emantic {E}valuation ({S}em{E}val-2025)}, pages 1912--1918, Vienna,
+  Austria, July 2025. Association for Computational Linguistics.
+
+\bibitem{randl-etal-2025-semeval}
+Korbinian Randl, John Pavlopoulos, Aron Henriksson, Tony Lindgren, and Juli
+  Bakagianni.
+\newblock {S}em{E}val-2025 task 9: The food hazard detection challenge.
+\newblock In Sara Rosenthal, Aiala Ros{\'a}, Debanjan Ghosh, and Marcos
+  Zampieri, editors, {\em Proceedings of the 19th {I}nternational {W}orkshop on
+  {S}emantic {E}valuation ({S}em{E}val-2025)}, pages 2523--2534, Vienna,
+  Austria, July 2025. Association for Computational Linguistics.
+
+\bibitem{randl-etal-2024-cicle}
+Korbinian Randl, John Pavlopoulos, Aron Henriksson, and Tony Lindgren.
+\newblock {CICL}e: Conformal in-context learning for largescale multi-class
+  food risk classification.
+\newblock In Lun-Wei Ku, Andre Martins, and Vivek Srikumar, editors, {\em
+  Findings of the {A}ssociation for {C}omputational {L}inguistics: {ACL} 2024},
+  pages 7695--7715, Bangkok, Thailand, August 2024. Association for
+  Computational Linguistics.
+
+\bibitem{randl_2025_15007331}
+Korbinian Randl, John Pavlopoulos, Tony Lindgren, Aron Henriksson, and Giannis
+  Stoitsis.
+\newblock Food recall incidents, March 2025.
+
+\bibitem{pant2024web}
+Sakshi Pant, Er~Narinder Yadav, Monnie Sharma, Yash Bedi, Anshuman Raturi,
+  et~al.
+\newblock Web scraping using beautiful soup.
+\newblock In {\em 2024 international conference on knowledge engineering and
+  communication systems (ICKECS)}, volume~1, pages 1--6. IEEE, 2024.
+
+\bibitem{lin2017focal}
+Tsung-Yi Lin, Priya Goyal, Ross Girshick, Kaiming He, and Piotr Doll{\'a}r.
+\newblock Focal loss for dense object detection.
+\newblock In {\em Proceedings of the IEEE international conference on computer
+  vision}, pages 2980--2988, 2017.
+
+\bibitem{hu2021lora}
+Edward~J Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean
+  Wang, Lu~Wang, and Weizhu Chen.
+\newblock Lora: Low-rank adaptation of large language models.
+\newblock {\em arXiv preprint arXiv:2106.09685}, 2021.
+
+\bibitem{breiman1996bagging}
+Leo Breiman.
+\newblock Bagging predictors.
+\newblock {\em Machine learning}, 24(2):123--140, 1996.
+
+\bibitem{wei2019eda}
+Jason Wei and Kai Zou.
+\newblock Eda: Easy data augmentation techniques for boosting performance on
+  text classification tasks.
+\newblock In {\em Proceedings of the 2019 conference on empirical methods in
+  natural language processing and the 9th international joint conference on
+  natural language processing (EMNLP-IJCNLP)}, pages 6382--6388, 2019.
+
+\bibitem{github}
+Ján Schmiedbauer, Patrik Sedlák, and Anastasiia Kolisnyk.
+\newblock nlp-semeval-2025-task-9.
+\newblock \url{https://github.com/PinkFloppa/nlp-semeval-2025-task-9}, 2026.
+\newblock GitHub repository, accessed 2026-10-26.
+
+\end{thebibliography}

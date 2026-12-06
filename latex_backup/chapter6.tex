@@ -1,0 +1,74 @@
+\section{Návrh a realizácia experimentov druhej etapy}
+\label{sec:stage2_experiments}
+
+Experimenty overujú tri pracovné predpoklady: 
+
+(1) vysvetlenie kategórií a trénovacie príklady môžu zlepšiť LLM predikcie v ST1
+
+(2) výber medzi modelom BERT a LLM podľa istoty môže byť vhodnejší než pevné použitie jednej vetvy 
+
+(3) súlad medzi kategóriou a konkrétnym označením môže pomôcť klasifikácii ST2. Každý predpoklad sa posudzuje podľa nameraných výsledkov vrátane prípadov, v ktorých zásah nepomohol.
+
+Použité sú rovnaké oficiálne množiny ako v prvej etape: 5\,082 trénovacích, 565 validačných a 997 testovacích správ.
+
+Hlavnou metrikou zostáva skóre $S$ podľa rovnice~\ref{eq:task_score}, samostatne pre ST1 a ST2. Macro-F1 produktu sa počíta iba na správach so správne určeným hazardom. Doplnkovo sa sledujú macro-F1 jednotlivých označení, výsledky po triedach, nezhody medzi vetvami a dostupnosť správneho označenia medzi kandidátmi.
+
+Trénovacie príklady pre prompt aj hierarchické mapovanie pochádzajú z tréningu. Prahy rozhodovania sa ladia na validácii a na test sa prenášajú bez ďalšieho ladenia. 
+
+Na porovnanie rozhodovacích stratégií sa zostavuje šesť systémov. Tabuľka~\ref{tab:stage2_system_mapping} samostatne uvádza, ako každý z nich vytvára predikcie pre ST1 a ST2. Skóre ST1 sa vypočíta z predikovanej kategórie hazardu a kategórie produktu; skóre ST2 z predikovaného konkrétneho hazardu a produktu.
+
+Označenie \textbf{BERT + LLM} vždy znamená dvojstupňový postup: BERT pripraví možnosti a LLM z nich vyberie výsledné označenie. \textbf{Podmienený výber} znamená, že pri vysokej istote sa použije vlastné označenie modelu BERT a pri nízkej istote výsledné označenie postupu BERT + LLM. Tento výber sa robí osobitne pre každé zo štyroch označení, s vlastným prahom zvoleným na validácii.
+
+\begin{table}[H]
+\centering
+\begingroup
+\small
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{p{0.22\textwidth}p{0.34\textwidth}p{0.34\textwidth}}
+\hline
+\textbf{Systém} & \textbf{Predikcie pre ST1} & \textbf{Predikcie pre ST2} \\
+\hline
+\textbf{BERT top-1} & BERT top-1 pre obe kategórie. & BERT top-1 pre konkrétny hazard aj produkt. \\
+\hline
+\textbf{BERT + LLM} & BERT + LLM s rozšíreným promptom: definície a príklady kategórií. & BERT + LLM s pôvodným promptom pre konkrétne označenia. \\
+\hline
+\textbf{Hybrid} & BERT top-1 pre obe kategórie. & BERT + LLM s pôvodným promptom pre konkrétne označenia. \\
+\hline
+\textbf{Podmienené LLM} & Podmienený výber medzi BERT top-1 a BERT + LLM s rozšíreným promptom. & Podmienený výber medzi BERT top-1 a BERT + LLM s pôvodným promptom. \\
+\hline
+\textbf{BERT + hierarchia} & BERT top-1 pre obe kategórie. & BERT vyberie najvyššie hodnotené konkrétne označenie zlučiteľné s kategóriou zo ST1. LLM sa nepoužíva. \\
+\hline
+\textbf{Podmienené LLM + hierarchia} & Podmienený výber medzi BERT top-1 a BERT + LLM s rozšíreným promptom. & Podmienený výber medzi BERT top-1 a BERT + LLM s pôvodným promptom; následne kontrola súladu s kategóriou zo ST1. \\
+\hline
+\end{tabular}
+\endgroup
+\caption{Spôsob získania predikcií pre každú podúlohu pri šiestich porovnávaných systémoch.}
+\label{tab:stage2_system_mapping}
+\end{table}
+
+Hierarchická kontrola mení iba ST2; výsledky ST1 ponecháva. Pri nezhode s kategóriou zo ST1 nahradí konkrétne označenie najvyššie hodnoteným prípustným označením modelu BERT, bez nového rozhodovania LLM.
+
+Samostatne uvádzaný \textbf{pôvodný BERT + LLM} používa pôvodný prompt aj pre ST1. Riadok BERT + LLM v tabuľke používa pre ST1 rozšírený prompt; predikcie ST2 sú v oboch prípadoch rovnaké.
+
+\subsection{Ladenie prahov rozhodovania}
+
+Pre každý prah sa skúša množina $\{0;\,0{,}10;\,0{,}15;\,\ldots;\,0{,}95;\,1{,}01\}$, spolu 20 hodnôt. Nulový prah zodpovedá vždy použitému modelu BERT, hodnota 1,01 vždy vybranej LLM vetve. Overené boli dve kritériá:
+\begin{itemize}[nosep]
+\item \textbf{Macro}: maximum validačného macro-F1 osobitne pre každé zo štyroch označení. Tento variant je v skripte označený ako hlavný.
+\item \textbf{Official}: maximum výsledného validačného skóre $S$ spoločne pre dvojicu hazard--produkt, osobitne pre ST1 a ST2. Pre každú dvojicu sa prehľadáva $20^2=400$ kombinácií prahov.
+\end{itemize}
+Rozdiel medzi kritériami vzniká aj tým, že výsledné skóre produktu závisí od správnosti hazardu. Najlepšie samostatné macro-F1 preto nemusí viesť k najlepšiemu spoločnému validačnému skóre.
+
+\begin{table}[htbp]
+\centering
+\small
+\input{tables/stage2_thresholds}
+\caption{Prahy zvolené na validácii a podiel testovacích správ, pre ktoré stratégia macro vyberá LLM predikciu. Podiel označuje výber vetvy, nie zmeraný počet API volaní.}
+\label{tab:stage2_thresholds}
+\end{table}
+
+\subsection{Neistota výsledkov a analýza obmedzení}
+
+Na odhad neistoty sa používa párový bootstrap s 1\,000 opakovaniami a seedom 42. V každom opakovaní sa vyberie s opakovaním rovnaký počet správ, aký má hodnotená množina. Všetky systémy sa vyhodnotia na tom istom výbere. Zo skóre a ich rozdielov sa určia 2,5. a 97,5. percentil, ktoré tvoria 95\,\% interval. Ide o opakované vyhodnocovanie pevných predikcií; modely sa pri bootstrape netrénujú znova.
+
+Samostatne sa počíta recall kandidátov a podiel správ, ktorých správne označenie sa nachádza v trénovacom slovníku. Výsledky po triedach a nezhody modelov sa exportujú do CSV. Skript \path{stage2/error_analysis.py} navyše pripravuje manuálne hodnotenie ST1 s kategóriami nedostatku informácií, spornej anotácie, viacerých vhodných označení, konvencie datasetu, chyby modelu a ostatných príčin. Predvolene vyberá najviac 20 prípadov pre každú z troch skupín nezhôd a pre každú z dvoch úloh, teda najviac 120 riadkov. Podporuje dvoch nezávislých anotátorov, Cohenovo $\kappa$ a následný konsenzus. Vyplnené anotácie a výsledná manuálna analýza však nie sú medzi dostupnými výstupmi; táto časť je pripraveným postupom, nie dokončeným experimentom.

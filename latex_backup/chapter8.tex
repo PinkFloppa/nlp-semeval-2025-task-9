@@ -1,0 +1,58 @@
+\section{Záver, obmedzenia a reprodukovateľnosť}
+\label{sec:stage2_conclusion}
+
+
+Druhá etapa rozšírila baseline o vysvetlenia kategórií a trénovacie príklady v ST1 prompte, podmienený výber medzi modelom BERT a LLM a hierarchickú kontrolu konkrétnych označení. Výsledky ukazujú, že vhodnosť LLM závisí od označenia aj od konkrétnej správy. Rozšírený prompt výrazne zlepšil pôvodnú LLM vetvu v ST1, ale samostatne neprekonal model BERT. Podmienené rozhodovanie dosiahlo najvyššie pozorované testovacie skóre ST1 0,7712 a ST2 0,4998. Voči najlepším pôvodným variantom ide o rozdiely približne 0,0365 a 0,0041. 
+
+Tvrdé hierarchické obmedzenie v skúšanej podobe kvalitu ST2 zhoršilo. Praktickým poznatkom je, že formálna zlučiteľnosť výstupov nemusí viesť k vyššiemu skóre, ak sa obmedzenie riadi chybnou kategóriou. Vlastný prínos etapy tak spočíva aj v overení hraníc navrhnutých zásahov, nielen v najvyššej dosiahnutej hodnote skóre.
+
+
+\textbf{Neistota a výber variantov.} Výsledky pochádzajú z jedného zachovaného tréningového nastavenia. Bootstrap zachytáva zmeny zloženia hodnotenej vzorky, nie variabilitu medzi tréningovými seedmi či novými volaniami LLM. Pri zriedkavých triedach sa v jednotlivých výberoch môže meniť aj množina prítomných označení. Výsledky preto nemožno preniesť bez ďalšieho overenia na nové zdroje alebo časové obdobia. Navyše nie je zachovaný úplný záznam dôvodu výberu kombinovaného promptu a poradie stratégií sa medzi validáciou a testom mení. 
+
+\textbf{Istota klasifikátora a hierarchia.} Prahy sú viazané na konkrétne výstupy modelu BERT a nebola overená ich kalibrácia. Zmena modelu alebo dát môže vyžadovať nové ladenie. Hierarchia odvodená z obmedzeného tréningu môže byť neúplná a jej tvrdé vynucovanie prenáša chyby. Vhodným ďalším smerom by bolo mäkké zohľadnenie kategórie pri skórovaní namiesto úplného vyradenia nezlučiteľných označení.
+
+
+\subsection{Reprodukcia vyhodnotenia z uložených predikcií}
+\label{subsec:stage2_reproduction}
+
+Reprodukcia vyhodnotenia nevyžaduje GPU, nové trénovanie ani API kľúč. Nasledujúce príkazy pre PowerShell sa spúšťajú z koreňa repozitára. Oddelené výstupné adresáre zachovávajú pôvodné experimentálne výsledky. Minimálne závislosti tejto analytickej časti sú NumPy, pandas, scikit-learn a pyarrow na čítanie Parquet. Overené verzie balíkov pre Python 3.13.7 sú uložené v samostatnom súbore:
+\begin{verbatim}
+python -m venv .venv-stage2
+$py = ".\.venv-stage2\Scripts\python.exe"
+& $py -m pip install -r latex_backup/requirements-evaluation.txt
+
+& $py stage2/stage2_analysis.py `
+  --out-dir artifacts `
+  --llm-st1-dir results/st1_prompt_out/llm_defs_examples `
+  --tune macro --bootstrap 1000 `
+  --save-dir results/reproduced_macro
+
+& $py stage2/stage2_analysis.py `
+  --out-dir artifacts `
+  --llm-st1-dir results/st1_prompt_out/llm_defs_examples `
+  --tune official --bootstrap 1000 `
+  --save-dir results/reproduced_official
+\end{verbatim}
+Očakávaným výsledkom hlavného variantu je ST1 0,7712 a ST2 0,4998 na teste. Pri príprave dokumentácie boli oba analytické behy zopakované v čistom oddelenom prostredí; skóre, prahy aj bootstrapové intervaly sa zhodovali s uloženými výsledkami. Pri reprodukcii nových súhrnných tabuliek je potrebné explicitne nastaviť \texttt{--llm-st1-dir}; bez neho skript načíta pôvodný ST1 prompt. Samostatnú reprodukciu pôvodnej LLM vetvy umožňuje práve beh bez tohto argumentu a s iným výstupným adresárom.
+
+Tabuľky dokumentácie vrátane doplneného párového porovnania s pôvodným LLM baseline sa obnovia príkazom:
+\begin{verbatim}
+& $py latex_backup/generate_stage2_tables.py
+\end{verbatim}
+ Generuje päť LaTeX tabuliek a \path{latex_backup/tables/stage2_summary.json} s presnejšími rozdielmi, nastavením bootstrapu a SHA-256 odtlačkami použitých vstupov.
+
+\subsection{Opakovanie LLM experimentov, tréningu a zostavenie správy}
+
+Nové volania LLM vyžadujú prístup k službe, API kľúč a balík \texttt{google-genai}. Skript má prednastavený identifikátor \texttt{gemini-3.5-flash-lite}. Príklad nového validačného behu kombinovaného promptu je:
+\begin{verbatim}
+& $py -m pip install google-genai
+& $py stage2/st1_prompt_experiment.py run `
+  --out-dir artifacts --defs stage2/st1_definitions.json `
+  --variant defs_examples --split val `
+  --save-dir results/reproduced_prompts `
+  --api-key-file api_key.txt
+\end{verbatim}
+Pre samotné definície sa nastaví \texttt{--examples-per-label 0}; pre samotné príklady \texttt{--no-defs}, vždy s odlišným názvom variantu. Existujúce odpovede sa pri pokračovaní behu preskakujú, preto treba pre inú konfiguráciu použiť nový adresár alebo nový názov variantu. Testovací beh používa \texttt{--split test --confirm-final} až po voľbe konfigurácie na validácii. Nové API volania môžu mať odlišné odpovede aj pri teplote 0; presnú reprodukciu uvedeného vyhodnotenia preto zabezpečujú zachované pôvodné odpovede.
+
+Úplný tréning baseline je v \path{implementation/main.ipynb}. Notebook predpokladá prostredie Google Colab, pripojený Drive, cestu \path{/content/drive/MyDrive/SemEval-2025-Task-9} a CUDA zariadenie. Pre iné prostredie treba upraviť cesty a zariadenie; okrem základných závislostí používa aj \texttt{torchvision} a \texttt{google-genai}. Súbor \path{requirements.txt} neobsahuje všetky tieto závislosti a nezamyká ich presné verzie. Archív \path{google_drive.zip} obsahuje aj pôvodné modelové váhy a augmentované dáta. 
+

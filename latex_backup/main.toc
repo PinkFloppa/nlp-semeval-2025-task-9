@@ -1,0 +1,38 @@
+\babel@toc {slovak}{}\relax 
+\contentsline {section}{\numberline {1}Formulácia problému, ciele a motivácia projektu}{2}{}%
+\contentsline {section}{\numberline {2}Dataset, relevantná literatúra, prehľad existujúcich riešení}{2}{}%
+\contentsline {subsection}{\numberline {2.1}Prehľad riešení dosahujúcich najlepšie výsledky}{3}{}%
+\contentsline {subsubsection}{\numberline {2.1.1}SRCB (Ricoh Software Research Center (Beijing)) \cite {zhang-etal-2025-srcb}}{3}{}%
+\contentsline {subsubsection}{\numberline {2.1.2}Anastasia \cite {le-etal-2025-anastasia}}{4}{}%
+\contentsline {subsubsection}{\numberline {2.1.3}MyMy \cite {phan-chiang-2025-mymy}}{5}{}%
+\contentsline {subsubsection}{\numberline {2.1.4}PATeam \cite {wan-etal-2025-pateam}}{6}{}%
+\contentsline {section}{\numberline {3}Vyhodnocovacie metriky a metodológia}{7}{}%
+\contentsline {subsection}{\numberline {3.1}Metodológia}{7}{}%
+\contentsline {section}{\numberline {4}Návrh a implementácia baseline riešenia}{8}{}%
+\contentsline {subsection}{\numberline {4.1}Návrh baseline riešenia}{8}{}%
+\contentsline {subsection}{\numberline {4.2}Implementácia baseline riešenia}{9}{}%
+\contentsline {subsubsection}{\numberline {4.2.1}Príprava dát}{9}{}%
+\contentsline {subsubsection}{\numberline {4.2.2}Augmentácia dát}{9}{}%
+\contentsline {subsubsection}{\numberline {4.2.3}Modul výberu kandidátov}{9}{}%
+\contentsline {subsubsection}{\numberline {4.2.4}Predikcia pomocou LLM}{9}{}%
+\contentsline {section}{\numberline {5}Výsledky baseline riešenia}{10}{}%
+\contentsline {section}{\numberline {6}Použitie agentov a LLM mimo riešenia}{10}{}%
+\contentsline {section}{\numberline {7}Rozšírenie baseline riešenia}{11}{}%
+\contentsline {subsection}{\numberline {7.1}Rozšírenie promptu o definície a príklady}{11}{}%
+\contentsline {subsection}{\numberline {7.2}Podmienené použitie LLM podľa istoty klasifikátora}{12}{}%
+\contentsline {subsection}{\numberline {7.3}Využitie hierarchie medzi označeniami}{12}{}%
+\contentsline {section}{\numberline {8}Návrh a realizácia experimentov druhej etapy}{12}{}%
+\contentsline {subsection}{\numberline {8.1}Ladenie prahov rozhodovania}{13}{}%
+\contentsline {subsection}{\numberline {8.2}Neistota výsledkov a analýza obmedzení}{13}{}%
+\contentsline {section}{\numberline {9}Interpretácia výsledkov experimentov}{14}{}%
+\contentsline {subsection}{\numberline {9.1}Experiment 1: spresnenie LLM promptu pre ST1}{14}{}%
+\contentsline {subsection}{\numberline {9.2}Experiment 2: výber medzi predikciami dvoch postupov}{14}{}%
+\contentsline {subsection}{\numberline {9.3}Experiment 3: podľa čoho vybrať rozhodovacie prahy}{15}{}%
+\contentsline {subsection}{\numberline {9.4}Experiment 4: kontrola súladu kategórie a konkrétneho označenia}{15}{}%
+\contentsline {subsection}{\numberline {9.5}Prečo zostáva určovanie konkrétneho produktu náročné}{16}{}%
+\contentsline {section}{\numberline {10}Záver, obmedzenia a reprodukovateľnosť}{16}{}%
+\contentsline {subsection}{\numberline {10.1}Reprodukcia vyhodnotenia z uložených predikcií}{16}{}%
+\contentsline {subsection}{\numberline {10.2}Opakovanie LLM experimentov, tréningu a zostavenie správy}{17}{}%
+\contentsline {section}{\numberline {A}Použitie LLM a AI agentov v druhej etape}{19}{}%
+\contentsline {subsection}{\numberline {A.1}LLM v klasifikačných experimentoch}{19}{}%
+\contentsline {subsection}{\numberline {A.2}AI agent pri analýze a spracovaní dokumentácie}{19}{}%

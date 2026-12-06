@@ -1,0 +1,39 @@
+\section{Použitie LLM a AI agentov v druhej etape}
+\label{app:stage2_ai}
+
+Táto príloha rozlišuje LLM ako súčasť klasifikačného riešenia a AI agenta použitého pri analýze a príprave dokumentácie. Informácie o použití nástrojov v prvej etape zostávajú v pôvodnej kapitole 6. Pri skoršom vývoji skriptov druhej etapy nie je v repozitári zachovaný úplný záznam asistencie AI; nasledujúci opis preto uvádza overiteľné experimentálne artefakty a použitie agenta pri aktuálnej revízii bez spätnej rekonštrukcie nezachovaných promptov.
+
+\subsection{LLM v klasifikačných experimentoch}
+
+Konfigurácia experimentálneho skriptu používa model \texttt{gemini-3.5-flash-lite} cez knižnicu \texttt{google-genai}, s teplotou 0, obmedzením na 256 výstupných tokenov a úrovňou uvažovania \texttt{minimal}. Účelom je výber jednej kategórie hazardu alebo produktu v ST1. Model nie je dotrénovaný. Uložené JSONL obsahujú identifikátor správy, možnosti, surovú odpoveď, priradené označenie a spôsob jeho priradenia; neobsahujú úplné prevádzkové metadáta o verzii služby a čase každého volania.
+
+Šablóna rozšíreného promptu v skripte má nasledujúcu podobu; hranaté zátvorky označujú miesta dosadenia konkrétneho obsahu:
+\begin{verbatim}
+You are classifying food recall reports.
+
+[Category guide: definitions and/or training examples]
+
+Title: [cleaned title]
+Text: [cleaned text, capped at 600 words]
+
+[Question asking for the hazard or product category]
+1. [first label]
+2. [second label]
+[remaining labels]
+
+Answer with exactly one label from the numbered list,
+copied exactly, and nothing else.
+\end{verbatim}
+Presné návody sú zachované v adresári \path{results/st1_prompt_out/}, v textových súboroch s predponou \texttt{guide\_} a názvom variantu. Slovné definície pochádzajú zo súboru \path{stage2/st1_definitions.json}; príklady generuje skript z trénovacích dát. Pravidlo pre kategóriu produktu napríklad obsahuje: \uv{Choose by the main product itself, not by the ingredient that caused the allergen warning}.
+
+Surové odpovede a výsledné predikcie sú zachované v podadresároch podľa variantu: \path{llm_defs_only/}, \path{llm_examples_only/} a \path{llm_defs_examples/}. Relevantným agregovaným výstupom je tabuľka~\ref{tab:stage2_prompts}.
+
+\subsection{AI agent pri analýze a spracovaní dokumentácie}
+
+Pri aktuálnej revízii bol použitý OpenAI Codex ako AI agent na porovnanie zadania, prvej správy a repozitára, kontrolu implementácie, prepočet skóre z uložených predikcií a vytvorenie nadväzujúcich LaTeX kapitol. Relevantné používateľské prompty v tejto konverzácii boli:
+\begin{itemize}[nosep]
+\item \uv{Stage 2 priniesol nejake zlepšenie v skore ST1 a ST2?}
+\item \uv{Vysvetli mi čo sa robilo v druhej etape podrobnejšie}
+\item \uv{Potrebujem aby si rozšíril latex dokumentaciu ako nasledujuce kapitoly o druhu etapu. Pričom bude tam rozobrane odôvodnené rozšírenie baseline,Návrh a realizácia experimentov,Porovnanie s baseline a interpretácia výsledkov,Záver, diskusia obmedzení, reprodukovateľnost}
+\end{itemize}
+Výstupmi agenta sú kapitoly~\ref{sec:stage2_extension} až~\ref{sec:stage2_conclusion}, skript na generovanie tabuliek, anglický diagram vytvorený cez plugin draw.io podľa štýlu prvej etapy a odlíšenie pôvodného a rozšíreného LLM promptu. Doplnený párový bootstrap ST2 voči pôvodnej LLM vetve ukázal rozdiel približne 0,0041 s 95\,\% intervalom $[-0{,}0048; +0{,}0130]$, preto text neprezentuje nárast ako jednoznačne preukázaný. Agent netrénoval klasifikátory ani nevytváral nové experimentálne LLM predikcie; číselné tvrdenia vychádzajú zo zachovaných artefaktov a reprodukovateľného výpočtu.
