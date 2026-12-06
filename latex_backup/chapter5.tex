@@ -3,24 +3,32 @@
 
 Druhá etapa nadväzuje na baseline z prvej etapy a skúma, ako vhodnejšie kombinovať doladený klasifikátor BERT s jazykovým modelom. Východiskom je rozdielne správanie oboch vetiev: samotná BERT dosiahla na teste skóre ST1 0,7348 a ST2 0,4680, zatiaľ čo jej kombinácia s pôvodným LLM promptom dosiahla ST1 0,6238 a ST2 0,4958. Použitie LLM teda nebolo výhodné rovnako pre obe podúlohy. Rozšírenie sa zameralo na spresnenie inštrukcií pre ST1, výber predikčnej vetvy podľa istoty klasifikátora a využitie vzťahov medzi kategóriami a konkrétnymi označeniami.
 
-Zachované zostali rozdelenie dát, predspracovanie, EDA augmentácia aj štyri BERT klasifikátory. Druhá etapa nepridáva nový tréning kodéra ani doladenie LLM. Vlastný prínos spočíva v návrhu rozhodovacej stratégie nad existujúcimi výstupmi, v rozšírení promptov a v experimentálnom overení týchto zásahov. Označenie \textit{BERT} v názvoch uložených experimentov označuje RoBERT z prvej etapy.
+Zachované zostali rozdelenie dát, predspracovanie, EDA augmentácia aj štyri BERT klasifikátory. Druhá etapa nepridáva nový tréning kodéra ani doladenie LLM. Vlastný prínos spočíva v návrhu rozhodovacej stratégie nad existujúcimi výstupmi, v rozšírení promptov a v experimentálnom overení týchto zásahov.
 
-\begin{figure}
+\begin{figure}[H]
 	\centering
-	\includegraphics[width=0.65\textwidth]{figures/stage2_confidence_gating.png}
+	\includegraphics[width=0.65\textwidth]{figures/stage2_confidence_gating copy.png}
 	\caption{Pipeline navrhnutého rozšírenia baseline riešenia}
 	\label{fig:stage2_diagram}
 \end{figure}
 
 \subsection{Rozšírenie promptu o definície a príklady}
 
-Pôvodný prompt poskytoval LLM vyčistený nadpis, text správy, otázku a zoznam možných označení. Názvy kategórií však nemusia dostatočne vysvetľovať hranice medzi triedami ani konvencie datasetu. Pri produkte obsahujúcom alergén môže model napríklad nesprávne zameniť kategóriu samotného výrobku za kategóriu problematickej ingrediencie. Rozšírený prompt preto obsahuje stručný návod ku kategóriám. Pre hazard sa zdôrazňuje príčina stiahnutia výrobku a pre produkt klasifikácia hlavného výrobku.
+Pôvodný prompt vymenoval kategórie, z ktorých mal model vybrať, no ich názvy samy osebe nemusia vysvetľovať, kam zaradiť hraničný prípad. Napríklad pri správe o sušienkach s nepriznanými arašidmi je pri hazarde dôležitý alergén, pri produkte samotné sušienky. Pre ST1 sme preto pripravili krátky návod ku kategóriám.
 
-V súbore \path{stage2/st1_definitions.json} sú uložené slovné definície desiatich kategórií hazardu a 22 kategórií produktu. Skript \path{stage2/st1_prompt_experiment.py} ich môže doplniť príkladmi z trénovacej množiny. Štandardne vyberá najviac dva nadpisy pre každú kategóriu z nadpisov s aspoň šiestimi slovami a skracuje ich na 160 znakov. Náhodný výber používa seed 42. Príklady sú spoločným návodom ku kategóriám, nevyhľadávajú sa osobitne pre každú hodnotenú správu.
+Prvý návrh definícií vznikol s pomocou Claude a potom sme ho ručne upravili. Pri hazarde sme zdôraznili dôvod stiahnutia výrobku a pri produkte druh hlavného výrobku.
+Správy sme zoskupili podľa ich správnej kategórie, zvlášť pre hazard a produkt. Z každej kategórie sme náhodne vybrali najviac dva nadpisy spomedzi tých, ktoré mali aspoň šesť slov. Nadpisy sme v návode uviedli pri názve kategórie. Pri všetkých hodnotených správach sme použili rovnaké ukážky.
+Za návod sme vložili nadpis a text hodnotenej správy, otázku na kategóriu a očíslovaný zoznam všetkých možností zoradených podľa skóre BERT. Gemini mal zo zoznamu vybrať jedno označenie. Ak sa jeho odpoveď nedala priradiť, použili sme prvú možnosť, teda kategóriu s najvyšším skóre BERT.
 
-Overené boli tri varianty: iba definície, iba príklady a ich kombinácia. Vo výstupoch sú označené ako \path{defs_only}, \path{examples_only} a \path{defs_examples}. Ide o učenie z príkladov vo vstupnom kontexte pričom váhy LLM sa nemenia. Pre ST1 sa predkladajú všetky kategórie zoradené podľa skóre modelu BERT. Text hodnotenej správy je obmedzený na 600 slov a odpoveď má obsahovať práve jedno označenie. Konfigurácia volania používa teplotu 0, najviac 256 výstupných tokenov a úroveň uvažovania \texttt{minimal}. Nulová teplota obmedzuje variabilitu, nezaručuje však nezávislosť výsledku od verzie služby.
+Použili sme \textbf{Gemini 3.5 Flash-Lite} bez doladenia s nastaveniami \texttt{temperature = 0}, \texttt{thinking\_level = minimal} a \texttt{max\_output\_tokens = 256}.
 
-Výstup sa najprv normalizuje a porovná s označeniami. Parser podporuje aj číslo možnosti, približnú zhodu s prahom 0,8 a označenie obsiahnuté v odpovedi; ak odpoveď nemožno priradiť, použije prvú možnosť, teda najvyššie hodnotenú kategóriu modelu BERT. Tieto mechanizmy nemenia cieľovú množinu označení. Nové prompty sa týkajú ST1; pre ST2 sa používajú pôvodné uložené LLM predikcie.
+Porovnali sme tri verzie promptu.
+\begin{itemize}[nosep]
+    \item Iba definície - Model dostal stručné vysvetlenie, čo patrí do každej kategórie. Keďže v prompte neboli ukážky zaradenia správ, ide o prístup \textit{zero-shot}.
+    \item Iba ukážky - Model dostal niekoľko nadpisov z trénovacej množiny aj s ich správnymi kategóriami. Z týchto príkladov mohol odhadnúť, kam zaradiť novú správu.
+    \item Definície aj ukážky - Model dostal opis každej kategórie aj konkrétne nadpisy, ktoré do nej patria.
+\end{itemize}
+Posledné dve verzie využívajú prístup \textit{few-shot}, pretože prompt obsahuje niekoľko príkladov so správnym zaradením. Verzie sme porovnali na validačných dátach. Na teste sme z nových verzií vyhodnotili kombináciu definícií a ukážok. Výsledky uvádza tabuľka~\ref{tab:stage2_prompts}.
 
 \subsection{Podmienené použitie LLM podľa istoty klasifikátora}
 \label{subsec:gating}
@@ -36,12 +44,22 @@ Samotné zlepšenie promptu nemusí zabezpečiť, že LLM prekoná klasifikátor
 \end{equation}
 Pre každý zo štyroch klasifikačných problémov sa hľadá samostatný prah $\tau_t$. Motiváciou je ponechať rozhodnutie klasifikátoru pri vyššej istote a využiť LLM pri časti menej istých prípadov. Maximálny sigmoidový výstup slúži ako skóre istoty; nie je overenou kalibrovanou pravdepodobnosťou správnosti.
 
-Implementácia v \path{stage2/stage2_analysis.py} rozhoduje medzi už uloženými výstupmi oboch vetiev. Experiment preto hodnotí kvalitu výberovej stratégie. 
-
 \subsection{Využitie hierarchie medzi označeniami}
 
-Kategória hazardu a konkrétny hazard, podobne ako kategória produktu a konkrétny produkt, predstavujú súvisiace výstupy. Nezávislé klasifikátory môžu vytvoriť nezlučiteľnú dvojicu, napríklad kategóriu alergénov a konkrétny mikrobiologický hazard. Hierarchická kontrola skúša takýmto kombináciám zabrániť.
+ST1 určuje kategóriu hazardu a produktu, kým ST2 určuje konkrétny hazard a produkt. Keďže tieto označenia predikujeme samostatne, môžu spolu vytvoriť nezlučiteľnú dvojicu. Pri hierarchickej kontrole berieme predikovanú kategóriu zo ST1 ako vodidlo pri výbere označenia pre ST2. Hazard a produkt kontrolujeme zvlášť.
 
-Mapovanie konkrétneho označenia na kategóriu sa odvodzuje výlučne z trénovacej množiny. Priradí sa najčastejšia kategória; označenia vyskytujúce sa vo viacerých kategóriách zostávajú pri obmedzovaní voľné. Variant \textit{BERT + hierarchia} vyberá najvyššie hodnotené konkrétne označenie zlučiteľné s predikovanou kategóriou. Variant \textit{Podmienené LLM + hierarchia} najprv vytvorí predikciu podľa  a opraví iba nezlučiteľné konkrétne označenia. Náhradné označenie sa vyberá zo skóre modelu BERT. Ak neexistuje prípustný kandidát, zostáva najvyššie hodnotené označenie modelu BERT bez obmedzenia.
+Filter sme vytvorili z dvojíc správnych označení v trénovacej množine. Z každej správy sme vzali konkrétny hazard a jeho kategóriu, rovnako aj konkrétny produkt a jeho kategóriu. Pre hazard aj produkt sme potom postupovali rovnako.
+\begin{enumerate}[nosep]
+    \item Zoskupili sme tréningové správy podľa konkrétneho označenia ST2. Pre každé označenie sme uložili jeho najčastejšiu kategóriu ST1 a zistili, v koľkých rôznych kategóriách sa objavilo.
+    \item Označenia, ktoré sa objavili vo viacerých kategóriách, sme označili ako nejednoznačné. Napríklad ak sa označenie vyskytlo deväťkrát v jednej kategórii a raz v druhej, filter ho povolí pri ľubovoľnej kategórii.
+    \item Pri novej správe prejdeme všetky možné označenia ST2. Označenie povolíme, ak jeho uložená kategória súhlasí s predikciou ST1 alebo ak je nejednoznačné. Tak pre každú správu dostaneme zoznam označení, z ktorých môžeme vybrať.
+\end{enumerate}
 
-Táto stratégia môže odstrániť nezlučiteľné predikcie, ale zároveň preniesť chybu kategórie do konkrétneho označenia. Jej prínos preto nebol predpokladaný automaticky a overoval sa samostatným experimentom.
+Tento filter sme použili v dvoch variantoch.
+\begin{itemize}[nosep]
+    \item \textit{BERT + hierarchia}. Kategóriu určí BERT top-1. Pre ST2 vyberieme označenie s najvyšším skóre BERT spomedzi možností, ktoré prešli filtrom.
+    \item \textit{Podmienené LLM + hierarchia}. Najprv vyberieme predikcie pre ST1 aj ST2 podľa prahov z rovnice~\ref{eq:stage2_gate}. Ak je označenie pre ST2 podľa filtra prípustné, ponecháme ho. Pri nezhode ho nahradíme najlepšie hodnoteným prípustným označením modelu BERT.
+\end{itemize}
+Ak pri výbere filter neponúkne žiadne označenie, použijeme pôvodný BERT top-1 pre ST2.
+
+Pri nesprávnej predikcii kategórie ST1 môže filter vyradiť správne označenie ST2. Vplyv kontroly na skóre ST2 sme preto overili samostatne v tabuľke~\ref{tab:stage2_systems}.

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2025.7.2)  5 DEC 2026 19:57
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2025.7.2)  6 DEC 2026 21:45
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -512,21 +512,27 @@ File: t1cmtt.fd 2023/04/13 v2.5m Standard LaTeX font definitions
 )
 Excluding 'comment' comment. [9] Excluding 'comment' comment.) [10 <./figures/c
 ode_prompt.png>] (chapter5.tex
-<figures/stage2_confidence_gating.png, id=58, 806.01125pt x 559.08875pt>
-File: figures/stage2_confidence_gating.png Graphic file (type png)
-<use figures/stage2_confidence_gating.png>
-Package pdftex.def Info: figures/stage2_confidence_gating.png  used on input li
-ne 10.
-(pdftex.def)             Requested size: 295.90588pt x 205.25577pt.
- [11
+<figures/stage2_confidence_gating copy.png, id=58, 805.0075pt x 559.08875pt>
+File: figures/stage2_confidence_gating copy.png Graphic file (type png)
+<use figures/stage2_confidence_gating copy.png>
+Package pdftex.def Info: figures/stage2_confidence_gating copy.png  used on inp
+ut line 10.
+(pdftex.def)             Requested size: 295.90588pt x 205.51169pt.
 
- <./figures/stage2_confidence_gating.png>])
-(chapter6.tex [12] (tables/stage2_thresholds.tex)) (chapter7.tex [13]
-(tables/stage2_prompts.tex) [14
+Overfull \hbox (12.53368pt too wide) in paragraph at lines 23--24
+[]\T1/ptm/m/n/10 Pouºili sme \T1/ptm/b/n/10 Ge-mini 3.5 Flash-Lite \T1/ptm/m/n/
+10 bez do-la-de-nia s na-sta-ve-niami \T1/cmtt/m/n/10 temperature = 0\T1/ptm/m/
+n/10 , \T1/cmtt/m/n/10 thinking_level = minimal
+ []
 
-] (tables/stage2_systems.tex) [15]
-(tables/stage2_candidates.tex)) (chapter8.tex [16]) (main.bbl [17]) [18]
-(appendix_stage2.tex) [19
+[11
+
+ <./figures/stage2_confidence_gating copy.png>]) (chapter6.tex [12]
+(tables/stage2_prompts.tex) (tables/stage2_thresholds.tex) [13
+
+]
+(tables/stage2_systems.tex) (tables/stage2_candidates.tex)) (chapter8.tex
+[14] [15]) (main.bbl [16]) [17] (appendix_stage2.tex) [18
 
 ] (main.aux)
  ***********
@@ -535,13 +541,13 @@ L3 programming layer <2024-01-04>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 7144 strings out of 474486
- 113797 string characters out of 5743756
+ 7137 strings out of 474486
+ 113646 string characters out of 5743756
  1942542 words of memory out of 5000000
- 29259 multiletter control sequences out of 15000+600000
+ 29255 multiletter control sequences out of 15000+600000
  612116 words of font info for 122 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 57i,13n,65p,1064b,518s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 57i,13n,65p,1064b,516s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\patri\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt
 1000.pk><C:/Users/patri/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfon
 ts/cm/cmex10.pfb><C:/Users/patri/AppData/Local/Programs/MiKTeX/fonts/type1/publ
@@ -554,9 +560,9 @@ ams/MiKTeX/fonts/type1/urw/symbol/usyr.pfb><C:/Users/patri/AppData/Local/Progra
 ms/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/patri/AppData/Local/Progra
 ms/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/patri/AppData/Local/Progra
 ms/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on main.pdf (20 pages, 1538802 bytes).
+Output written on main.pdf (19 pages, 1521032 bytes).
 PDF statistics:
- 194 PDF objects out of 1000 (max. 8388607)
+ 182 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
  41 words of extra memory for PDF output out of 10000 (max. 10000000)
 

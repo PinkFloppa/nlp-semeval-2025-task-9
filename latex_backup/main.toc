@@ -21,18 +21,14 @@
 \contentsline {subsection}{\numberline {7.1}Rozšírenie promptu o definície a príklady}{11}{}%
 \contentsline {subsection}{\numberline {7.2}Podmienené použitie LLM podľa istoty klasifikátora}{12}{}%
 \contentsline {subsection}{\numberline {7.3}Využitie hierarchie medzi označeniami}{12}{}%
-\contentsline {section}{\numberline {8}Návrh a realizácia experimentov druhej etapy}{12}{}%
-\contentsline {subsection}{\numberline {8.1}Ladenie prahov rozhodovania}{13}{}%
-\contentsline {subsection}{\numberline {8.2}Neistota výsledkov a analýza obmedzení}{13}{}%
-\contentsline {section}{\numberline {9}Interpretácia výsledkov experimentov}{14}{}%
-\contentsline {subsection}{\numberline {9.1}Experiment 1: spresnenie LLM promptu pre ST1}{14}{}%
-\contentsline {subsection}{\numberline {9.2}Experiment 2: výber medzi predikciami dvoch postupov}{14}{}%
-\contentsline {subsection}{\numberline {9.3}Experiment 3: podľa čoho vybrať rozhodovacie prahy}{15}{}%
-\contentsline {subsection}{\numberline {9.4}Experiment 4: kontrola súladu kategórie a konkrétneho označenia}{15}{}%
-\contentsline {subsection}{\numberline {9.5}Prečo zostáva určovanie konkrétneho produktu náročné}{16}{}%
-\contentsline {section}{\numberline {10}Záver, obmedzenia a reprodukovateľnosť}{16}{}%
-\contentsline {subsection}{\numberline {10.1}Reprodukcia vyhodnotenia z uložených predikcií}{16}{}%
-\contentsline {subsection}{\numberline {10.2}Opakovanie LLM experimentov, tréningu a zostavenie správy}{17}{}%
-\contentsline {section}{\numberline {A}Použitie LLM a AI agentov v druhej etape}{19}{}%
-\contentsline {subsection}{\numberline {A.1}LLM v klasifikačných experimentoch}{19}{}%
-\contentsline {subsection}{\numberline {A.2}AI agent pri analýze a spracovaní dokumentácie}{19}{}%
+\contentsline {section}{\numberline {8}Experimenty a výsledky druhej etapy}{13}{}%
+\contentsline {subsection}{\numberline {8.1}Úprava promptu pre ST1}{13}{}%
+\contentsline {subsection}{\numberline {8.2}Výber predikcie podľa istoty modelu BERT}{13}{}%
+\contentsline {subsection}{\numberline {8.3}Hierarchická kontrola}{14}{}%
+\contentsline {subsection}{\numberline {8.4}Dostupnosť správneho označenia pre ST2}{14}{}%
+\contentsline {section}{\numberline {9}Záver a reprodukovateľnosť}{15}{}%
+\contentsline {subsection}{\numberline {9.1}Reprodukcia vyhodnotenia}{15}{}%
+\contentsline {section}{\numberline {A}Použitie LLM a AI agentov v druhej etape}{18}{}%
+\contentsline {subsection}{\numberline {A.1}Pomoc pri vývoji (Claude Sonnet)}{18}{}%
+\contentsline {subsection}{\numberline {A.2}Ukážky promptov pre Claude}{18}{}%
+\contentsline {subsection}{\numberline {A.3}Pomoc pri tvorbe dokumentácie (OpenAI Codex)}{18}{}%

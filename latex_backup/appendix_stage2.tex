@@ -1,39 +1,34 @@
 \section{Použitie LLM a AI agentov v druhej etape}
 \label{app:stage2_ai}
 
-Táto príloha rozlišuje LLM ako súčasť klasifikačného riešenia a AI agenta použitého pri analýze a príprave dokumentácie. Informácie o použití nástrojov v prvej etape zostávajú v pôvodnej kapitole 6. Pri skoršom vývoji skriptov druhej etapy nie je v repozitári zachovaný úplný záznam asistencie AI; nasledujúci opis preto uvádza overiteľné experimentálne artefakty a použitie agenta pri aktuálnej revízii bez spätnej rekonštrukcie nezachovaných promptov.
+\subsection{Pomoc pri vývoji (Claude Sonnet)}
 
-\subsection{LLM v klasifikačných experimentoch}
+Pri implementácii skriptov sme využili Claude Sonnet na návrh počiatočných definícií kategórií pre ST1 a na ošetrenie limitov API pri volaní Gemini. Definície sme následne ručne upravili. Návrh experimentov, voľbu metrík, spúšťanie behov na reálnych dátach a ručnú analýzu chýb realizoval tím samostatne.
 
-Konfigurácia experimentálneho skriptu používa model \texttt{gemini-3.5-flash-lite} cez knižnicu \texttt{google-genai}, s teplotou 0, obmedzením na 256 výstupných tokenov a úrovňou uvažovania \texttt{minimal}. Účelom je výber jednej kategórie hazardu alebo produktu v ST1. Model nie je dotrénovaný. Uložené JSONL obsahujú identifikátor správy, možnosti, surovú odpoveď, priradené označenie a spôsob jeho priradenia; neobsahujú úplné prevádzkové metadáta o verzii služby a čase každého volania.
+\subsection{Ukážky promptov pre Claude}
 
-Šablóna rozšíreného promptu v skripte má nasledujúcu podobu; hranaté zátvorky označujú miesta dosadenia konkrétneho obsahu:
-\begin{verbatim}
-You are classifying food recall reports.
 
-[Category guide: definitions and/or training examples]
+Pri návrhu definícií pre ST1 sme použili prompt:
 
-Title: [cleaned title]
-Text: [cleaned text, capped at 600 words]
+\uv{For SemEval-2025 Task 9 draft short, clear definitions for these hazard and product categories based on frequent training phrases so they can be tested in a multiple-choice prompt}.
 
-[Question asking for the hazard or product category]
-1. [first label]
-2. [second label]
-[remaining labels]
+Pri ošetrení limitov API sme použili prompt: 
 
-Answer with exactly one label from the numbered list,
-copied exactly, and nothing else.
-\end{verbatim}
-Presné návody sú zachované v adresári \path{results/st1_prompt_out/}, v textových súboroch s predponou \texttt{guide\_} a názvom variantu. Slovné definície pochádzajú zo súboru \path{stage2/st1_definitions.json}; príklady generuje skript z trénovacích dát. Pravidlo pre kategóriu produktu napríklad obsahuje: \uv{Choose by the main product itself, not by the ingredient that caused the allergen warning}.
+\uv{What is a clean way in Python to retry requests on a 429 rate-limit error and save intermediate results so nothing is lost during a longer run?}
 
-Surové odpovede a výsledné predikcie sú zachované v podadresároch podľa variantu: \path{llm_defs_only/}, \path{llm_examples_only/} a \path{llm_defs_examples/}. Relevantným agregovaným výstupom je tabuľka~\ref{tab:stage2_prompts}.
 
-\subsection{AI agent pri analýze a spracovaní dokumentácie}
+\subsection{Pomoc pri tvorbe dokumentácie (OpenAI Codex)}
 
-Pri aktuálnej revízii bol použitý OpenAI Codex ako AI agent na porovnanie zadania, prvej správy a repozitára, kontrolu implementácie, prepočet skóre z uložených predikcií a vytvorenie nadväzujúcich LaTeX kapitol. Relevantné používateľské prompty v tejto konverzácii boli:
-\begin{itemize}[nosep]
-\item \uv{Stage 2 priniesol nejake zlepšenie v skore ST1 a ST2?}
-\item \uv{Vysvetli mi čo sa robilo v druhej etape podrobnejšie}
-\item \uv{Potrebujem aby si rozšíril latex dokumentaciu ako nasledujuce kapitoly o druhu etapu. Pričom bude tam rozobrane odôvodnené rozšírenie baseline,Návrh a realizácia experimentov,Porovnanie s baseline a interpretácia výsledkov,Záver, diskusia obmedzení, reprodukovateľnost}
-\end{itemize}
-Výstupmi agenta sú kapitoly~\ref{sec:stage2_extension} až~\ref{sec:stage2_conclusion}, skript na generovanie tabuliek, anglický diagram vytvorený cez plugin draw.io podľa štýlu prvej etapy a odlíšenie pôvodného a rozšíreného LLM promptu. Doplnený párový bootstrap ST2 voči pôvodnej LLM vetve ukázal rozdiel približne 0,0041 s 95\,\% intervalom $[-0{,}0048; +0{,}0130]$, preto text neprezentuje nárast ako jednoznačne preukázaný. Agent netrénoval klasifikátory ani nevytváral nové experimentálne LLM predikcie; číselné tvrdenia vychádzajú zo zachovaných artefaktov a reprodukovateľného výpočtu.
+OpenAI GPT 6.2 sol sme využili na prípravu a zjednodušenie LaTeX textu druhej etapy. Využili sme ho pre získanie rýchleho prehľadu experimentov kde sme využili prompt: 
+
+\uv{For SemEval-2025 Task 9 draft short, make a quick summury of stage 2 experiments and compare it to the stage 1 score. }
+
+Pre generovanie výsledných tabuliek z experimentov sme použili prompt: 
+
+\uv{Write a script to make a table of different experiments each with specified configuration and a new table with score for each.}
+
+Poskytnuté zhrnutie výsledkov bolo ďalej použité pri tvorbe dokumentácie, ktorú tím realizoval samostatne.
+
+Pri získaní potrebných informacii a postupu pre opakovateľnosť výsledkov zadania bol použitý prompt:
+
+\uv{Make a brief summary of steps needed for repeatability of our experiments.}

@@ -80,45 +80,40 @@
 \newlabel{fig:baseline_prompt}{{7}{10}{Predikcia pomocou LLM}{}{}}
 \@writefile{toc}{\contentsline {section}{\numberline {5}Výsledky baseline riešenia}{10}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {6}Použitie agentov a LLM mimo riešenia}{10}{}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Pipeline navrhnutého rozšírenia baseline riešenia}}{11}{}\protected@file@percent }
-\newlabel{fig:stage2_diagram}{{8}{11}{Rozšírenie baseline riešenia}{}{}}
 \@writefile{toc}{\contentsline {section}{\numberline {7}Rozšírenie baseline riešenia}{11}{}\protected@file@percent }
 \newlabel{sec:stage2_extension}{{7}{11}{Rozšírenie baseline riešenia}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Pipeline navrhnutého rozšírenia baseline riešenia}}{11}{}\protected@file@percent }
+\newlabel{fig:stage2_diagram}{{8}{11}{Rozšírenie baseline riešenia}{}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {7.1}Rozšírenie promptu o definície a príklady}{11}{}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {7.2}Podmienené použitie LLM podľa istoty klasifikátora}{12}{}\protected@file@percent }
 \newlabel{subsec:gating}{{7.2}{12}{Podmienené použitie LLM podľa istoty klasifikátora}{}{}}
 \newlabel{eq:stage2_gate}{{5}{12}{Podmienené použitie LLM podľa istoty klasifikátora}{}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {7.3}Využitie hierarchie medzi označeniami}{12}{}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {8}Návrh a realizácia experimentov druhej etapy}{12}{}\protected@file@percent }
-\newlabel{sec:stage2_experiments}{{8}{12}{Návrh a realizácia experimentov druhej etapy}{}{}}
-\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Presný spôsob získania predikcií pre každú podúlohu pri šiestich porovnávaných systémoch.}}{13}{}\protected@file@percent }
-\newlabel{tab:stage2_system_mapping}{{1}{13}{Návrh a realizácia experimentov druhej etapy}{}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {8.1}Ladenie prahov rozhodovania}{13}{}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Prahy zvolené na validácii a podiel testovacích správ, pre ktoré stratégia macro vyberá LLM predikciu. Podiel označuje výber vetvy, nie zmeraný počet API volaní.}}{13}{}\protected@file@percent }
-\newlabel{tab:stage2_thresholds}{{2}{13}{Ladenie prahov rozhodovania}{}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {8.2}Neistota výsledkov a analýza obmedzení}{13}{}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {9}Interpretácia výsledkov experimentov}{14}{}\protected@file@percent }
-\newlabel{sec:stage2_results}{{9}{14}{Interpretácia výsledkov experimentov}{}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {9.1}Experiment 1: spresnenie LLM promptu pre ST1}{14}{}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Skóre ST1 pri zmene promptu LLM. Pomlčka znamená, že pre daný variant nie je uložený testovací beh.}}{14}{}\protected@file@percent }
-\newlabel{tab:stage2_prompts}{{3}{14}{Experiment 1: spresnenie LLM promptu pre ST1}{}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {9.2}Experiment 2: výber medzi predikciami dvoch postupov}{14}{}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {9.3}Experiment 3: podľa čoho vybrať rozhodovacie prahy}{15}{}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {9.4}Experiment 4: kontrola súladu kategórie a konkrétneho označenia}{15}{}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Súhrn experimentov. Stĺpce Val. obsahujú validačné skóre, stĺpce Test testovacie skóre. Rozšírený LLM používa nový prompt iba pre ST1; predikcie ST2 zostali pôvodné. Hierarchia pri podmienenom LLM používa prahy macro.}}{15}{}\protected@file@percent }
-\newlabel{tab:stage2_systems}{{4}{15}{Experiment 4: kontrola súladu kategórie a konkrétneho označenia}{}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {9.5}Prečo zostáva určovanie konkrétneho produktu náročné}{16}{}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces Dostupnosť správneho označenia v ST2. Recall kandidátov znamená podiel správ, pri ktorých je správna odpoveď v zozname možností. Známe označenie znamená, že sa správna odpoveď vyskytovala v trénovacom slovníku.}}{16}{}\protected@file@percent }
-\newlabel{tab:stage2_candidates}{{5}{16}{Prečo zostáva určovanie konkrétneho produktu náročné}{}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {10}Záver, obmedzenia a reprodukovateľnosť}{16}{}\protected@file@percent }
-\newlabel{sec:stage2_conclusion}{{10}{16}{Záver, obmedzenia a reprodukovateľnosť}{}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {10.1}Reprodukcia vyhodnotenia z uložených predikcií}{16}{}\protected@file@percent }
-\newlabel{subsec:stage2_reproduction}{{10.1}{16}{Reprodukcia vyhodnotenia z uložených predikcií}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {8}Experimenty a výsledky druhej etapy}{13}{}\protected@file@percent }
+\newlabel{sec:stage2_experiments}{{8}{13}{Experimenty a výsledky druhej etapy}{}{}}
+\newlabel{sec:stage2_results}{{8}{13}{Experimenty a výsledky druhej etapy}{}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Použité predikcie pre ST1 a ST2.}}{13}{}\protected@file@percent }
+\newlabel{tab:stage2_system_mapping}{{1}{13}{Experimenty a výsledky druhej etapy}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.1}Úprava promptu pre ST1}{13}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Skóre ST1 pre jednotlivé prompty.}}{13}{}\protected@file@percent }
+\newlabel{tab:stage2_prompts}{{2}{13}{Úprava promptu pre ST1}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.2}Výber predikcie podľa istoty modelu BERT}{13}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Prahy vybrané na validačnej množine a podiel predikcií BERT + LLM na teste pri variante \textit  {macro}.}}{14}{}\protected@file@percent }
+\newlabel{tab:stage2_thresholds}{{3}{14}{Výber predikcie podľa istoty modelu BERT}{}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Skóre systémov pre ST1 a ST2 na validácii (Val.) a teste.}}{14}{}\protected@file@percent }
+\newlabel{tab:stage2_systems}{{4}{14}{Výber predikcie podľa istoty modelu BERT}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.3}Hierarchická kontrola}{14}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.4}Dostupnosť správneho označenia pre ST2}{14}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces Podiel správ, pri ktorých je správne označenie medzi kandidátmi pre LLM alebo v trénovacom slovníku.}}{14}{}\protected@file@percent }
+\newlabel{tab:stage2_candidates}{{5}{14}{Dostupnosť správneho označenia pre ST2}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {9}Záver a reprodukovateľnosť}{15}{}\protected@file@percent }
+\newlabel{sec:stage2_conclusion}{{9}{15}{Záver a reprodukovateľnosť}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {9.1}Reprodukcia vyhodnotenia}{15}{}\protected@file@percent }
+\newlabel{subsec:stage2_reproduction}{{9.1}{15}{Reprodukcia vyhodnotenia}{}{}}
 \bibstyle{unsrt}
 \bibdata{references}
 \bibcite{zhang-etal-2025-srcb}{{1}{}{{}}{{}}}
 \bibcite{le-etal-2025-anastasia}{{2}{}{{}}{{}}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {10.2}Opakovanie LLM experimentov, tréningu a zostavenie správy}{17}{}\protected@file@percent }
 \bibcite{phan-chiang-2025-mymy}{{3}{}{{}}{{}}}
 \bibcite{wan-etal-2025-pateam}{{4}{}{{}}{{}}}
 \bibcite{randl-etal-2025-semeval}{{5}{}{{}}{{}}}
@@ -131,8 +126,9 @@
 \bibcite{wei2019eda}{{12}{}{{}}{{}}}
 \bibcite{github}{{13}{}{{}}{{}}}
 \providecommand\NAT@force@numbers{}\NAT@force@numbers
-\@writefile{toc}{\contentsline {section}{\numberline {A}Použitie LLM a AI agentov v druhej etape}{19}{}\protected@file@percent }
-\newlabel{app:stage2_ai}{{A}{19}{Použitie LLM a AI agentov v druhej etape}{}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {A.1}LLM v klasifikačných experimentoch}{19}{}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {A.2}AI agent pri analýze a spracovaní dokumentácie}{19}{}\protected@file@percent }
-\gdef \@abspage@last{20}
+\@writefile{toc}{\contentsline {section}{\numberline {A}Použitie LLM a AI agentov v druhej etape}{18}{}\protected@file@percent }
+\newlabel{app:stage2_ai}{{A}{18}{Použitie LLM a AI agentov v druhej etape}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {A.1}Pomoc pri vývoji (Claude Sonnet)}{18}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {A.2}Ukážky promptov pre Claude}{18}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {A.3}Pomoc pri tvorbe dokumentácie (OpenAI Codex)}{18}{}\protected@file@percent }
+\gdef \@abspage@last{19}

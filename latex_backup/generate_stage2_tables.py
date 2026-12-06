@@ -161,7 +161,7 @@ def main():
         rows.append([name, *values])
     stored = {r["system"]: r for r in read_csv("results/stage2_final_macro/results_test.csv")}
     val = {r["system"]: r for r in read_csv("results/stage2_final_macro/results_val.csv")}
-    for key, name in [("Hybrid (ST1: BERT, ST2: BERT+LLM)", "Hybrid"),
+    for key, name in [("Hybrid (ST1: BERT, ST2: BERT+LLM)", "Hybrid (BERT=ST1 a BERT+LLM=ST2)"),
                       ("BERT + hierarchy", "BERT + hierarchia"),
                       ("Gated LLM + hierarchy", "Podmienené LLM (macro) + hierarchia")]:
         rows.append([name, *[number(source[key][st]) for source in (val, stored) for st in ("ST1", "ST2")]])
